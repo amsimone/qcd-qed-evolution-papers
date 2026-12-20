@@ -1,0 +1,110 @@
+{
+ "quantity": "P_gamma-gamma^(m,1)(x) = C_m delta(1-x) (quark loops); P = sum (alpha_s/2pi)^m (alpha/2pi)^n P^(m,n); MSbar alpha; sums over active quarks; P^(0,1) gets -(2/3) sum_leptons e_l^2 in addition",
+ "symbols": {
+  "CF": "C_F",
+  "CA": "C_A",
+  "TF": "T_F",
+  "NF": "n_f (active quarks)",
+  "dR": "dimension of the quark representation (3)",
+  "dabc2": "d^{abc}d^{abc} in the 1206.1284 normalisation (40/3 for SU(3))",
+  "sum_e2": "sum_q e_q^2",
+  "sum_e_sq": "(sum_q e_q)^2",
+  "Z3": "zeta_3"
+ },
+ "generic": {
+  "(0,1)": "-2*dR*sum_e2/3",
+  "(1,1)": "-CF*dR*sum_e2",
+  "(2,1)": "-133*CA*CF*dR*sum_e2/72 + CF**2*dR*sum_e2/4 + 11*CF*NF*TF*dR*sum_e2/18",
+  "(3,1)": "-22*CA**2*CF*Z3*dR*sum_e2/9 - 5815*CA**2*CF*dR*sum_e2/3888 + 22*CA*CF**2*Z3*dR*sum_e2/9 - 215*CA*CF**2*dR*sum_e2/54 + 44*CA*CF*NF*TF*Z3*dR*sum_e2/9 + 769*CA*CF*NF*TF*dR*sum_e2/972 + 23*CF**3*dR*sum_e2/8 - 44*CF**2*NF*TF*Z3*dR*sum_e2/9 + 169*CF**2*NF*TF*dR*sum_e2/54 + 77*CF*NF**2*TF**2*dR*sum_e2/243 + 2*Z3*dabc2*sum_e_sq/3 - 11*dabc2*sum_e_sq/36"
+ },
+ "SU3": {
+  "(0,1)": {
+   "sum_e2_coefficient": "-2",
+   "sum_e_sq_coefficient": "0",
+   "nf=3": {
+    "exact": "-4/3",
+    "value": -1.3333333333333333
+   },
+   "nf=4": {
+    "exact": "-20/9",
+    "value": -2.2222222222222223
+   },
+   "nf=5": {
+    "exact": "-22/9",
+    "value": -2.4444444444444446
+   },
+   "nf=6": {
+    "exact": "-10/3",
+    "value": -3.3333333333333335
+   }
+  },
+  "(1,1)": {
+   "sum_e2_coefficient": "-4",
+   "sum_e_sq_coefficient": "0",
+   "nf=3": {
+    "exact": "-8/3",
+    "value": -2.6666666666666665
+   },
+   "nf=4": {
+    "exact": "-40/9",
+    "value": -4.444444444444445
+   },
+   "nf=5": {
+    "exact": "-44/9",
+    "value": -4.888888888888889
+   },
+   "nf=6": {
+    "exact": "-20/3",
+    "value": -6.666666666666667
+   }
+  },
+  "(2,1)": {
+   "sum_e2_coefficient": "11*NF/9 - 125/6",
+   "sum_e_sq_coefficient": "0",
+   "nf=3": {
+    "exact": "-103/9",
+    "value": -11.444444444444445
+   },
+   "nf=4": {
+    "exact": "-1435/81",
+    "value": -17.71604938271605
+   },
+   "nf=5": {
+    "exact": "-2915/162",
+    "value": -17.993827160493826
+   },
+   "nf=6": {
+    "exact": "-45/2",
+    "value": -22.5
+   }
+  },
+  "(3,1)": {
+   "sum_e2_coefficient": "77*NF**2/243 + 440*NF*Z3/27 + 707*NF/54 - 440*Z3/9 - 10487/108",
+   "sum_e_sq_coefficient": "80*Z3/9 - 110/27",
+   "nf=3": {
+    "exact": "-1979/54",
+    "value": -36.648148148148145
+   },
+   "nf=4": {
+    "exact": "5360*Z3/243 - 200675/4374",
+    "value": -19.364551893727104
+   },
+   "nf=5": {
+    "exact": "9920*Z3/243 - 257543/8748",
+    "value": 19.631408465518327
+   },
+   "nf=6": {
+    "exact": "2440*Z3/27 - 575/36",
+    "value": 92.65810532257075
+   }
+  }
+ },
+ "inputs_sha256": {
+  "external/arxiv-1206.1284v2/vv_qedv2.tex": "74ac3db2974d57ab1eaaad9f9db5a6abcf63a11eefb3e613916bcc2efed9057d",
+  "external/arxiv-hep-ph-9803453v3/alfaweb3.tex": "1dd8cf543d7aee464805f12afadb3a32141074a487af1dabd65f3b0a30b5232c",
+  "external/arxiv-hep-ph-9701390v1/9701390.tex": "1985dd36bd2c44b1cb7927f0aaac30ff8883f8f102cfa53f2312587055f73143",
+  "external/arxiv-1512.00612v4/paper_v4_arXiv.tex": "952777859bca014ae3f404696e062582a1b98244a90f581ec0abecfff7a5b73e",
+  "external/arxiv-2605.03889v2/anc/Pxto1cffs.h": "29d02e358280261b7f093e33aa71acd14fab07a9eb2e3f44f5d4fa843e218ac5",
+  "scripts/photon_gammagamma.py": "c1824edc6b6b71d81b87f8a3f78114f9c1edce4291ae748de9c5580bfa080b60"
+ }
+}

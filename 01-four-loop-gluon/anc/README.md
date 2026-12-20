@@ -2,7 +2,9 @@
 
 ## Photon row and gluon diagonal
 
-Pgamma21 and Pgamma31 contain the full photon source in FORM syntax. Couplings are ordered as QCD and then QED, both divided by 2π. See file headers for charge factors. Use n2-result.json for the spin-two limit of Pgamma31. Section 2 specifies the restored plus sign in the ε coefficient of the longitudinal two-loop gluon DIS input.
+Pgamma21 and Pgamma31 contain the quark and gluon sources in FORM syntax. Couplings are ordered as QCD and then QED, both divided by 2π. See file headers for charge factors. Use n2-result.json for the spin-two limit of Pgamma31. Section 2 specifies the restored plus sign in the ε coefficient of the longitudinal two-loop gluon DIS input.
+
+[pgammagamma.json](pgammagamma.json) gives the quark contribution to the photon diagonal for orders \((0,1)\) through \((3,1)\), including both charge structures at four loops. Each coefficient is the full Mellin moment for any \(N\). Multiply by \(\delta(1-x)\) in momentum-fraction space. The file uses `sum_e2` for \(E_2\), `sum_e_sq` for \(E_1^2\) and `dabc2` for \(16D_{33}\). The `SU3` entries include exact and numerical values for three to six active flavours.
 
 For the C_F³ n_f gluon diagonal use gamma-gg3-cf3nf-N.json or Pgg3-cf3nf-x.frm, with αₛ/(4π) and T_F=1/2 absorbed. The regular x-space function requires adding the specified delta term. values.json lists point values. Run python3 gg_moments.py with SymPy to reproduce gg_moments.json through spin 28. These are evaluations of the analytic result.
 

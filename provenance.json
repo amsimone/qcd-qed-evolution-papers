@@ -1,9 +1,9 @@
 {
   "01-four-loop-gluon": {
     "source_archive": "manuscripts/gluon-b2.tar.gz",
-    "archive_sha256": "559518edaa4e266f0a644413c213fed9ee863d3c3437036ebea4dac8ba021512",
+    "archive_sha256": "b050d649374be2550683c91831af2a28dccf4358020b7f1411bdce421bf064f5",
     "paper_pdf": "manuscripts/gluon-b2/paper.pdf",
-    "pdf_sha256": "b213979f0488cfcea27bc07981ef14c06ab9f9a6375122bda135ad4d7e093cd5",
+    "pdf_sha256": "3cc801d3a12909fcd409cef98981df7385cb4f2c83ce707dccfa08078ed0a451",
     "additional_validation_reports": [
       "reports/pgg-cf3nf-v1",
       "reports/pgg-cf3nf-reciprocity-v1",
@@ -18,9 +18,9 @@
   },
   "03-polarized-photon-evolution": {
     "source_archive": "manuscripts/polarized.tar.gz",
-    "archive_sha256": "c74a0fda1b58f5d89ab22743416d31c104e046c4fbef9b88e3a5670dfae4c9e5",
+    "archive_sha256": "66c65931ac153f96f09c3f2b6caecebe7cc0bb51f4115b94423171fe16ca455b",
     "paper_pdf": "manuscripts/polarized/paper.pdf",
-    "pdf_sha256": "5d0b1915a640b6dd49e7f1394f23e17b72f5e97f37303d5fd54ac8c35e7ac05c",
+    "pdf_sha256": "e5d5db4c2182c8059ba95d4036b3b7e9f8e9e09f2acd1f7da389c33a6cdad5ca",
     "additional_gluon_diagonal_material": "reports/lux-polarized-gluon-projection-v1"
   }
 }

@@ -499,17 +499,31 @@ dimension in Ref.~\cite{axial}.
 \end{table}
 
 \subsection{Photon diagonal}
-At first order in \(\alpha\) the photon diagonal is virtual.
-The Ward identity makes its coefficient
-\(-\alpha^{-1}d\alpha/d\ln\mu^2\) multiplying \(\delta(1-x)\) and independent
-of helicity. We include its QCD corrections from the electromagnetic
-beta function \cite{emrunning}. For example,
+At first order in \(\alpha\), photon field renormalization is purely
+virtual and independent of helicity. The Ward identity gives
+\(\Delta P_{\gamma\gamma}=P_{\gamma\gamma}
+=-(d\ln\alpha/d\ln\mu^2)\,\delta(1-x)\) at this order.
+The quark rotation leaves this entry invariant at every Mellin moment.
+Writing \(\Delta P_{\gamma\gamma}^{(m,1)}(x)=b_m^\gamma\,\delta(1-x)\),
+we obtain from the \(\overline{\mathrm{MS}}\) electromagnetic beta
+function~\cite{emrunning} in the normalization of Eq.~\eqref{eq:normalization}
 \begin{equation}
- \Delta P_{\gamma\gamma}^{(2,1)}(x)=
- N_c E_2 C_F
- \left(\frac{C_F}{4}-\frac{133 C_A}{72}+\frac{11T_F n_f}{18}\right)
- \delta(1-x).
+ b_2^\gamma=N_c E_2 C_F
+ \left(\frac{C_F}{4}-\frac{133 C_A}{72}+\frac{11T_F n_f}{18}\right).
 \end{equation}
+For \(SU(3)\) the four-loop coefficient reads
+\begin{align}
+ b_3^\gamma
+ &= E_2\left[\frac{77}{243}n_f^2+\frac{707}{54}n_f
+ -\frac{10487}{108}+\frac{440}{27}(n_f-3)\zeta_3\right]\notag\\
+ &\quad + E_1^2\left(\frac{80}{9}\zeta_3-\frac{110}{27}\right).
+ \label{eq:photon-diagonal}
+\end{align}
+The general colour expression is given in Ref.~\cite{comp}.
+For \(u,d,s\), both the disconnected term and the connected
+\(\zeta_3\) term vanish, leaving \(b_3^\gamma=-1979/54\).
+This term multiplies an existing photon density. The source
+benchmarks below isolate the quark and gluon contributions.
 
 \section{Fixed-scale photon source}
 We evaluate the gluon contribution at \(Q^2=4\,\mathrm{GeV}^2\) for

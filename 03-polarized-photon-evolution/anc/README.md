@@ -5,6 +5,10 @@ The Mellin files give moments of the splitting functions with weakly nested
 signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplies
 \(\Delta q_j+\Delta\bar q_j\) for each active flavour.
 
+## Photon diagonal
+
+[pgammagamma.json](pgammagamma.json) gives the quark contribution to the photon diagonal for orders \((0,1)\) through \((3,1)\), including both charge structures at four loops. Each coefficient is the full Mellin moment for any \(N\). Multiply by \(\delta(1-x)\) in momentum-fraction space. The file uses `sum_e2` for \(E_2\), `sum_e_sq` for \(E_1^2\) and `dabc2` for \(16D_{33}\). The `SU3` entries include exact and numerical values for three to six active flavours. Both Mellin files at order \((3,1)\) already include this coefficient as `DPgamgam31N`. It is identical in Larin and M.
+
 ## Order (2,1)
 
 - **21/DPgamma21-N.frm** and **21/DPgamma21-x.frm** give the full row in M.

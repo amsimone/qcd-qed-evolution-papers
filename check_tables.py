@@ -78,6 +78,49 @@ def spin_table(rows, values):
     assert seen == values.keys()
 
 
+def printed_diagonal(path):
+    """Read the two colour polynomials as typeset, with d^abc d^abc = 16 D33."""
+    tex = re.search(r'b_3\^\\gamma\s*&=(.*?)\.', path.read_text(), re.S)[1]
+    tex = re.sub(r'\\(?:left|right|bigg|notag|quad|\\)|\s|&', '', tex)
+    tex = re.sub(r'\\frac\{(\d+)\}\{(\d+)\}', r'(\1/\2)', tex)
+    tex = tex.replace('[', '(').replace(']', ')')
+    for token, name in [(r'\CF', 'CF'), (r'\CA', 'CA'), ('T_F', 'TF'), ('n_f', 'NF'),
+                        ('N_c', 'dR'), ('E_2', 'sum_e2'), ('E_1^2', 'sum_e_sq'),
+                        ('D_{33}', 'dabc2/16'), (r'\zeta_3', 'Z3')]:
+        tex = tex.replace(token, '('+name+')')
+    return sp.sympify(re.sub(r'(?<=[0-9)])\(', '*(', tex))
+
+
+def photon_diagonal():
+    data = read(ONE/'anc/pgammagamma.json')
+    assert data == read(THREE/'anc/pgammagamma.json')
+    general = sp.sympify(data['generic']['(3,1)'])
+    assert sp.expand(printed_diagonal(ONE/'row.tex')-general) == 0
+    for scheme in ('larin', 'M'):
+        src = (THREE/f'anc/31/DPgamma31-{scheme}-N.frm').read_text()
+        expr = re.search(r'L DPgamgam31N\s*=\s*([^;]+);', src)[1]
+        form = sp.sympify(expr, locals={key:sp.sympify(value) for key,value in
+                          {'NC':'dR', 'SQ2':'sum_e2', 'E1':'e1', 'z3':'Z3', 'D33':'dabc2/16'}.items()})
+        assert sp.expand(form-general.subs('sum_e_sq',sp.Symbol('e1')**2)) == 0, scheme
+
+    colours = dict(CF=sp.Rational(4,3), CA=3, TF=sp.Rational(1,2), dR=3, dabc2=sp.Rational(40,3))
+    assert sp.expand(general.subs(colours)-printed_diagonal(THREE/'paper.tex')) == 0
+    charges = [sp.Rational(q,3) for q in (2,-1,-1,2,-1,2)]
+    for order in ('(0,1)', '(1,1)', '(2,1)', '(3,1)'):
+        su3 = sp.sympify(data['generic'][order]).subs(colours)
+        record = data['SU3'][order]
+        split = sum(sp.Symbol(k)*sp.sympify(record[k+'_coefficient']) for k in ('sum_e2','sum_e_sq'))
+        assert sp.expand(su3-split) == 0, order
+        for n in range(3,7):
+            q = charges[:n]
+            b = su3.subs(dict(NF=n, sum_e2=sum(x*x for x in q), sum_e_sq=sum(q)**2))
+            row = record[f'nf={n}']
+            assert sp.expand(b-sp.sympify(row['exact'])) == 0, (order,n)
+            assert abs(float(b.subs('Z3',sp.zeta(3)))-row['value']) < 1e-13, (order,n)
+    exact((THREE/'paper.tex').read_text().split(r'b_3^\gamma=')[1].split(r'\)')[0],
+          data['SU3']['(3,1)']['nf=3']['exact'])
+
+
 def gluon():
     anc = ONE/'anc'
     spin_table(table(ONE/'spin.tex'),read(anc/'n2-result.json')['sectors'])
@@ -266,6 +309,6 @@ def polarized():
 
 if __name__ == '__main__':
     subprocess.run([sys.executable, '-B', ONE/'anc/spin-three/check_release.py'], check=True)
-    for check in (gluon,mixed,polarized):
+    for check in (photon_diagonal,gluon,mixed,polarized):
         check()
         print(check.__name__, 'tables verified')
