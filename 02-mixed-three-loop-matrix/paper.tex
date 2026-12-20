@@ -71,6 +71,16 @@ parametrizations and an exact pure-singlet term. We provide the
 colour-resolved analytic functions needed for this subtraction,
 and use the published moments \cite{mom} as checks.
 
+We used generative AI extensively in separating the charge structures,
+implementing the operator calculations and testing the assembled matrix.
+Other recent applications in perturbation theory include the NLO QCD
+helicity cross sections for vector-boson production~\cite{aiH},
+two-loop electroweak corrections to Drell--Yan production~\cite{aiEW}
+and the bootstrap of the nine-loop six-gluon MHV amplitude in planar
+$\mathcal{N}=4$ super Yang--Mills theory~\cite{aiSYM}.
+The account on p.~\pageref{ai:checks} describes how we used these tools
+and distinguishes independent checks from tests that share inputs.
+
 \section{Conventions and flavour structure}
 For $p=(q_1,\bar q_1,\ldots,q_{n_f},\bar q_{n_f},g,\gamma)^T$ we write
 \begin{align}
@@ -357,8 +367,13 @@ source row is
 \end{equation}
 where $P_0,P_1$ are the QCD kernels in the $4\pi$ convention.
 The second and third terms evolve the partons in the conversion,
-while the last differentiates the strong coupling. The charge
-decomposition is
+while the last differentiates the strong coupling. At $N=2,4,6$
+we recover the finite conversion in Eq.~(7.14) of Ref.~\cite{lux}
+(arXiv v2) with the same DIS inputs. Its coefficient in the
+$\alpha_s/(2\pi)$ expansion is $B_1/2$. At these spins we also
+reproduce the gluon-to-photon kernel of Ref.~\cite{dfsr}, Eq.~(30),
+including $\M[P_{\gamma g}^{(1,1)}](2)=-10\,\tf\trq/27$.
+The charge decomposition at order $\alpha_s^2\alpha$ is
 \begin{align}
  P_{\gamma q_j}&=e_j^2(\CF^2 h_F+\CF\CA h_A+
  \CF\tf n_f h_n)+\CF\tf\trq h_b,\\
@@ -658,7 +673,7 @@ and convolution checks.
 
 \input{coefficients}
 
-\section*{Use of Generative AI and Computational Validation}
+\section*{Use of Generative AI and Computational Validation}\label{ai:checks}
 The author made extensive use of generative AI throughout this project
 via \href{https://innovium.ai/}{InnoviumAI}, a multi-agent orchestration
 platform for scientific research.
@@ -747,5 +762,22 @@ the QED $\beta$-function at five loop},
 \bibitem{nnpdf} R.~D.~Ball et al.\ (NNPDF Collaboration),
 \emph{Photons in the proton: implications for the LHC},
 \href{https://arxiv.org/abs/2401.08749}{arXiv:2401.08749}.
+\bibitem{aiH}
+S.~Camarda, L.~Cieri, G.~Ferrera and L.~Rossi,
+\emph{Analytic next-to-leading-order helicity cross sections for
+vector-boson production at finite transverse momentum},
+\href{https://doi.org/10.1140/epjc/s10052-026-16606-y}{Eur.\ Phys.\ J.\ C \textbf{86} (2026) 1408},
+\href{https://arxiv.org/abs/2609.37238}{arXiv:2609.37238}, Sec.~3.4.
+\bibitem{aiEW}
+J.~Usovitsch,
+\emph{Two-loop bosonic electroweak corrections and the complete
+double-virtual hard function for $u\bar u\to\mu^+\mu^-$},
+\href{https://arxiv.org/abs/2612.01580}{arXiv:2612.01580}, Sec.~11.
+\bibitem{aiSYM}
+M.~von Hippel, with an addendum by L.~Dixon,
+\href{https://www.anthropic.com/research/yes-claude-can-do-nine-loops}{\emph{Yes, Claude can do Nine Loops}},
+Anthropic (2026).
+Results and validation files are available in
+\href{https://smsharma.io/cosmic-nine-loops/}{\emph{Cosmically Normalized Six-Point Amplitudes at Nine Loops}}.
 \end{thebibliography}\endgroup
 \end{document}

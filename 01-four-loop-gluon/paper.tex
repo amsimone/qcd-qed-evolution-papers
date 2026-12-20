@@ -104,6 +104,16 @@ finite axial renormalization. We therefore compute the spin-three
 matrix element directly and compare the two determinations before
 the finite transformation to the M scheme.
 
+We used generative AI extensively to derive the splitting functions,
+implement the symbolic calculation and test the resulting expressions.
+Other recent applications in perturbation theory include the NLO QCD
+helicity cross sections for vector-boson production~\cite{aiH},
+two-loop electroweak corrections to Drell--Yan production~\cite{aiEW}
+and the bootstrap of the nine-loop six-gluon MHV amplitude in planar
+$\mathcal{N}=4$ super Yang--Mills theory~\cite{aiSYM}.
+The account on p.~\pageref{ai:checks} describes how we used these tools
+and distinguishes independent checks from tests that share inputs.
+
 We write
 \begin{equation}
  \gamma_{gq}(N,\as)=\sum_{r\geq0}\as^{r+1}\gamma_{gq}^{(r)}(N),
@@ -803,7 +813,7 @@ additionally requires FORM with the \texttt{harmpol} and
 \texttt{summer} libraries \cite{hpl}.
 
 \clearpage
-\section*{Use of Generative AI and Computational Validation}
+\section*{Use of Generative AI and Computational Validation}\label{ai:checks}
 The author made extensive use of generative AI throughout this project
 via \href{https://innovium.ai/}{InnoviumAI}, a multi-agent orchestration
 platform for scientific research.
@@ -847,6 +857,7 @@ independent scrutiny and reproduction of the results.
 The author takes full responsibility for the scientific content and
 conclusions of this work.
 
+\clearpage
 \begin{thebibliography}{30}
 \bibitem{helicity} S.~Amoroso,
 \emph{Polarized photon splitting functions through order $\alpha\alpha_s^3$},
@@ -983,5 +994,22 @@ general gauge group: transcendental part},
 \bibitem{nnpdf} R.~D.~Ball et al.\ (NNPDF Collaboration),
 \emph{Photons in the proton: implications for the LHC},
 \href{https://arxiv.org/abs/2401.08749}{arXiv:2401.08749}.
+\bibitem{aiH}
+S.~Camarda, L.~Cieri, G.~Ferrera and L.~Rossi,
+\emph{Analytic next-to-leading-order helicity cross sections for
+vector-boson production at finite transverse momentum},
+\href{https://doi.org/10.1140/epjc/s10052-026-16606-y}{Eur.\ Phys.\ J.\ C \textbf{86} (2026) 1408},
+\href{https://arxiv.org/abs/2609.37238}{arXiv:2609.37238}, Sec.~3.4.
+\bibitem{aiEW}
+J.~Usovitsch,
+\emph{Two-loop bosonic electroweak corrections and the complete
+double-virtual hard function for $u\bar u\to\mu^+\mu^-$},
+\href{https://arxiv.org/abs/2612.01580}{arXiv:2612.01580}, Sec.~11.
+\bibitem{aiSYM}
+M.~von Hippel, with an addendum by L.~Dixon,
+\href{https://www.anthropic.com/research/yes-claude-can-do-nine-loops}{\emph{Yes, Claude can do Nine Loops}},
+Anthropic (2026).
+Results and validation files are available in
+\href{https://smsharma.io/cosmic-nine-loops/}{\emph{Cosmically Normalized Six-Point Amplitudes at Nine Loops}}.
 \end{thebibliography}
 \end{document}

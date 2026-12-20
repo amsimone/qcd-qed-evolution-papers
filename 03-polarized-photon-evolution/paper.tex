@@ -58,6 +58,16 @@ of $\gamma_5$ in singlet evolution. At four loops the distinction
 between the scheme of the DIS calculation and the scheme used for
 helicity PDFs affects which quark combinations can be predicted.
 
+We used generative AI extensively to derive the polarized photon kernels,
+implement the Mellin transforms and check the scheme conversion.
+Other recent applications in perturbation theory include the NLO QCD
+helicity cross sections for vector-boson production~\cite{aiH},
+two-loop electroweak corrections to Drell--Yan production~\cite{aiEW}
+and the bootstrap of the nine-loop six-gluon MHV amplitude in planar
+$\mathcal{N}=4$ super Yang--Mills theory~\cite{aiSYM}.
+The account on p.~\pageref{ai:checks} describes how we used these tools
+and distinguishes independent checks from tests that share inputs.
+
 \section{Photon evolution and conventions}
 The polarized photon distribution can be written in terms of the inclusive
 spin structure functions \(g_1\) and \(g_2\)
@@ -350,9 +360,22 @@ in Eq.~(27) of Ref.~\cite{mixed}. For the gluon source we obtain
  -T_F E_2\left[10(1-x)+2(5-x)\ln x+2(1+x)\ln^2 x\right].
  \label{eq:mixedgluon}
 \end{equation}
-The sign agrees with the colour replacement of the reverse channel
-in Eq.~(21) of Ref.~\cite{mixed}. Their Eq.~(24) has the opposite sign
-after converting the \(4\pi\) coupling convention to Eq.~\eqref{eq:normalization}.
+The first moment vanishes for either overall sign in
+Eq.~\eqref{eq:mixedgluon}. At spin three the known two-loop QCD
+gluon kernel~\cite{mvv} fixes the sign. Keeping $T_F$ explicit, we find
+\[
+ \frac{\M[\Delta P_{\gamma g}^{(1,1)}](3)}{T_F E_2}
+ =-\frac{25}{432},\qquad
+ [C_F T_F n_f]\,\M[\Delta P_{gg,\mathrm{QCD}}^{(1)}](3)
+ =4\left(-\frac{25}{432}\right)-4=-\frac{457}{108}.
+\]
+The factor four converts to the QCD expansion in $\alpha_s/(4\pi)$
+and the subtraction restores the virtual gluon term. The same
+conversion relates the two Mellin transforms for all odd $N\ge3$.
+With the normalization of
+Eq.~\eqref{eq:normalization}, the sign agrees with the colour
+replacement in the reverse channel of Ref.~\cite{mixed}, Eq.~(21),
+and is opposite to that in Eq.~(24) of the same reference.
 
 \begin{table}[htb]
  \centering
@@ -849,8 +872,8 @@ harmonic polylogarithms \cite{hpl}. We used SymPy 1.14.0 and FORM
 packages 1.0.0. The numerical convolutions use mpmath 1.3.0,
 NumPy 1.26.4 and SciPy 1.13.1.
 \FloatBarrier
-
-\section*{Use of Generative AI and Computational Validation}
+\clearpage
+\section*{Use of Generative AI and Computational Validation}\label{ai:checks}
 The author made extensive use of generative AI throughout this project
 via \href{https://innovium.ai/}{InnoviumAI}, a multi-agent orchestration
 platform for scientific research.
@@ -932,7 +955,8 @@ Phys.\ Lett.\ B \textbf{832} (2022) 137266,
 \bibitem{mixed}
 D.~de Florian and L.~Palma Conte,
 \emph{Analytical solution for QCD \(\otimes\) QED evolution},
-\href{https://arxiv.org/abs/2505.03520}{arXiv:2505.03520}.
+\href{https://doi.org/10.1140/epjc/s10052-026-15343-6}{Eur.\ Phys.\ J.\ C \textbf{86} (2026) 118},
+\href{https://arxiv.org/abs/2505.03520v3}{arXiv:2505.03520v3}.
 \bibitem{emrunning}
 P.~A.~Baikov, K.~G.~Chetyrkin, J.~H.~K\"uhn and J.~Rittinger,
 \emph{Vector correlator in massless QCD at order
@@ -947,5 +971,22 @@ J.~Bl\"umlein and H.~B\"ottcher,
 \href{https://arxiv.org/abs/hep-ph/9905237}{hep-ph/9905237}.
 \bibitem{form} B.~Ruijl, T.~Ueda and J.~A.~M.~Vermaseren,
 \emph{FORM version 4.2}, \href{https://arxiv.org/abs/1707.06453}{arXiv:1707.06453}.
+\bibitem{aiH}
+S.~Camarda, L.~Cieri, G.~Ferrera and L.~Rossi,
+\emph{Analytic next-to-leading-order helicity cross sections for
+vector-boson production at finite transverse momentum},
+\href{https://doi.org/10.1140/epjc/s10052-026-16606-y}{Eur.\ Phys.\ J.\ C \textbf{86} (2026) 1408},
+\href{https://arxiv.org/abs/2609.37238}{arXiv:2609.37238}, Sec.~3.4.
+\bibitem{aiEW}
+J.~Usovitsch,
+\emph{Two-loop bosonic electroweak corrections and the complete
+double-virtual hard function for $u\bar u\to\mu^+\mu^-$},
+\href{https://arxiv.org/abs/2612.01580}{arXiv:2612.01580}, Sec.~11.
+\bibitem{aiSYM}
+M.~von Hippel, with an addendum by L.~Dixon,
+\href{https://www.anthropic.com/research/yes-claude-can-do-nine-loops}{\emph{Yes, Claude can do Nine Loops}},
+Anthropic (2026).
+Results and validation files are available in
+\href{https://smsharma.io/cosmic-nine-loops/}{\emph{Cosmically Normalized Six-Point Amplitudes at Nine Loops}}.
 \end{thebibliography}
 \end{document}
