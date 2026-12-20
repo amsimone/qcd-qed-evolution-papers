@@ -803,22 +803,47 @@ additionally requires FORM with the \texttt{harmpol} and
 \texttt{summer} libraries \cite{hpl}.
 
 \clearpage
-\section*{AI Use Disclosure}
-The author used generative AI extensively throughout this project.
-GPT-6.1~Sol was the primary model for deriving analytic expressions,
-interpreting results and drafting the manuscript.
-\mbox{GPT-Astra~6}, \mbox{GPT-Astra~6.3}, \mbox{Opus-5.5} and
-\mbox{GLM-5.2} also helped identify research directions, develop
-code, typeset the paper and review the calculations and text.
+\section*{Use of Generative AI and Computational Validation}
+The author made extensive use of generative AI throughout this project
+via \href{https://innovium.ai/}{InnoviumAI}, a multi-agent orchestration
+platform for scientific research.
 
-The author used OpenAI Codex through \href{https://innovium.ai/}{InnoviumAI},
-a multi-agent orchestration platform for scientific research, to
-write and run symbolic and numerical code. A dedicated computer
-algebra engine in InnoviumAI performed some of the symbolic calculations.
+\mbox{GPT-6.1~Sol} was the primary model used for deriving analytic
+expressions and interpreting results. \mbox{GPT-Astra~6},
+\mbox{GPT-Astra~6.3}, \mbox{Opus-5.5}, \mbox{GLM-5.2} and other models
+also contributed to identifying research directions, developing
+computational methods and code, drafting and typesetting the manuscript,
+and reviewing the calculations and text.
 
-Checks included comparisons with published Mellin moments and a
-direct four-loop operator calculation of the polarized $C_F^4$
-quark-to-gluon coefficient at spin three.
+OpenAI Codex, accessed through InnoviumAI, was used to develop and
+execute symbolic and numerical code. Part of the symbolic computation
+was performed using a dedicated computer algebra engine available
+within the InnoviumAI platform.
+
+The computational workflow was structured around successive stages of
+validation. Wherever possible, the methods were first applied to known
+lower-order results before being extended to previously unknown
+contributions. Intermediate expressions were subjected to algebraic
+consistency checks, and the final results were compared with available
+independent calculations and theoretical constraints. Particular
+attention was paid to identifying shared inputs between different
+derivations and establishing the extent to which each comparison
+constitutes an independent verification.
+
+For the results presented in this work, these checks include comparisons
+with published Mellin moments through $N=22$, consistency with known
+endpoint behaviour, exact forward and inverse Mellin transformations,
+and independent numerical integration. An additional four-loop
+calculation of the polarized $C_F^4$ quark-to-gluon anomalous dimension
+at spin three was performed directly from operator matrix elements,
+independently of the structure-function approach. The agreement was
+established in the Larin scheme before applying the common finite
+scheme transformation.
+
+Analytic expressions, computational inputs, numerical benchmarks and
+validation records are provided as ancillary material to facilitate
+independent scrutiny and reproduction of the results.
+
 The author takes full responsibility for the scientific content and
 conclusions of this work.
 

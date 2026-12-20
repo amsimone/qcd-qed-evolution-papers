@@ -656,26 +656,51 @@ The \texttt{anc/evaluator} directory supplies the numerical matrix
 with its runtime inputs and instructions for replaying the moment
 and convolution checks.
 
-\section*{AI Use Disclosure}
-The author used generative AI extensively throughout this project.
-GPT-6.1~Sol was the primary model for deriving analytic expressions,
-interpreting results and drafting the manuscript.
-\mbox{GPT-Astra~6}, \mbox{GPT-Astra~6.3}, \mbox{Opus-5.5} and
-\mbox{GLM-5.2} also helped identify research directions, develop
-code, typeset the paper and review the calculations and text.
+\input{coefficients}
 
-The author used OpenAI Codex through \href{https://innovium.ai/}{InnoviumAI},
-a multi-agent orchestration platform for scientific research, to
-write and run symbolic and numerical code. A dedicated computer
-algebra engine in InnoviumAI performed some of the symbolic calculations.
+\section*{Use of Generative AI and Computational Validation}
+The author made extensive use of generative AI throughout this project
+via \href{https://innovium.ai/}{InnoviumAI}, a multi-agent orchestration
+platform for scientific research.
 
-Checks included comparisons with published moments, direct operator
-calculations at~\mbox{$N=2,4$} and tests of momentum and valence conservation
-in the assembled matrix.
+\mbox{GPT-6.1~Sol} was the primary model used for deriving analytic
+expressions and interpreting results. \mbox{GPT-Astra~6},
+\mbox{GPT-Astra~6.3}, \mbox{Opus-5.5}, \mbox{GLM-5.2} and other models
+also contributed to identifying research directions, developing
+computational methods and code, drafting and typesetting the manuscript,
+and reviewing the calculations and text.
+
+OpenAI Codex, accessed through InnoviumAI, was used to develop and
+execute symbolic and numerical code. Part of the symbolic computation
+was performed using a dedicated computer algebra engine available
+within the InnoviumAI platform.
+
+The computational workflow was structured around successive stages of
+validation. Wherever possible, the methods were first applied to known
+lower-order results before being extended to previously unknown
+contributions. Intermediate expressions were subjected to algebraic
+consistency checks, and the final results were compared with available
+independent calculations and theoretical constraints. Particular
+attention was paid to identifying shared inputs between different
+derivations and establishing the extent to which each comparison
+constitutes an independent verification.
+
+For the results presented in this work, these checks include the
+reproduction of known lower-order mixed splitting functions,
+comparisons with published fixed-spin results and direct operator
+calculations at~\mbox{$N=2,4$}. Momentum and valence conservation were
+verified analytically for the assembled evolution matrix. Additional
+numerical checks were performed through independent evaluations of
+Mellin moments, momentum-fraction convolutions and coupled parton
+evolution, including studies of numerical convergence.
+
+Analytic expressions, computational inputs, numerical benchmarks and
+validation records are provided as ancillary material to facilitate
+independent scrutiny and reproduction of the results.
+
 The author takes full responsibility for the scientific content and
 conclusions of this work.
 
-\input{coefficients}
 \clearpage
 \begingroup\small\begin{thebibliography}{15}
 \bibitem{qed2} D.~de Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
