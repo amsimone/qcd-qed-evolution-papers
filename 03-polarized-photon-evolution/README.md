@@ -1,10 +1,11 @@
-# Polarized photon evolution from three-loop deep-inelastic scattering
+# Polarized photon splitting functions through order \(\alpha\alpha_s^3\)
 
 [Paper PDF](paper.pdf) · [LaTeX source](paper.tex) · [Ancillary guide](anc/README.md)
 
 The package includes the full three-loop polarized photon row, the
-four-loop Mellin results, the four-loop gluon \(x\)-space kernel,
-and the fixed-scale benchmark. [Spin-one data](anc/31/spin-one.json)
+four-loop Larin row in Mellin and \(x\) space, the four-loop gluon kernel in M,
+the [finite conversion](anc/matching/) through order \(\alpha\alpha_s^2\),
+and fixed-scale BB10 benchmarks. [Spin-one data](anc/31/spin-one.json)
 give the complete first moments in both Larin and M. The [polarized
 gluon-diagonal projection](anc/gluon-diagonal-projection/PROJECTION.md)
 includes its own formulas, checks and scope.

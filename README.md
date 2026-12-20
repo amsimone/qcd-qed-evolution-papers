@@ -6,7 +6,11 @@ Manuscripts and ancillary results by Simone Amoroso, Technology Innovation Insti
 | --- | --- | --- |
 | 1. Four-loop gluon splitting functions in the Abelian limit and photon evolution through \(\alpha\alpha_s^3\) | [PDF](01-four-loop-gluon/paper.pdf) | [LaTeX](01-four-loop-gluon/paper.tex) · [Ancillary guide](01-four-loop-gluon/anc/README.md) |
 | 2. Space-like QCD–QED evolution at order \(\alpha_s^2\alpha\) | [PDF](02-mixed-three-loop-matrix/paper.pdf) | [LaTeX](02-mixed-three-loop-matrix/paper.tex) · [Numerical evaluator](02-mixed-three-loop-matrix/anc/evaluator/README.md) |
-| 3. Polarized photon evolution from three-loop deep-inelastic scattering | [PDF](03-polarized-photon-evolution/paper.pdf) | [LaTeX](03-polarized-photon-evolution/paper.tex) · [Ancillary guide](03-polarized-photon-evolution/anc/README.md) |
+| 3. Polarized photon splitting functions through order \(\alpha\alpha_s^3\) | [PDF](03-polarized-photon-evolution/paper.pdf) | [LaTeX](03-polarized-photon-evolution/paper.tex) · [Ancillary guide](03-polarized-photon-evolution/anc/README.md) |
+
+Paper 2 assembles the full unpolarized matrix at \((2,1)\). At \((3,1)\),
+Papers 1 and 3 give the unpolarized and polarized outgoing photon rows,
+respectively, with the scheme and representation coverage given in each paper.
 
 Each paper directory contains its compiled PDF, editable LaTeX source and figure files,
 and an `anc/` directory with analytic expressions, numerical data and code. The
@@ -20,12 +24,13 @@ in its directory. To check the entire collection from the repository root, run:
     python3 verify_release.py
     python3 verify_release.py --build
 
-The second command compiles each paper in a temporary directory.
+The second command compiles each paper in a clean temporary directory. Add `--tables` to run the table checks below.
 The quick numerical checks below need the Python dependencies documented
 in the corresponding ancillary guides:
 
     python3 01-four-loop-gluon/anc/scripts/recompute_b2_momentum.py --check
     python3 02-mixed-three-loop-matrix/anc/evaluator/check.py
+    python3 02-mixed-three-loop-matrix/anc/evaluator/spin2_benchmark.py
     python3 03-polarized-photon-evolution/anc/evaluate_moments.py --check
 
 The papers describe the factorization schemes, normalization and sign conventions.
@@ -36,3 +41,19 @@ projection is accompanied by its checks and the qualification on the
 independent four-loop test.
 
 The manuscript bibliography and ancillary guides credit published inputs.
+
+## Reproducing the tables and figures
+
+From the repository root, run the commands below in order to rebuild the new data products and compare the tables with the input records. For a quick check using the committed data, run just the last command.
+
+    python3 -B polarized_predictions.py
+    python3 -B matching_benchmarks.py
+    python3 -B 02-mixed-three-loop-matrix/anc/evaluator/xspace_benchmark.py
+    MPLBACKEND=Agg python3 -B plot_benchmarks.py
+    python3 -B check_tables.py
+
+The calculation uses NumPy 1.26.4, SciPy 1.13.1, SymPy 1.14.0 and mpmath 1.3.0. Plotting also needs Matplotlib. Regenerating data can change low-order digits across platforms. The SHA-256 manifests describe the distributed files.
+
+The table test compares exact coefficients and numerical cells at the precision printed in LaTeX, including the BB10 source, both finite matching convolutions and the spin-three gluon decomposition. It checks the archived inverse-transform residuals and the threshold expansion of the polarized Abelian projection. These tests share the original DIS inputs.
+
+The model evolution in Paper 2 uses a five-flavour initial condition. The finite matching examples in Papers 1 and 3 use different fixed inputs. They are separate benchmarks and should not be added to one another.

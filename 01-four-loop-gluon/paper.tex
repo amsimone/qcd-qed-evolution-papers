@@ -23,25 +23,38 @@ and photon evolution through $\alpha\alpha_s^3$}
 \begin{document}
 \maketitle
 \begin{abstract}
-We obtain two colour coefficients of the four-loop space-like QCD
-splitting matrix from deep-inelastic scattering through three loops.
-The photon parton density determines the full quark and gluon sources
-of photon evolution at orders $\alpha\alpha_s^2$ and $\alpha\alpha_s^3$.
-We also give the finite conversion from the physical photon
-integral to the $\overline{\rm MS}$ density through $\alpha\alpha_s^2$.
-Rotating two Abelian gauge fields coupled to the same current relates
-these sources to the $\CF^4$ part of $P_{gq}^{(3)}$ and the
-$\CF^3 n_f$ part of $P_{gg}^{(3)}$. In the latter, electromagnetic
-charge renormalization supplies a virtual contribution
-$23\delta(1-x)$. Both results reproduce the eleven available even
-moments through $N=22$. We give Mellin and momentum-fraction expressions
-and their endpoint checks. For the polarized quark-to-gluon kernel we
-also obtain the $\CF^4$ term in the M scheme. Its first moment agrees
-with the axial anomaly, leaving a higher-spin test open.
+We determine the $C_F^4$ contribution to the four-loop quark-to-gluon
+splitting function and the $C_F^3 n_f$ contribution to the gluon-gluon
+splitting function for general Mellin moment and in $x$ space.
+These terms enter the N$^3$LO evolution of the gluon distribution.
+We relate both coefficients to the photon parton distribution by
+rotating two Abelian gauge fields coupled to a common fermion current.
+The mixed gauge operator in this rotation accounts for the difference
+between the two projections, including the virtual term
+$23\,\delta(1-x)$ in the gluon diagonal. The structure-function
+representation of the photon distribution then reduces the calculation
+to deep-inelastic scattering through three loops. We obtain the full
+quark and gluon contributions to photon evolution through
+$\alpha\alpha_s^3$ and the finite conversion to the
+$\overline{\rm MS}$ photon density through $\alpha\alpha_s^2$.
+Both QCD coefficients reproduce all eleven published even moments
+through $N=22$ and the known general-$N$ zeta terms.
+For the helicity-dependent quark-to-gluon kernel we also derive
+the $C_F^4$ coefficient in the M scheme and recover the first moment
+implied by the axial anomaly. In a fixed-input study, incorporating
+the two unpolarized results shifts the central four-loop gluon slope
+by at most $6.3\%$ of the spread measured by the half-width of the
+two reference approximations at the sampled points.
 \end{abstract}
 \section{Introduction and conventions}
-The four-loop splitting functions are required for N$^3$LO evolution
-of parton distributions. The four-loop non-singlet splitting functions are
+The scale dependence of the gluon density couples gluon radiation
+from quarks to gluon self-mixing. Both terms enter predictions for
+gluon-initiated hard scattering through the parton luminosity.
+At N$^3$LO the corresponding evolution requires the four-loop
+space-like splitting functions. A determination of a complete colour
+coefficient at all $x$ provides information between the known moments
+and permits a direct test of the interpolation used in PDF evolution.
+The four-loop non-singlet splitting functions are
 completely known \cite{ns4}, and so is the pure-singlet quark-quark
 splitting function \cite{ps4}. For the other three flavour-singlet
 entries, existing general-$N$ results include the highest powers of
@@ -50,10 +63,11 @@ together with endpoint information
 \cite{lowmom2021,lowmom2023,gq2024,gq2025,status2026}.
 For the quark-to-gluon entry, even moments are known up to $N=22$
 \cite{gq2024,gq2025}. Its $\zeta_5$ and $\zeta_4$ parts are known for
-general $N$ \cite{gq2024,nopi}, while the status review identifies the $n_f^0$ $\zeta_3$ terms and the $n_f^1$ $\zeta_3$
-terms of $\gamma_{qg}^{(3)}$ as open \cite{gq2025,gg2026,status2026}; the all-$N$
-$\zeta_3$ results of Ref.~\cite{gq2025} explicitly exclude the $n_f^0$
-quadratic-Casimir terms, to which the coefficient studied here belongs.
+general $N$ \cite{gq2024,nopi}. The outstanding $\zeta_3$
+contributions identified in Refs.~\cite{gq2025,status2026} belong to
+the $n_f^0$ part of $\gamma_{gq}^{(3)}$ and the quadratic-Casimir
+$n_f^1$ part of $\gamma_{qg}^{(3)}$. The $\CF^4$ term belongs to the
+former.
 Here we determine this $\CF^4$ coefficient completely, including its
 rational part, from published lower-order information.
 
@@ -63,6 +77,14 @@ projection from the quark case. The pattern was first identified by
 comparing moments. Section~\ref{sec:abelian} derives the coefficients
 independently of their values at fixed spin. The photon row itself
 retains the non-Abelian colour structures discarded in these projections.
+
+The photon density provides a second application. In the MSHT20 and
+NNPDF4.0 QED analyses \cite{msht,nnpdf}, the structure-function
+representation \cite{luxprl,lux} fixes the photon input. The finite
+conversion at the input scale and the photon source in subsequent
+evolution enter at different powers of $\alpha_s$. We derive both
+from the same upper-virtuality integral and illustrate their distinct
+roles with fixed parton distributions.
 
 The same method applies to the helicity-dependent splitting functions,
 which govern the evolution of polarized parton distributions. These are
@@ -74,8 +96,9 @@ dimension~\cite{cc2022} through the anomaly relation of
 Ref.~\cite{pol3}, and of double-logarithmic small-$x$ terms in the limit
 of large $n_c$ and $n_f$~\cite{bkl}. Section~\ref{sec:polarized} gives
 the $\CF^4$ coefficient of $\Delta\gamma_{gq}^{(3)}(N)$ for general $N$.
-Its validation is weaker than in the unpolarized case, and we state
-precisely what it does and does not test.
+The first moment tests the anomaly relation. Higher moments retain
+sensitivity to the dimensional coefficient functions and to the
+finite axial renormalization.
 
 We write
 \begin{equation}
@@ -688,14 +711,60 @@ curves and quadrature refinement.}
 \label{tab:gg-refit}
 \end{table}
 
+\begin{figure}[htb]
+\centering\includegraphics[width=\linewidth]{refit-shifts.pdf}
+\caption{Change in the four-loop contribution to the gluon slope for
+the input of Table~\ref{tab:gg-refit}. The panels use different vertical
+scales. The mean sum is the $gq$ shift plus the average of the two $gg$
+shifts. Lines join the sampled points.}
+\label{fig:slope}
+\end{figure}
+
 \section{Conclusions}
-The two projections isolate different parts of the same photon
-calculation. The off-diagonal kernel follows from radiation alone,
-whereas the diagonal one retains the virtual correction. This
-distinction fixes the normalization even at the momentum moment.
-Additional fermion traces obstruct a direct extension to the other
-QCD colour factors. The full photon source remains available for
-evolution independently of that restriction.
+The structure-function representation of the photon distribution
+determines two complete colour coefficients of the four-loop singlet
+matrix, including the rational terms. The virtual subtraction explains
+why the $gg$ projection differs from a rescaling of the photon source.
+For more than one fermion trace the assignment of the electromagnetic
+charges ceases to be unique. Additional operator information is then
+needed to disentangle the QCD coefficients.
+
+The comparison with fixed moments and endpoint logarithms tests the
+analytic expressions in complementary kinematic regions. For the
+reference PDFs the largest absolute effect of the replacement in
+Fig.~\ref{fig:slope} occurs at the smallest $x$ shown, where the two
+diagonal fits respond quite differently. The common shift of the
+off-diagonal fits leaves their separation unchanged. This limits the
+gain in precision one can infer from the two exact terms alone.
+A direct odd-spin calculation would test the polarized projection
+beyond the first moment. The full-colour photon row and the finite
+matching coefficient can meanwhile be used separately in studies of
+photon-initiated processes.
+
+\appendix
+\section{Inputs and scope of the checks}
+\begin{center}\small
+\begin{tabular}{@{}p{.20\linewidth}p{.35\linewidth}p{.37\linewidth}@{}}
+\toprule
+Quantity & Determining input & Scope of comparison\\ \midrule
+Photon source & Dimensionally continued DIS coefficients and QCD evolution
+& Pole and derivative methods share the DIS inputs. The longitudinal
+sign is checked by a separate Compton calculation.\\[4pt]
+Finite conversion & Finite part of the upper integral &
+Moving the boundary tests the separation. Fixed-spin evaluations
+use the same Wilson coefficients.\\[4pt]
+$P_{gq},P_{gg}$ & Single-line and single-trace projections &
+Published moments are external. The diagonal moments suggested the
+relation. The trace test assumes self-tuning.\\[4pt]
+$\Delta P_{gq}$ & Polarized DIS and finite quark renormalization &
+The anomaly fixes the first moment. Mellin inversion tests the
+representation at higher spin.\\ \bottomrule
+\end{tabular}
+\end{center}
+We used FORM 4.3.1 \cite{form} with \texttt{harmpol} and
+\texttt{summer} from FORM packages 1.0.0 for the inverse transforms.
+The symbolic and high-precision numerical calculations use SymPy
+1.14.0 and mpmath 1.3.0.
 
 \section*{Ancillary material}
 The photon rows are supplied as \texttt{Pgamma21} and \texttt{Pgamma31}
@@ -704,7 +773,9 @@ diagonal is given in \texttt{Pgg3-cf3nf-x.frm} and its Mellin counterpart.
 The $N=2$ photon data are in \texttt{n2-result.json}.
 The gluon replacement fit and fixed-input slope benchmark are supplied
 in \texttt{gg-refit.json}.
-The following description refers specifically to the quark projection.
+The additional polarized moments at $N=23,25,27$ are collected
+with the helicity-dependent diagonal predictions in the companion
+study \cite{helicity}. The following files concern the quark projection.
 
 The ancillary files (described in \texttt{anc/README.md}) contain, for
 the unpolarized result, the general-$N$ expression \texttt{ggq3-CF4.h},
@@ -717,14 +788,17 @@ polarized result is given in the same form (\texttt{Dggq3-CF4.h},
 expansions and evaluator). Python scripts reproduce the constructions,
 the alternative derivations, the inverse transforms, the numerical
 evaluations and the checks of Secs.~\ref{sec:checks}
-and~\ref{sec:polarized}, and the re-fit of Sec.~\ref{sec:size}; with the software versions listed there, regenerated files are
-byte-identical to the shipped ones. The published
-inputs are not redistributed: a helper retrieves them from versioned
+and~\ref{sec:polarized}, and the re-fit of Sec.~\ref{sec:size}. The scripts record the
+software versions used in the calculation. A helper retrieves
+the external inputs from versioned
 arXiv source archives, the original authors' web page and the FORM
 packages release, and checks their hashes. The inverse transform
 additionally requires FORM with the \texttt{harmpol} and
 \texttt{summer} libraries \cite{hpl}.
 \begin{thebibliography}{30}
+\bibitem{helicity} S.~Amoroso,
+\emph{Polarized photon splitting functions through order $\alpha\alpha_s^3$},
+companion manuscript.
 \bibitem{luxprl} A.~Manohar, P.~Nason, G.~P.~Salam and G.~Zanderighi,
 \emph{How bright is the proton? A precise determination of the photon parton distribution function},
 \href{https://arxiv.org/abs/1607.04266}{arXiv:1607.04266}.
@@ -840,5 +914,13 @@ general gauge group: transcendental part},
 \bibitem{nscf3nf} T.~Gehrmann, A.~von~Manteuffel, V.~Sotnikov and T.-Z.~Yang,
 \emph{The $N_f\,C_F^3$ contribution to the non-singlet splitting function at four-loop order},
 \href{https://arxiv.org/abs/2310.12240}{arXiv:2310.12240}.
+\bibitem{form} B.~Ruijl, T.~Ueda and J.~A.~M.~Vermaseren,
+\emph{FORM version 4.2}, \href{https://arxiv.org/abs/1707.06453}{arXiv:1707.06453}.
+\bibitem{msht} T.~Cridge, L.~A.~Harland-Lang, A.~D.~Martin and R.~S.~Thorne,
+\emph{QED parton distribution functions in the MSHT20 fit},
+\href{https://arxiv.org/abs/2111.05357}{arXiv:2111.05357}.
+\bibitem{nnpdf} R.~D.~Ball et al.\ (NNPDF Collaboration),
+\emph{Photons in the proton: implications for the LHC},
+\href{https://arxiv.org/abs/2401.08749}{arXiv:2401.08749}.
 \end{thebibliography}
 \end{document}

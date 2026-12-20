@@ -213,3 +213,7 @@ The polarized numerical evaluator is rebuilt with
     python3 scripts/lux_polarized_numeric.py build/new-pol-numeric --dps 85 --order 110 --ratio .12 --lower 1e-12 --upper-gap 1e-14
 
 Compare `moments` with `build/lux-polarized-numeric-b-v1/evaluation.json`.
+
+## Predictions and numerical tables
+
+`gg_moments.json` includes the predictions at even spins 24, 26 and 28. The quark-to-gluon predictions are in the analytic results under `reports/`. `quark-quadrature.json` gives numerical integration controls. `refit-shifts.csv` gives changes in the gluon slope for the refit figure. `matching.csv` gives unscaled contributions to the finite shift in the photon momentum density including couplings. The last column is the maximum absolute change on quadrature refinement. See `plot_benchmarks.py` and `matching_benchmarks.py` at the collection root.

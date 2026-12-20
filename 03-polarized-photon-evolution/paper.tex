@@ -9,7 +9,7 @@
 \newcommand{\M}{\mathcal M}
 \newcommand{\Res}{\operatorname{Res}}
 \newcommand{\eps}{\epsilon}
-\title{Polarized photon evolution from three-loop\\deep-inelastic scattering}
+\title{Polarized photon splitting functions through order \(\alpha\alpha_s^3\)}
 \author{Simone Amoroso\\[3pt]
 \small\emph{Technology Innovation Institute, Abu Dhabi, United Arab Emirates}}
 \date{20 December 2026}
@@ -17,25 +17,44 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We use the leading-twist polarized photon distribution to obtain the
-space-like helicity-dependent photon splitting functions from the
-deep-inelastic structure function \(g_1\). At order \(\alpha\alpha_s^2\)
-we give the full quark and gluon sources in the M scheme, in both
-momentum-fraction and Mellin space, including their first moments. At
-order \(\alpha\alpha_s^3\) we give all sixteen colour and charge sectors
-of the off-diagonal photon row for general odd Mellin moment in the
-Larin scheme. The gluon source is invariant under the finite quark
-renormalization and includes a term proportional to the square of the
-sum of the active quark charges. We give its full momentum-fraction
-expression and find a vanishing first moment in each sector.
-In the quark source the finite M-scheme
-transformation leaves one general-moment pure-singlet input explicit.
-We determine its spin-one value from the local axial-current
-renormalization and obtain the complete first moment of the quark
-source in both schemes. We compare the dimensional pole extraction
-with a scale derivative of the structure-function representation and
-give machine-readable analytic expressions.
+We calculate the space-like splitting functions
+$\Delta P_{\gamma q}$ and $\Delta P_{\gamma g}$ governing the
+generation of a longitudinally polarized photon distribution in
+the proton through order $\alpha\alpha_s^3$. The ultraviolet part
+of the photon distribution relates these four-loop kernels to the
+three-loop Wilson coefficients of the spin structure function $g_1$.
+We determine all colour and charge structures in the Larin scheme
+in Mellin and momentum-fraction space. We perform the finite transformation to the M scheme through
+$\alpha\alpha_s^2$. At four loops the gluon kernel is invariant under
+this transformation, while the quark kernel depends on a single
+pure-singlet renormalization. At spin one the local axial current
+fixes this term and we obtain the complete moments in both schemes.
+All six gluon contributions integrate separately to zero. We also
+derive the finite matching of the polarized photon density at order
+$\alpha\alpha_s^2$. We check the pole extraction against the scale
+derivative of the structure-function integral and illustrate the
+different roles of matching and evolution with a polarized parton
+distribution at fixed scale.
 \end{abstract}
+
+\section{Introduction}
+In a longitudinally polarized proton the two photon helicities need
+not have equal densities. Their difference enters the spin dependence
+of photon-initiated scattering. Prospective measurements at an
+Electron--Ion Collider motivate a consistent treatment of the photon
+alongside quark and gluon helicities \cite{polarizedlux}. There are
+two distinct perturbative questions. At a chosen input scale one must
+convert the structure-function integral to a factorized photon density.
+Changing the scale then probes the splitting functions that generate
+this density from polarized quarks and gluons.
+
+The structure-function calculation of Ref.~\cite{polarizedlux} includes
+the leading finite conversion. The mixed two-loop kernels enter the
+coupled QCD and QED evolution studied in Ref.~\cite{mixed}. We extend
+the photon source by two QCD orders. This also probes the treatment
+of $\gamma_5$ in singlet evolution. At four loops the distinction
+between the scheme of the DIS calculation and the scheme used for
+helicity PDFs affects which quark combinations can be predicted.
 
 \section{Photon evolution and conventions}
 The polarized photon distribution can be written in terms of the inclusive
@@ -50,6 +69,11 @@ determine the photon row of the evolution matrix. We use the massless
 helicity splitting matrix through the same QCD order \cite{mvv}.
 The analysis is at first order in the electromagnetic coupling with a
 fixed number \(n_f\) of active massless quarks.
+The photon-virtuality integral supplies one additional ultraviolet
+pole. Its four-loop residue uses the three-loop DIS coefficient and
+the lower-loop coefficients at positive powers of the dimensional
+regulator. This gives the outgoing photon row through
+\(\alpha\alpha_s^3\).
 
 We use \(\Delta f=f^+-f^-\) for the longitudinal helicity
 density and the space-like evolution convention
@@ -206,7 +230,84 @@ The corresponding additive shift is
 \(-3z_{\rm ps}^{(3)}(1)/(16n_f)\).
 This determines the spin-one value of the finite conversion term.
 
+The energy--momentum tensor constrains the spin-two sum of the
+unpolarized parton operators. The helicity difference in $g_1$
+belongs to the odd-spin axial tower. A momentum sum over that row
+therefore supplies no second normalization condition.
+For example, one may change $z_{\rm ps}^{(3)}(N)/n_f$ by a finite
+term proportional to $(N-1)/(N+1)^5$. This preserves the local
+current and the leading threshold terms while changing the
+higher moments in Eq.~\eqref{eq:missing}. The change first affects
+pure-QCD splitting functions at four loops, since $\dot S$ and the
+commutator of this term with the leading kernel start at $a^4$.
+Thus the three-loop evolution input cannot select among these finite
+transformations. A consistent change of the quark densities compensates
+the corresponding change of the photon source.
+
+\section{Finite matching of the polarized photon density}
+Write $B_{\rm up}=\sum_{r\ge0}a^r\mathcal B_r$ in
+Eq.~\eqref{eq:deriv}. At the standard separation boundary the
+Born quark term is $\mathcal B_{0,q_j}(z)=2e_j^2(1-z)$, from the
+coefficient of $\epsilon$ in Eq.~\eqref{eq:kernel}. With the Born
+normalization of $g_1$ this reproduces Eq.~(6) of
+Ref.~\cite{polarizedlux}. We extract $\mathcal B_2$ from the finite
+part of Eq.~\eqref{eq:upper}. Writing the quark transformation as
+$S_q=1+aZ_1+a^2Z_2+\cdots$, we obtain
+\begin{align}
+ \mathcal B_{2,q}^{\rm M}
+ &=\mathcal B_{2,q}^{\rm L}-\mathcal B_{1,q}^{\rm L}Z_1
+    +\mathcal B_{0,q}(Z_1^2-Z_2),&
+ \mathcal B_{2,g}^{\rm M}&=\mathcal B_{2,g}^{\rm L}.
+\end{align}
+The quark entries are rows in flavour space. The pure-singlet part
+of $Z_2$ is known \cite{mvv,dis}, so the matching requires no
+three-loop axial conversion. The associated shift at fixed scale is
+\begin{equation}
+ \delta\Delta\gamma^{[2]}_{\rm con}
+ =\frac{\alpha}{2\pi}\left(\frac{\alpha_s}{4\pi}\right)^2
+ \mathcal B_2^{\rm M}\otimes\Delta f^{\rm M},
+ \label{eq:matching}
+\end{equation}
+where $\Delta f$ collects the quark plus antiquark and gluon densities.
+For instance the $C_F T_F E_2$ gluon moment at $N=3$ is
+$80953/466560+541\zeta_3/810+7\zeta_4/3$ after stripping these factors.
+
+Moving the boundary to $e^\tau\mu^2/(1-z)$ multiplies the bare
+$\ell$-loop contribution by $\exp[-(\ell+1)\epsilon\tau]$.
+Let $K_2(t)$ be the order-$a^2$ coefficient of the first term of
+Eq.~\eqref{eq:deriv} with $-\ln(1-z)$ replaced by $t-\ln(1-z)$.
+We find in Larin
+\[
+ \mathcal B_2(\tau)-\mathcal B_2(0)
+ =-\int_0^\tau dt\,K_2(t).
+\]
+The shift-dependent poles cancel and the finite coefficients of
+$\tau,\tau^2,\tau^3$ cancel those of the physical integral.
+This tests the separation of the two contributions. The six
+M-scheme functions in $x$ space reproduce their odd-spin expressions
+upon forward transformation.
+
 \section{Analytic results}
+Table~\ref{tab:coverage} summarizes the available off-diagonal kernels.
+The virtual photon entry is discussed separately below.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}llll@{}}
+ \toprule
+ Order & Source & General odd Mellin moment & Momentum fraction \\
+ \midrule
+ \((2,1)\) & Quark, gluon & M & M \\
+ \((3,1)\) & Gluon & Larin and M & Larin and M \\
+ \((3,1)\) & Quark & Larin, M with Eq.~\eqref{eq:missing} & Larin \\
+ \bottomrule
+ \end{tabular}
+ \caption{Representations supplied for the polarized quark and gluon
+ sources. The general odd branch is given for \(N\ge3\). The first
+ moments are supplied for all listed orders and schemes.}
+ \label{tab:coverage}
+\end{table}
+
 \subsection{Order \texorpdfstring{\(\alpha\alpha_s^2\)}{alpha alpha-s squared}}
 The off-diagonal row consists of six structures.
 The corresponding regular \(x\)-space functions and all odd Mellin
@@ -286,17 +387,63 @@ derivative and isolate the gluon source at fixed input.
  \label{tab:benchmark}
 \end{table}
 
+We invert the ten Larin quark coefficients on the odd branch,
+keeping the parity of each shifted harmonic sum. In the resulting
+harmonic polylogarithms the apparent endpoint distributions cancel.
+The forward Mellin transforms recover the ten input expressions.
+Their integrals at $N=1$ give a second evaluation of the limits
+discussed below. The coefficients in the M scheme require the
+finite change of quark distributions before a convolution with
+M-scheme PDFs.
+
 The all-\(N\) calculation reproduces the six lower-order coefficients
-when truncated at \(m=2\). Its highest-\(C_F\) four-loop quark and gluon
-sectors agree with separate Abelian projections of the same
-dimensionally regulated DIS input. The gluon comparison strips the
-virtual term before applying the colour replacement.
+when truncated at \(m=2\).
 The ancillary files give all six gluon sectors as regular functions
 in \(x\) space. Their forward transforms agree for general odd \(N\),
 including the endpoint distribution checks. Integration of the harmonic
 polylogarithms at spin one gives zero separately for each colour and
 charge sector.
-An independent direct four-loop calculation of the row remains open.
+
+\subsection{Endpoints of the four-loop gluon source}
+Write \(G_c(x)\) for a colour-stripped inverse Mellin transform of
+\(G^{(3)}\), and \(D_g(x)\) for the disconnected inverse transform.
+All six functions have only logarithmic growth at small \(x\) and are
+power suppressed at threshold. Table~\ref{tab:gluon-endpoints} gives the
+leading terms of the exact endpoint expansions after stripping the
+charge and colour prefactors. In particular, the disconnected term
+has only a single leading small-\(x\) logarithm and starts with a
+double logarithm times \(1-x\) at threshold.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}lrr@{}}
+ \toprule
+ Sector & Leading term as \(x\to0\) & Leading term divided by \(1-x\) as \(x\to1\) \\
+ \midrule
+ \(C_F^2 T_F\)       & \(\tfrac{1}{108} L_0^6\)   & \(\tfrac{5}{6}L_1^4\) \\
+ \(C_F C_A T_F\)     & \(-\tfrac{13}{180} L_0^6\) & \(\tfrac{2}{9}L_1^5\) \\
+ \(C_A^2 T_F\)       & \(-\tfrac{59}{270} L_0^6\) & \(-\tfrac{1}{9}L_1^5\) \\
+ \(C_F T_F^2 n_f\)   & \(\tfrac{1}{9} L_0^6\)     & \(\tfrac{4}{27}L_1^4\) \\
+ \(C_A T_F^2 n_f\)   & \(\tfrac{31}{135} L_0^5\)   & \(-\tfrac{2}{27}L_1^4\) \\
+ \(D_{33}/N_A\)      & \(c_0 L_0\)                 & \(c_1 L_1^2\) \\
+ \bottomrule
+ \end{tabular}
+ \caption{Leading logarithms of the four-loop gluon source with
+ \(L_0=\ln x\) and \(L_1=\ln(1-x)\). Each sector has a zero first moment.}
+ \label{tab:gluon-endpoints}
+\end{table}
+The disconnected coefficients are
+\begin{align*}
+ c_0&=\frac{3488}{15}+\frac{16}{3}\zeta_2-160\zeta_3
+       -\frac{2048}{75}\zeta_2^2, &
+ c_1&=16(1+\zeta_2-2\zeta_3).
+\end{align*}
+The sector files supply the subleading logarithms. The expansions and
+first moments also check the cancellations among terms with apparent
+inverse powers in the harmonic-polylogarithm representation.
+
+Appendix~\ref{app:pred} gives the relation to the Abelian QCD
+coefficients and predictions at higher spin.
 
 \subsection{First moment of the four-loop quark source}
 The general-\(N\) coefficients contain rational prefactors with
@@ -407,7 +554,7 @@ shows the gluon contribution.
   \(0.01\)  & \(0.8615\)  & \(1.8080\) & \(2.6695\)\\
   \(0.03\)  & \(1.4606\)  & \(-5.5070\) & \(-4.0464\)\\
   \(0.1\)   & \(-8.5319\) & \(-4.9063\) & \(-13.4382\)\\
-  \(0.3\)   & \(-18.649\) & \(0.2164\) & \(-18.429\)\\
+  \(0.3\)   & \(-18.6449\) & \(0.2164\) & \(-18.4285\)\\
   \bottomrule
  \end{tabular}
  \caption{Three-loop quark and gluon contributions to
@@ -439,24 +586,153 @@ analytic kernels.
 \end{figure}
 
 \FloatBarrier
-\section{Conclusions and ancillary expressions}
-The polarized structure-function representation gives the complete
-photon row at order \(\alpha\alpha_s^2\) in M and the complete row at
-order \(\alpha\alpha_s^3\) in Larin. At the latter order the gluon source,
-including the disconnected charge structure, and the quark terms
-specified in Section~\ref{sec:scheme} are also determined in M.
-Equation~\eqref{eq:missing} specifies the remaining scheme input
-to the M-scheme pure-singlet quark source.
+\subsection{Matching at the same scale}
+Table~\ref{tab:polmatch} gives the finite contribution of
+Eq.~\eqref{eq:matching} for the same polarized input as the evolution
+test. We set $\alpha=1/128$ for this comparison. At small $x$ the
+gluon controls the sign. By $x=0.3$ the quark term accounts for about
+$97\%$ of the shift. The comparison depends on the partition of
+the upper and lower integrals, and on the polarized input. The small
+size of the finite term alone places no bound on the uncertainty in
+the low-virtuality integral.
 
-The ancillary FORM expressions use weakly nested signed harmonic sums
-for general odd \(N\ge3\). The available spin-one values are tabulated
-separately. The \(x\)-space files use harmonic
-polylogarithms in the FORM \texttt{harmpol} convention.
-The Larin and M files keep each colour coefficient and charge factor
-explicit so that different flavour intervals can be assembled from the
-same expressions.
+For the convolution we use 24 equal intervals in $\ln[z/(1-z)]$.
+Increasing the Gauss--Legendre order from 16 to 32 on each interval
+and extending the upper limit from 30 to 33 changes each entry by
+less than $1.2\times10^{-7}$ in the units of the table.
+\begin{table}[htb]\centering
+\begin{tabular}{@{}rrrr@{}}\toprule
+$x$ & Quarks & Gluon & Sum\\ \midrule
+$0.001$ & $0.0573$ & $0.7240$ & $0.7813$\\
+$0.01$ & $0.0065$ & $-0.3488$ & $-0.3422$\\
+$0.03$ & $-0.5675$ & $-1.2755$ & $-1.8430$\\
+$0.1$ & $-2.3745$ & $-1.0435$ & $-3.4180$\\
+$0.3$ & $-3.1654$ & $-0.0992$ & $-3.2647$\\
+$0.5$ & $-1.9452$ & $-0.0012$ & $-1.9464$\\ \bottomrule
+\end{tabular}
+\caption{Finite shift $10^6 x\,\delta\Delta\gamma^{[2]}_{\rm con}$
+at $Q^2=4\,\mathrm{GeV}^2$ in the M scheme with the BB10
+input and the standard boundary. The electromagnetic prefactor
+is included.}
+\label{tab:polmatch}
+\end{table}
+\FloatBarrier
+\section{Conclusions}
+We have determined the two off-diagonal polarized photon kernels
+through $\alpha\alpha_s^3$ in the Larin scheme in Mellin and $x$
+space. A separate result is the finite order-$\alpha\alpha_s^2$
+matching contribution to the photon density. Both the matching and
+the scale derivative through that order can be used with M-scheme
+helicity distributions. At the next order the gluon source is
+scheme invariant for the class of transformations considered here.
+Its disconnected contribution vanishes for three light flavours
+but survives in a four-flavour calculation.
 
-\begin{thebibliography}{9}
+The local axial current determines the full first moment even though
+the finite singlet conversion at higher spin remains open. Determining
+that conversion would allow the quark contribution to be combined
+with the four-loop gluon curve in Fig.~\ref{fig:benchmark} using a
+common M-scheme input. A direct spin-three operator calculation would
+test the projections in Appendix~\ref{app:pred} independently of
+the DIS coefficients.
+
+\appendix
+\section{Abelian projections and higher moments}\label{app:pred}
+The highest-\(C_F\) quark coefficient agrees with the separate
+\(C_F^4\) projection of \(\Delta P_{gq}^{(3)}\) in Ref.~\cite{comp}.
+The endpoint expansions give a more differential check of this
+identification. With $A_{\rm L}^{(3)}(x)$ denoting the inverse
+transform of the Larin coefficient, we obtain
+\begin{align}
+ [C_F^3] A_{\rm L}^{(3)}(x)
+ &=-\frac{67}{1080}\ln^6 x + O(\ln^5 x)
+       && (x\to0),\\
+ &=-\frac{1}{12}\ln^5(1-x)+O(\ln^4(1-x))
+       && (x\to1).
+\end{align}
+All three Larin pure-singlet structures in $B^{(3)}$ vanish through
+first order in $1-x$. At threshold, multiplying the $C_F^3$ term
+by 16 reproduces every logarithm and constant through this same power
+in the M-scheme $C_F^4$ quark-to-gluon coefficient. The finite
+transformation matters away from threshold. This comparison tests
+the scheme conversion and inversion with shared DIS inputs.
+
+In the single-trace gauge sector, the photon and gluon operators
+can be compared by rotating two Abelian gauge fields into an interacting
+and a free combination. The mixed bilinear has one interacting leg,
+so its field counterterm is half the interacting diagonal's. On
+rotating back this contribution removes the virtual term from the
+off-diagonal photon entry. The diagonal receives the remaining
+field-renormalization term. With \(T_F=1/2\) absorbed in the QCD colour
+coefficient and with the QCD kernel expanded in \(\alpha_s/(4\pi)\),
+the projected relation is
+\begin{equation}
+ [C_F^3 n_f]\Delta P_{gg}^{(3)}(x)
+   =8 G_{C_F^2T_F}(x)+23\delta(1-x) .
+ \label{eq:gg-projection}
+\end{equation}
+Here the finite gauge blocks are held at unity in the definition of M.
+The regular term has a vanishing first moment and the virtual term
+gives \(23\). At \(N=3\) Eq.~\eqref{eq:gg-projection} predicts
+\begin{equation}
+ [C_F^3 n_f]\M[\Delta P_{gg}^{(3)}](3)
+ =-\frac{5029151}{373248}+\frac{23203}{324}\zeta_3
+    +\frac{125}{18}\zeta_4-\frac{260}{3}\zeta_5 .
+\end{equation}
+This is in the splitting-function sign convention. The same projection
+reproduces the corresponding known gluon coefficients through three
+loops. Both four-loop projections share the dimensional DIS input
+with the photon-row calculation. The projected four-loop gluon
+diagonal awaits a separate operator calculation in the same scheme.
+
+
+\begin{table}[htb]\centering
+\begin{tabular}{@{}rrr@{}}\toprule
+$N$ & $[C_F^4]\Delta\gamma_{gq}^{(3)}$ & $[C_F^3 n_f]\Delta\gamma_{gg}^{(3)}$\\
+\midrule
+$3$ & $171.940739$ & $9.740618$\\
+$5$ & $113.505853$ & $-5.522413$\\
+$7$ & $84.531029$ & $-12.620625$\\
+$23$ & $25.605311$ & $-22.269862$\\
+$25$ & $23.067792$ & $-22.452815$\\
+$27$ & $20.846909$ & $-22.594754$\\
+\bottomrule
+\end{tabular}
+\caption{Predictions in the anomalous-dimension convention
+$\Delta\gamma=-\M[\Delta P]$, including the diagonal virtual term.
+The expansion parameter is $\alpha_s/(4\pi)$.}
+\label{tab:oddmom}
+\end{table}
+The two columns of Table~\ref{tab:oddmom} were evaluated both from the
+projected QCD expressions and from the corresponding photon coefficients.
+The virtual term reverses sign when passing to anomalous dimensions.
+
+\section{Checks and representation of the results}
+\begin{center}\small
+\begin{tabular}{@{}p{.23\linewidth}p{.33\linewidth}p{.35\linewidth}@{}}
+\toprule
+Quantity & Input & Scope of test\\ \midrule
+Photon kernels & $g_1$ and lower-order QCD evolution &
+The pole and derivative methods share these inputs. Published
+lower orders test signs and normalizations.\\[4pt]
+Quark first moment & Odd continuation and local current &
+Direct integration of the Larin kernels tests the continuation.
+The finite axial factor is an external input.\\[4pt]
+Gluon projection & Single-trace colour relation &
+The lower orders test the operator identification. The four-loop
+comparison shares DIS data.\\[4pt]
+Finite conversion & Upper integral through two QCD loops &
+The boundary shift tests subtraction. The Mellin check tests inversion.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The ancillary files use weakly nested signed harmonic sums and
+harmonic polylogarithms \cite{hpl}. We used SymPy 1.14.0 and FORM
+4.3.1 \cite{form} with \texttt{summer} and \texttt{harmpol} from FORM
+packages 1.0.0. The numerical convolutions use mpmath 1.3.0,
+NumPy 1.26.4 and SciPy 1.13.1.
+\FloatBarrier
+\begin{thebibliography}{12}
 \small
 \setlength{\itemsep}{3pt}
 \bibitem{polarizedlux}
@@ -479,6 +755,10 @@ S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
 \emph{The three-loop splitting functions in QCD: the helicity-dependent case},
 Nucl.\ Phys.\ B \textbf{889} (2014) 351,
 \href{https://arxiv.org/abs/1409.5131}{arXiv:1409.5131}.
+\bibitem{comp}
+S.~Amoroso,
+\emph{Four-loop gluon splitting functions in the Abelian limit and photon
+evolution through \(\alpha\alpha_s^3\)}, companion manuscript.
 \bibitem{axial}
 L.~Chen and M.~Czakon,
 \emph{The \(\overline{\mathrm{MS}}\) renormalization constant of the
@@ -498,5 +778,10 @@ P.~A.~Baikov, K.~G.~Chetyrkin, J.~H.~K\"uhn and J.~Rittinger,
 J.~Bl\"umlein and H.~B\"ottcher,
 \emph{QCD analysis of polarized deep inelastic scattering data},
 \href{https://arxiv.org/abs/1005.3113}{arXiv:1005.3113}.
+\bibitem{hpl} E.~Remiddi and J.~A.~M.~Vermaseren,
+\emph{Harmonic polylogarithms},
+\href{https://arxiv.org/abs/hep-ph/9905237}{hep-ph/9905237}.
+\bibitem{form} B.~Ruijl, T.~Ueda and J.~A.~M.~Vermaseren,
+\emph{FORM version 4.2}, \href{https://arxiv.org/abs/1707.06453}{arXiv:1707.06453}.
 \end{thebibliography}
 \end{document}

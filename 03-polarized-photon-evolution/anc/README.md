@@ -1,6 +1,6 @@
 # Polarized photon kernels
 
-All coefficients multiply \((\alpha_s/2\pi)^m(\alpha/2\pi)\) for order \((m,1)\).
+The photon splitting functions multiply \((\alpha_s/2\pi)^m(\alpha/2\pi)\) for order \((m,1)\).
 The Mellin files give moments of the splitting functions with weakly nested
 signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplies
 \(\Delta q_j+\Delta\bar q_j\) for each active flavour.
@@ -18,6 +18,10 @@ signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplie
 - **31/DPgamma31-larin-N.frm** gives the full Larin row. **31/DPgamma31-M-N.frm**
   gives the full M-scheme gluon source and the known quark terms, together
   with the multiplier of \(z_{\rm ps}^{(3)}(N)\).
+- **31/DPgamq31-larin-x.frm** gives the ten quark sectors in Larin.
+  **31/quark-x-checks.json** records their forward transforms, integrals
+  at spin one, endpoint expansions and distribution checks. Use the
+  quark result with densities in the same scheme.
 - **31/DPgamg31-x.frm** gives the six charge- and colour-stripped M-scheme
   gluon coefficients and the assembled `DPgamg31x` kernel. The sector JSON
   files give the matching Mellin input, the \(x\)-space expression, and the
@@ -51,6 +55,29 @@ signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplie
 Use [evaluate_moments.py](evaluate_moments.py) to evaluate the shipped exact Mellin data.
 
 The [gluon-diagonal projection](gluon-diagonal-projection/PROJECTION.md) has a separate QCD normalization.
+
+## Finite matching and QCD predictions
+
+**matching/DB2-M-N.frm** and **matching/DB2-M-x.frm** multiply
+\((\alpha/2\pi)(\alpha_s/4\pi)^2\). They give the M-scheme
+correction to the density for a physical integral ending at
+\(\mu^2/(1-z)\). Use odd \(N\ge3\) in the Mellin file.
+**matching/polarized-B2.json** includes both schemes, sample moments
+and the cancellation of the boundary variation. **matching/matching-x-checks.json**
+records the six inversion tests. **matching/matching.csv** contains
+unscaled shifts in \(x\Delta\gamma\) including the couplings and
+the maximum absolute change under quadrature refinement.
+
+**odd-predictions.json** gives both polarized QCD projections at
+\(N=3,5,7,23,25,27\) with \(\Delta\gamma=-\mathcal M[\Delta P]\)
+and powers of \(\alpha_s/(4\pi)\). The diagonal includes the virtual term.
+Run `polarized_predictions.py` and `matching_benchmarks.py` at the collection
+root to regenerate the prediction table and the matching convolutions.
+
+The original calculation workspace uses `scripts/lux_polarized_quark31_export.py`,
+`scripts/lux_polarized_matching.py` and `scripts/lux_polarized_matching_x.py`
+for the symbolic calculation. The collection distributes their analytic outputs
+and test records. Repeating the DIS extraction requires the original workspace.
 
 ## Items to complete if the scope is extended
 

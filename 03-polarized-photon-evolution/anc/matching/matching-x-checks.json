@@ -1,0 +1,146 @@
+{
+  "A:CF*TF*NF": {
+    "first_moment": "1861/108",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-16*Z3*ell*t/9 + 32*Z3*ell/9 + 40*Z3*t/9 + 2*ell**4*t/9 - 4*ell**4/9 + 43*ell**3*t/81 - 590*ell**3/81 + 70*ell**2*t/27 - 1021*ell**2/27 + 2447*ell*t/243 - 16576*ell/243 - 24587*t/972 + 119/54",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "8*Z2**2*t/5 + 8*Z2**2/5 + 16*Z2*ell**2*t/9 + 16*Z2*ell**2/9 + 320*Z2*ell*t/27 + 224*Z2*ell/27 + 1796*Z2*t/81 + 1412*Z2/81 - 16*Z3*ell*t/9 - 16*Z3*ell/9 + 184*Z3*t/27 + 40*Z3/27 + 5*ell**4*t/27 + 5*ell**4/27 + 194*ell**3*t/81 + 170*ell**3/81 + 1256*ell**2*t/81 + 980*ell**2/81 + 11530*ell*t/243 + 9898*ell/243 - 33073*t/972 + 10945/324",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "A:CF*CA": {
+    "first_moment": "24*Z3 - 20279/432",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-44*Z2**2*ell*t/5 - 64*Z2**2*ell/5 - 202*Z2**2*t/15 + 172*Z2**2/15 - 40*Z2*Z3*t/3 + 80*Z2*Z3/3 + 2*Z2*ell**2*t + 12*Z2*ell*t - 8*Z2*ell + 22*Z2*t/3 + 124*Z2 - 4*Z3*ell**2*t + 8*Z3*ell**2 - 52*Z3*ell*t/9 + 344*Z3*ell/9 - 932*Z3*t/9 + 644*Z3/3 + 10*Z5*t/3 - 172*Z5 + 7*ell**5/45 - 11*ell**4*t/18 + 79*ell**4/18 - 425*ell**3*t/324 + 6257*ell**3/162 + 251*ell**2*t/54 + 15791*ell**2/108 - 78391*ell*t/972 + 68189*ell/243 + 60139*t/3888 - 48319/216",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "196*Z2**2*ell*t/15 + 196*Z2**2*ell/15 + 16*Z2**2*t/5 + 8*Z2**2 - 14*Z2*Z3*t/3 - 14*Z2*Z3/3 + 8*Z2*ell**3*t/9 + 8*Z2*ell**3/9 - 20*Z2*ell**2*t/9 - 44*Z2*ell**2/9 - 856*Z2*ell*t/27 - 808*Z2*ell/27 - 7813*Z2*t/81 - 5209*Z2/81 + 52*Z3*ell**2*t/3 + 52*Z3*ell**2/3 + 788*Z3*ell*t/9 + 476*Z3*ell/9 + 172*Z3*t/27 + 2512*Z3/27 - 10*Z5*t - 10*Z5 - 55*ell**4*t/108 - 55*ell**4/108 - 1163*ell**3*t/162 - 1031*ell**3/162 - 3709*ell**2*t/81 - 2941*ell**2/81 - 78313*ell*t/486 - 60661*ell/486 + 537977*t/3888 - 130697/1296",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "A:CF^2": {
+    "first_moment": "28/3 - 10*Z3",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "28*Z2**2*ell*t + 24*Z2**2*ell/5 + 524*Z2**2*t/15 - 1184*Z2**2/15 + 76*Z2*Z3*t/3 - 152*Z2*Z3/3 + 2*Z2*ell**3*t - 4*Z2*ell**3 - Z2*ell**2*t/3 - 100*Z2*ell**2/3 + 28*Z2*ell*t/3 - 110*Z2*ell/3 + 58*Z2*t/3 - 142*Z2 + 58*Z3*ell**2*t/3 - 116*Z3*ell**2/3 + 18*Z3*ell*t - 608*Z3*ell/3 + 116*Z3*t - 1294*Z3/3 + 16*Z5*t/3 + 320*Z5 - ell**5*t/15 - 8*ell**5/45 + 4*ell**4*t/9 - 14*ell**4/3 - 97*ell**3*t/36 - 75*ell**3/2 - 8*ell**2*t/3 - 1129*ell**2/12 + 607*ell*t/4 - 212*ell/3 - 3889*t/48 + 13517/24",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "-56*Z2**2*ell*t/3 - 56*Z2**2*ell/3 - 62*Z2**2*t/5 - 94*Z2**2/5 + 12*Z2*Z3*t + 12*Z2*Z3 + 4*Z2*ell**3*t/9 + 4*Z2*ell**3/9 + 8*Z2*ell**2*t + 8*Z2*ell**2 + 62*Z2*ell*t/3 + 34*Z2*ell + 93*Z2*t + 53*Z2 - 28*Z3*ell**2*t/3 - 28*Z3*ell**2/3 - 140*Z3*ell*t/3 - 20*Z3*ell - 124*Z3*t/3 - 376*Z3/3 + 60*Z5*t + 60*Z5 + ell**5*t/3 + ell**5/3 + 113*ell**4*t/36 + 31*ell**4/12 + 223*ell**3*t/18 + 77*ell**3/6 + 38*ell**2*t/3 + 80*ell**2/3 + 129*ell*t/2 + 263*ell/6 - 2065*t/16 + 643/16",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "B:CF*TF": {
+    "first_moment": "24*Z2**2/5 - 8*Z3/3 + 533/36",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-48*Z2**2*t/5 - 96*Z2**2/5 + 64*Z2*ell - 64*Z2 - 16*Z3*ell**2*t/3 + 32*Z3*ell**2/3 + 48*Z3*ell*t + 128*Z3*ell - 256*Z3*t + 272*Z3 + 4*ell**5*t/15 - 8*ell**5/15 + 5*ell**4*t/9 - 98*ell**4/9 - 16*ell**3*t/9 - 796*ell**3/9 - 100*ell**2*t/3 - 1132*ell**2/3 - 524*ell*t/3 - 3464*ell/3 + 1234*t - 1144",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "0",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "G:CA*TF": {
+    "first_moment": "0",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "16*Z2**2*ell*t/15 + 416*Z2**2*ell/15 - 28*Z2**2*t/3 + 488*Z2**2/15 - 256*Z2*Z3*t/3 - 64*Z2*Z3/3 + 40*Z2*ell**3*t/9 + 40*Z2*ell**3/9 + 24*Z2*ell**2*t + 28*Z2*ell**2 + 56*Z2*ell*t + 328*Z2*ell/3 + 52*Z2*t - 184*Z2/3 + 8*Z3*ell**2*t + 184*Z3*ell**2/3 + 536*Z3*ell*t/3 + 1112*Z3*ell/3 - 476*Z3*t + 1928*Z3/3 + 88*Z5*t/3 - 152*Z5/3 + 8*ell**5*t/15 - 34*ell**5/45 + 10*ell**4*t/9 - 148*ell**4/9 + 28*ell**3*t/9 - 454*ell**3/3 - 304*ell**2*t/3 - 2186*ell**2/3 - 280*ell*t - 6392*ell/3 + 6410*t/3 - 6544/3",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "-52*Z2**2*t/15 - 4*Z2*ell**2*t/3 + 8*Z2*ell*t/3 - 32*Z2*t/3 - 64*Z3*ell*t/3 - 16*Z3*t/3 + ell**4*t/9 + 4*ell**3*t/9 + 22*ell**2*t/3 + 28*ell*t/3 - 76*t/3",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "G:CF*TF": {
+    "first_moment": "0",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "1136*Z2**2*ell*t/15 - 784*Z2**2*ell/15 + 696*Z2**2*t/5 - 296*Z2**2/15 + 400*Z2*Z3*t/3 - 176*Z2*Z3/3 + 32*Z2*ell**3*t/9 + 32*Z2*ell**3/9 + 80*Z2*ell**2*t/3 + 112*Z2*ell**2/3 + 104*Z2*ell*t/3 + 368*Z2*ell/3 - 92*Z2*t/3 + 920*Z2/3 + 128*Z3*ell**2*t/3 + 368*Z3*ell*t/3 + 80*Z3*ell - 1876*Z3*t/3 + 216*Z3 + 16*Z5*t/3 + 304*Z5/3 - 4*ell**5*t/15 - 4*ell**5/15 - 65*ell**4/9 + 26*ell**3*t/9 - 710*ell**3/9 - 112*ell**2*t/3 - 1160*ell**2/3 + 16*ell*t/3 - 704*ell + 1648*t/3 - 2864/3",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "104*Z2**2*t/15 + 8*Z2*ell**2*t/3 - 16*Z2*ell*t/3 + 16*Z2*t + 32*Z3*ell*t/3 + 104*Z3*t/3 - 2*ell**4*t/9 + 2*ell**3*t/9 - 4*ell**2*t + 32*ell*t/3 - 80*t/3",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  }
+}

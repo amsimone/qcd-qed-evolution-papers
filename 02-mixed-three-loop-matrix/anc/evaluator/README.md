@@ -10,6 +10,11 @@ three convolution controls. The archive includes the inputs to the
 numerical evaluator. No network request, FORM run or integral reduction is
 needed to use it.
 
+Run `python3 spin2_benchmark.py` to reproduce the coupled momentum
+benchmark in the paper. It uses the unrounded numerical \(N=2\) matrix
+from the validation record and adds only the mixed coefficient to a
+leading-order QCD and QED baseline, with fixed five-flavour content.
+
 To evaluate the coefficient of
 \((\alpha_s/(2\pi))^2(\alpha/(2\pi))\) for \(N_c=3\):
 
@@ -50,3 +55,7 @@ provenance list refers to the calculation workspace.
 The evaluator supplies the mixed three-loop coefficient matrix.
 The external-charge and gluon complement terms retain the source
 qualifications in the manuscript.
+
+## Evolution on an x grid
+
+Run `python3 -B xspace_benchmark.py` here to regenerate `results/xspace_benchmark.json`. The two grids have 400 and 800 intervals in log(1/x). Each record contains the integrated charges, momentum shifts and sampled changes in x times the parton densities in the order u+, d+, s+, c+, b+, gluon, photon. The code integrates the baseline and the change with the mixed term included. It checks momentum, valence and agreement of the photon shift with `spin2_benchmark.py`. The input is analytic and the evolution uses a fixed number of active flavours.

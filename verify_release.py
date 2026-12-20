@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
@@ -31,6 +32,7 @@ def verify(paper, provenance):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--build', action='store_true', help='rebuild papers with latexmk in a temporary directory')
+    parser.add_argument('--tables', action='store_true', help='verify numerical and analytic tables')
     args = parser.parse_args()
     sources = json.loads((ROOT/'provenance.json').read_text())
     for name, provenance in sources.items():
@@ -39,10 +41,19 @@ def main():
         if args.build:
             with tempfile.TemporaryDirectory(prefix='evolution-paper-') as directory:
                 sandbox = Path(directory)/name
-                shutil.copytree(paper, sandbox)
+                shutil.copytree(paper, sandbox, ignore=shutil.ignore_patterns(
+                    'paper.pdf', 'paper.aux', 'paper.fdb_latexmk', 'paper.fls', 'paper.log',
+                    'paper.out', 'paper.synctex.gz', '__pycache__'))
                 subprocess.run(['latexmk', '-silent', '-pdf', '-halt-on-error', 'paper.tex'],
                                cwd=sandbox, check=True, stdout=subprocess.DEVNULL)
+                assert (sandbox/'paper.pdf').read_bytes().startswith(b'%PDF-')
+                log = (sandbox/'paper.log').read_text(errors='replace')
+                for issue in ('undefined references', 'undefined citations', 'Overfull'):
+                    assert issue not in log, (name, issue)
         print(f'{name} verified' + (' and rebuilt' if args.build else ''))
+
+    if args.tables:
+        subprocess.run([sys.executable, '-B', ROOT/'check_tables.py'], check=True)
 
 
 if __name__ == '__main__':

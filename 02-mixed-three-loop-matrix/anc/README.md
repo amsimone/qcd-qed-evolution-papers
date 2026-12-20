@@ -11,3 +11,7 @@ The coefficient multiplies (αₛ/2π)²(α/2π). All kernel moments are Mellin[
 * The [numerical evaluator](evaluator/README.md) computes the full matrix with the documented structural inputs. It includes the verified runtime data, a usage example, and a check of four Mellin moments, valence, momentum and three convolution cases.
 
 These data supplement the relations in the paper. A general PDF evolution solver and the individual integral reductions are outside this release.
+
+## Coupled evolution
+
+`evaluator/spin2_benchmark.py` solves the momentum equations. `evaluator/xspace_benchmark.py` evolves the corresponding five-flavour densities and supplies the data for the evolution figure. See the [evaluator guide](evaluator/README.md).
