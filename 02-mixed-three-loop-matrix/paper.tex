@@ -27,6 +27,9 @@ valence conservation in the assembled matrix. For a five-flavour
 model evolved from 10 to 100 GeV, the mixed term reduces the photon
 momentum fraction by $0.33\%$ relative to leading-order QCD and QED
 evolution.
+A fixed-scale convolution with the central MSHT20 QED fit gives
+opposite shifts to the photon and up-quark slopes over the sampled
+range.
 \end{abstract}
 
 \section{Introduction}
@@ -603,6 +606,8 @@ the effect of truncating the grid at small $x$. The photon momentum
 shift agrees with the direct spin-two solution within
 $2.1\times10^{-12}$. The numerical implementation uses NumPy 1.26.4
 and SciPy 1.13.1 for the Fourier convolutions and DOP853 integration.
+
+\input{fitted-slopes.tex}
 
 \section{Conclusions}
 The two charge assignments of a fermion loop and the two directions

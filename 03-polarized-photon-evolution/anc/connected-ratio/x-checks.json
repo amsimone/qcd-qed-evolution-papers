@@ -1,0 +1,74 @@
+{
+  "CF^2*TF": {
+    "first_moment": "135/2",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-48544*Z2**3*t/315 + 20672*Z2**3/105 + 344*Z2**2*ell**2*t/15 + 3152*Z2**2*ell**2/15 - 904*Z2**2*ell*t/5 + 1120*Z2**2*ell/3 + 436*Z2**2*t/5 + 5864*Z2**2/15 + 352*Z2*Z3*ell*t - 448*Z2*Z3*ell - 1104*Z2*Z3*t - 6208*Z2*Z3/3 + 136*Z2*ell**4*t/9 - 272*Z2*ell**4/9 - 1664*Z2*ell**3*t/9 - 3376*Z2*ell**3/9 + 3112*Z2*ell**2*t/3 - 6656*Z2*ell**2/3 - 11000*Z2*ell*t/3 - 15704*Z2*ell/3 + 4944*Z2*t - 4592*Z2 + 464*Z3**2*t/3 - 1696*Z3**2/3 + 176*Z3*ell**3*t/3 - 544*Z3*ell**3/9 - 1640*Z3*ell**2*t/3 - 464*Z3*ell**2 + 2024*Z3*ell*t - 3568*Z3*ell/3 - 7784*Z3*t/3 + 1336*Z3/3 + 608*Z5*ell*t/3 - 2368*Z5*ell/3 - 1952*Z5*t/3 - 5440*Z5/3 - ell**6*t/5 + 2*ell**6/5 + 206*ell**5*t/45 + 58*ell**5/5 - 731*ell**4*t/18 + 439*ell**4/3 + 1834*ell**3*t/9 + 3130*ell**3/3 - 1330*ell**2*t/3 + 12400*ell**2/3 - 2312*ell*t/3 + 27724*ell/3 + 3352*t + 19652/3",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "0",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "CF*CA*TF": {
+    "first_moment": "-176*Z2**2/5 - 1144*Z3/9 - 12349/54",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-976*Z2**3*t/9 + 130016*Z2**3/315 - 644*Z2**2*ell**2*t/15 + 376*Z2**2*ell**2/3 + 1036*Z2**2*ell*t/15 + 768*Z2**2*ell + 21776*Z2**2*t/45 + 6484*Z2**2/9 - 2096*Z2*Z3*ell*t/3 + 3424*Z2*Z3*ell/3 + 2584*Z2*Z3*t + 12544*Z2*Z3/3 - 100*Z2*ell**4*t/9 - 328*Z2*ell**4/9 + 2416*Z2*ell**3*t/9 - 1856*Z2*ell**3/3 - 13528*Z2*ell**2*t/9 - 38992*Z2*ell**2/9 + 110864*Z2*ell*t/27 - 412216*Z2*ell/27 - 29128*Z2*t/3 - 233032*Z2/9 - 1472*Z3**2*t/3 + 3328*Z3**2/3 - 40*Z3*ell**3*t/3 - 976*Z3*ell**3/9 + 3124*Z3*ell**2*t/9 - 14336*Z3*ell**2/9 - 15856*Z3*ell*t/9 - 84424*Z3*ell/9 + 144272*Z3*t/27 - 559312*Z3/27 + 152*Z5*ell*t/3 + 752*Z5*ell/3 + 844*Z5*t/3 - 1152*Z5 + 2*ell**6*t/9 + 16*ell**6/27 - 64*ell**5*t/9 + 208*ell**5/9 + 1985*ell**4*t/27 + 3200*ell**4/9 - 5216*ell**3*t/9 + 79016*ell**3/27 + 29176*ell**2*t/9 + 389084*ell**2/27 - 20756*ell*t/3 + 1150600*ell/27 - 28694*t/9 + 1680136/27",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "0",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  },
+  "CF*TF^2*NF": {
+    "first_moment": "64*Z2**2/5 + 416*Z3/9 + 478/27",
+    "all_N_forward_inverse_residual": "0",
+    "branch": "odd",
+    "distribution_and_boundary_residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "small_x": {
+      "expression": "-256*Z2**2*ell*t/5 + 512*Z2**2*ell/5 + 5312*Z2**2*t/45 + 1856*Z2**2/45 - 64*Z2*Z3*t + 128*Z2*Z3 - 160*Z2*ell**3*t/9 + 320*Z2*ell**3/9 + 560*Z2*ell**2*t/9 + 2624*Z2*ell**2/9 + 1376*Z2*ell*t/27 + 24992*Z2*ell/27 + 1088*Z2*t/3 + 9728*Z2/9 - 224*Z3*ell**2*t/9 + 448*Z3*ell**2/9 + 608*Z3*ell*t/9 + 4352*Z3*ell/9 - 11872*Z3*t/27 + 22688*Z3/27 - 64*Z5*t/3 + 128*Z5/3 + 32*ell**5*t/45 - 64*ell**5/45 - 160*ell**4*t/27 - 32*ell**4 + 304*ell**3*t/9 - 8320*ell**3/27 - 1808*ell**2*t/9 - 41056*ell**2/27 + 160*ell*t/3 - 127712*ell/27 + 17968*t/9 - 146528/27",
+      "through_power": 1,
+      "variable": "t=x, ell=ln(x)"
+    },
+    "large_x": {
+      "expression": "0",
+      "through_power": 1,
+      "variable": "t=1-x, ell=ln(1-x)"
+    },
+    "no_small_x_inverse_power": true,
+    "no_threshold_inverse_power": true,
+    "independent_general_N_four_loop_reference_compared": false,
+    "external_peer_review_obtained": false
+  }
+}

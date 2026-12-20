@@ -1,0 +1,65 @@
+\section{Connected quark source in terms of DIS coefficients}
+\label{app:ratio}
+The undetermined term in Eq.~\eqref{eq:missing} cancels when we
+express the connected quark source in terms of quark contributions
+to the spin structure function at fixed gluon and photon densities.
+Let $\mathcal P_{\rm ns}$ and $\mathcal P_{\rm ps}$ denote the
+connected quark coefficients of the photon row with
+$\alpha/(2\pi)$ removed and with the expansion in
+$a=\alpha_s/(4\pi)$. Their order-$a^m$ coefficients are $2^m A^{(m)}$
+and $2^m B^{(m)}$. Write
+$\mathcal P_{\rm s}=\mathcal P_{\rm ns}+n_f\mathcal P_{\rm ps}$.
+Let $C_{\rm s}=C_{\rm ns}+C_{\rm ps}$ be the corresponding
+Born-normalized $g_1$ Wilson coefficients at $\mu^2=Q^2$.
+Disconnected charge structures are excluded throughout this appendix.
+
+Each pair $(\mathcal P_i,C_i)$, for $i={\rm s},{\rm ns}$, acquires
+the same inverse finite quark factor. Hence
+\begin{equation}
+ R_{\rm ps}^{(3)}(N)=\frac1{n_f}[a^3]
+ \left(\frac{\mathcal P_{\rm s}}{C_{\rm s}}
+       -\frac{\mathcal P_{\rm ns}}{C_{\rm ns}}\right)
+ \label{eq:ratio}
+\end{equation}
+is invariant under these quark-only rotations. Let
+$p_0=(N+2)/(N(N+1))$, $d_1=[a]C_{\rm ns}$, $c_i=[a^i]C_{\rm ps}/n_f$
+and $p_1=[a]\mathcal P_{\rm ns}$. Series division gives
+\begin{equation}
+ R_{\rm ps}^{(3)}
+ =8B^{(3)}-p_0 c_3-(p_1-p_0d_1)c_2
+ -(4B^{(2)}-p_0c_2)d_1 .
+ \label{eq:ratio-expanded}
+\end{equation}
+In transforming to M the first term shifts by
+$-p_0 z_{\rm ps}^{(3)}/n_f$ by Eq.~\eqref{eq:missing}.
+Since $C_{\rm s}$ has a unit Born coefficient, $c_3$ shifts by
+$-z_{\rm ps}^{(3)}/n_f$ apart from the terms fixed at lower orders.
+The two unknown contributions therefore cancel.
+
+We evaluated Eq.~\eqref{eq:ratio-expanded} from the Larin DIS
+coefficients of Ref.~\cite{dis} and repeated it after the finite
+transformation. The exact difference vanishes in all three
+colour structures. Forward Mellin transformation of the
+$x$-space expression reproduces Eq.~\eqref{eq:ratio}.
+The apparent $N=1$ poles cancel and direct integration on the
+odd branch gives Table~\ref{tab:ratio-spin-one}.
+The Mellin and $x$-space expressions are supplied in
+\texttt{anc/connected-ratio}. A full evolution equation with
+the DIS combinations as variables also requires transforming the
+gluon coefficient and retaining the disconnected charge terms.
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+Colour factor & Coefficient of $R_{\rm ps}^{(3)}(1)$\\
+\midrule
+$C_F^2T_F$ & $135/2$\\
+$C_FC_AT_F$ & $-12349/54-(1144/9)\zeta_3-88\zeta_4$\\
+$C_FT_F^2n_f$ & $478/27+(416/9)\zeta_3+32\zeta_4$\\
+\bottomrule
+\end{tabular}
+\caption{Spin-one values for the connected combination in Eq.~\eqref{eq:ratio}.
+The coefficients use $\alpha_s/(4\pi)$ and have $\alpha/(2\pi)$ removed.}
+\label{tab:ratio-spin-one}
+\end{table}

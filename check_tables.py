@@ -123,6 +123,22 @@ def mixed():
     rows = subprocess.check_output([sys.executable,anc/'evaluator/spin2_benchmark.py'],text=True).splitlines()
     for cells, row in paired(table(TWO/'paper.tex','spin2evolution'),csv.reader(rows[1:-1])):
         compare(cells[1:],row[1:])
+    fitted = anc/'evaluator/results'
+    data = np.genfromtxt(fitted/'fitted_benchmark.csv', delimiter=',', names=True)
+    info = read(fitted/'fitted_benchmark.json')
+    assert np.all(np.diff(data['x']) > 0)
+    assert all(np.isfinite(data[name]).all() for name in data.dtype.names)
+    assert np.all(data['photon'] < 0) and np.all(data['u'] > 0)
+    for prefix, key in [('refine_', 'max_abs_quadrature_change'),
+                        ('pchip_', 'max_abs_interpolation_change')]:
+        assert np.allclose(info[key], [max(abs(data[prefix+p])) for p in info['partons']],
+                           rtol=1e-12, atol=0)
+    source = (TWO/'fitted-slopes.tex').read_text()
+    cells = re.search(r'are respectively \$\(([^)]+)\)\\times10\^\{-6\}\$', source)[1]
+    row = data[data['x'] == .01].item()
+    columns = dict(zip(data.dtype.names, row))
+    compare(cells.replace(r'\,', '').split(','),
+            [1e6*columns[k] for k in ('photon','g','u','d')])
     grids = read(anc/'evaluator/results/xspace_benchmark.json')
     lo, hi = grids['400'], grids['800']
     assert np.allclose(lo['x'],hi['x'][1::2],rtol=1e-12,atol=0)
@@ -181,9 +197,38 @@ def gluon_benchmark(anc, source):
             exact(cell,coeff)
 
 
+def connected_ratio(anc, source):
+    from polarized_predictions import moment
+
+    ratio = anc/'connected-ratio'
+    spin_one = read(ratio/'spin-one.json')
+    result = read(ratio/'connected-ratio.json')
+    inverse = read(ratio/'x-checks.json')
+    expected = spin_one['continued']
+    assert spin_one['all_poles_cancel'] and spin_one['integrals_agree']
+    assert expected.keys() == inverse.keys() == result['sectors'].keys()
+    assert result['checks']['ratio_Larin_minus_M_known'] == '0 in all three colours'
+    z2, z4 = sp.symbols('Z2 Z4')
+    for colour, cell in table(source, 'ratio-spin-one'):
+        key = colour.replace('C_', 'C').replace('T_F', 'TF').replace('n_f', 'NF')
+        key = re.sub(r'(?<!^)(?=CF|CA|TF|NF)', '*', key)
+        exact(cell, expected[key])
+    for key, rows in result['sectors'].items():
+        check = inverse[key]
+        assert check['all_N_forward_inverse_residual'] == '0'
+        assert all(value == '0' for value in check['distribution_and_boundary_residuals'])
+        assert sp.expand(sp.sympify(check['first_moment']).subs(z2**2, 5*z4/2)
+                         - sp.sympify(expected[key])) == 0
+        for n, target in result['moments'][key].items():
+            value = sum(v * (1 if k == 'rational' else sp.Symbol(k))
+                        for k, v in moment(rows, int(n)).items())
+            assert sp.expand(value - sp.sympify(target)) == 0
+
+
 def polarized():
     anc = THREE/'anc'
     source = THREE/'paper.tex'
+    connected_ratio(anc, THREE/'connected-ratio.tex')
     gluon_benchmark(anc, source)
     spin_table(table(source,'spinone'),read(anc/'21/first-moments.json'))
     first = read(anc/'31/spin-one.json')['M']

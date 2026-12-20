@@ -1,0 +1,9 @@
+{
+  "continued": {
+    "CF^2*TF": "135/2",
+    "CF*CA*TF": "-1144*Z3/9 - 88*Z4 - 12349/54",
+    "CF*TF^2*NF": "416*Z3/9 + 32*Z4 + 478/27"
+  },
+  "all_poles_cancel": true,
+  "integrals_agree": true
+}

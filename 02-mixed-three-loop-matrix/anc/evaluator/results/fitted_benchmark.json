@@ -1,0 +1,65 @@
+{
+  "set": "MSHT20qed_nnlo",
+  "data_version": 2,
+  "member": 0,
+  "Q_GeV": 10.0,
+  "alpha_s": 0.1781453,
+  "alpha": 0.0078125,
+  "n_f": 5,
+  "xf_interpolation": "cubic spline in ln(x)",
+  "comparison_interpolation": "PCHIP in ln(x)",
+  "regular_cutoffs": [
+    1e-12,
+    1e-14
+  ],
+  "normalization": "x*(alpha_s/(2*pi))^2*(alpha/(2*pi))*(P^(2,1) tensor f)",
+  "input_sha256": {
+    "MSHT20qed_nnlo_0000.dat": "9f28238fc9e2f2d269003ccd5c3d3e504e2c886718b8780490db3308a5a09e0a",
+    "MSHT20qed_nnlo.info": "78621902751f6780aa3ced293011c9baba33c4fc36ffcb4a403141e408d43822"
+  },
+  "max_abs_quadrature_change": [
+    1.1275004137257204e-11,
+    7.978092717849739e-12,
+    8.006694370112425e-12,
+    1.1448341372935402e-11,
+    7.981042626979099e-12,
+    1.0672857808310694e-10,
+    1.0384140026803088e-11
+  ],
+  "max_abs_interpolation_change": [
+    1.1722969622350707e-08,
+    3.193542111820103e-09,
+    3.1424951861689595e-09,
+    1.2057998859237587e-08,
+    3.1373486950212137e-09,
+    1.042528762009744e-08,
+    1.2529735596397869e-08
+  ],
+  "gauss_orders": [
+    12,
+    20
+  ],
+  "logit_panel_widths": [
+    1.0,
+    0.5
+  ],
+  "adaptive_check_x": 0.01,
+  "adaptive_difference": [
+    -5.3788299769069736e-14,
+    -7.03309307324609e-14,
+    -6.356313473104196e-14,
+    -9.61015867036695e-14,
+    -6.657152259156374e-14,
+    8.171411325228395e-13,
+    -2.837513142744767e-13
+  ],
+  "partons": [
+    "u",
+    "d",
+    "s",
+    "c",
+    "b",
+    "g",
+    "photon"
+  ]
+}

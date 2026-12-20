@@ -1,4 +1,4 @@
-"""Generate the two unpolarized benchmark figures from the ancillary data."""
+"""Generate the unpolarized benchmark figures from the ancillary data."""
 import csv
 import json
 from pathlib import Path
@@ -60,6 +60,26 @@ def evolution():
     fig.savefig(MATRIX/'evolution.pdf')
 
 
+def fitted():
+    path = MATRIX/'anc/evaluator/results/fitted_benchmark.csv'
+    data = np.genfromtxt(path, delimiter=',', names=True)
+    fig, axes = plt.subplots(2, 2, figsize=(6.8, 3.9), sharex=True, layout='constrained')
+    channels = [('photon', r'$\gamma$'), ('g', '$g$'), ('u', '$u^+$'), ('d', '$d^+$')]
+    for index, (ax, (key, label)) in enumerate(zip(axes.flat, channels)):
+        ax.set_xscale('log')
+        ax.axhline(0, color='0.5', lw=.6)
+        ax.grid(axis='y', alpha=.18)
+        ax.plot(data['x'], 1e6*data[key], color=colours[index], lw=1.35,
+                marker='os^D'[index], ms=2.4, label=label)
+        ax.legend(frameon=False, handlelength=1.3)
+    for ax in axes[-1]:
+        ax.set_xlabel('$x$')
+    fig.supylabel(r'$10^6\,\delta[d(xf_i)/d\ln Q^2]$', fontsize=11)
+    fig.savefig(MATRIX/'fitted-slopes.pdf')
+    plt.close(fig)
+
+
 if __name__ == '__main__':
     slopes()
     evolution()
+    fitted()

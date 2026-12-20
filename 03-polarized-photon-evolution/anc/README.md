@@ -82,6 +82,13 @@ The original calculation workspace uses `scripts/lux_polarized_quark31_export.py
 for the symbolic calculation. The collection distributes their analytic outputs
 and test records. Repeating the DIS extraction requires the original workspace.
 
+## Connected quark coefficient
+
+[Appendix B data](connected-ratio/README.md) give the connected combination
+of the photon kernels and the polarized DIS coefficients in which the
+finite pure-singlet term cancels. The release includes Mellin and x-space
+expressions and exact odd moments.
+
 ## Items to complete if the scope is extended
 
 - **M-scheme pure-singlet quark kernel at general spin.** Derive

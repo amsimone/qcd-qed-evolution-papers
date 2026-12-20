@@ -59,3 +59,20 @@ qualifications in the manuscript.
 ## Evolution on an x grid
 
 Run `python3 -B xspace_benchmark.py` here to regenerate `results/xspace_benchmark.json`. The two grids have 400 and 800 intervals in log(1/x). Each record contains the integrated charges, momentum shifts and sampled changes in x times the parton densities in the order u+, d+, s+, c+, b+, gluon, photon. The code integrates the baseline and the change with the mixed term included. It checks momentum, valence and agreement of the photon shift with `spin2_benchmark.py`. The input is analytic and the evolution uses a fixed number of active flavours.
+
+## Local slope with a fitted PDF
+
+The fitted benchmark uses the central member and metadata of the
+[MSHT20 QED NNLO grid](https://lhapdfsets.web.cern.ch/current/MSHT20qed_nnlo/)
+from CERN. Download the files MSHT20qed_nnlo_0000.dat and
+MSHT20qed_nnlo.info into the same directory, then run
+
+    python3 -B fitted_benchmark.py /path/to/MSHT20qed_nnlo
+
+The script reads the native scale knot at 10 GeV and interpolates the
+tabulated xf values in log(x). It checks the effect of changing the
+interpolator, the regular integral endpoint cut and the quadrature
+resolution. The output records the grid version, original file hashes,
+couplings, absolute slope changes and numerical differences. The CSV
+and JSON are shipped so the figure can be reproduced without downloading
+the PDF grid. Run plot_benchmarks.py from the collection root to draw it.

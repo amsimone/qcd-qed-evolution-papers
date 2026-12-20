@@ -40,7 +40,7 @@ contains an explicit pure-singlet conversion input. The complete first
 moments in both schemes are included. A [direct spin-three calculation](01-four-loop-gluon/anc/spin-three/README.md)
 confirms the \(C_F^4\) quark-to-gluon moment in Paper 1 and the corresponding
 \(C_F^3\) quark coefficient in Paper 3. The Larin comparison precedes the shared
-finite rotation. A direct gluon-diagonal test remains open.
+finite rotation. A direct gluon-diagonal test remains open. Paper 3 also supplies a connected quark combination in which the unknown finite pure-singlet term cancels against the polarized DIS coefficient.
 
 The manuscript bibliography and ancillary guides credit published inputs.
 
@@ -58,4 +58,4 @@ The calculation uses NumPy 1.26.4, SciPy 1.13.1, SymPy 1.14.0 and mpmath 1.3.0. 
 
 The table test compares exact coefficients and numerical cells at the precision printed in LaTeX, including the BB10 source, both finite matching convolutions and the spin-three gluon decomposition. It checks the archived inverse-transform residuals and the threshold expansion of the polarized Abelian projection. The spin-three check also reconstructs the direct operator result from the archived FORM logs and compares both schemes with the all-spin DIS expressions.
 
-The model evolution in Paper 2 uses a five-flavour initial condition. The finite matching examples in Papers 1 and 3 use different fixed inputs. They are separate benchmarks and should not be added to one another.
+Paper 2 includes a five-flavour model evolution and a fitted MSHT20 QED slope benchmark. The evaluator guide documents both reproduction commands. The finite matching examples in Papers 1 and 3 use different fixed inputs. They are separate benchmarks and should not be added to one another.
