@@ -41,7 +41,9 @@ Both QCD coefficients reproduce all eleven published even moments
 through $N=22$ and the known general-$N$ zeta terms.
 For the helicity-dependent quark-to-gluon kernel we also derive
 the $C_F^4$ coefficient in the M scheme and recover the first moment
-implied by the axial anomaly. In a fixed-input study, incorporating
+implied by the axial anomaly. A direct four-loop calculation of the
+gluon operator between quark states confirms the polarized result
+at spin three. In a fixed-input study, incorporating
 the two unpolarized results shifts the central four-loop gluon slope
 by at most $6.3\%$ of the spread measured by the half-width of the
 two reference approximations at the sampled points.
@@ -98,7 +100,9 @@ of large $n_c$ and $n_f$~\cite{bkl}. Section~\ref{sec:polarized} gives
 the $\CF^4$ coefficient of $\Delta\gamma_{gq}^{(3)}(N)$ for general $N$.
 The first moment tests the anomaly relation. Higher moments retain
 sensitivity to the dimensional coefficient functions and to the
-finite axial renormalization.
+finite axial renormalization. We therefore compute the spin-three
+matrix element directly and compare the two determinations before
+the finite transformation to the M scheme.
 
 We write
 \begin{equation}
@@ -483,7 +487,7 @@ The complete expression is given in the ancillary file
 \texttt{Dggq3-CF4.h}. It holds for odd $N\geq3$. At $N=1$ the apparent
 poles $1/(N-1)$ cancel, and the value is obtained from the $x$-space
 function. For example,
-\begin{equation}
+\begin{equation}\label{eq:spin3}
  \Delta G(3)=\frac{258369665}{2239488}+\frac{2285}{324}\zeta_3
              +\frac{25}{2}\zeta_4+\frac{100}{3}\zeta_5 .
 \end{equation}
@@ -532,6 +536,10 @@ Figure~\ref{fig:pol} shows $\Delta p(x)$.
  $-9/2$. The same extraction gives $3$, $-9$ and $63/2$ at the three
  lower orders, as published. The numerical integral
  of $\Delta p(x)$ agrees with $-9/2$ to $1.2\times10^{-30}$.
+\item \emph{Spin three.} An independent four-loop operator calculation
+ (Appendix~\ref{app:spin3}) reproduces Eq.~\eqref{eq:spin3}. The two
+ determinations already agree in the Larin scheme, where the direct
+ calculation requires no DIS coefficients.
 \item \emph{Internal consistency.} The exact forward Mellin transform of
  $\Delta p(x)$ reproduces $\Delta G(N)$ for general $N$. The numerical
  evaluator reproduces $\Delta G(3)$ and $\Delta G(11)$ to $10^{-35}$.
@@ -540,26 +548,20 @@ Figure~\ref{fig:pol} shows $\Delta p(x)$.
  Sec.~\ref{sec:extraction} gives the same result for arbitrary inputs.
 \end{enumerate}
 
-\paragraph{What these checks do not test.}
-The first moment is the only four-loop number available for comparison,
-and it does not probe every four-loop input. The inputs that first enter
-Eq.~\eqref{eq:master} at four loops are $b_1$, $t_{21}$, $c_3$, $q_2$
-and the $e^3$ terms of the kernel moments. The $e^3$ kernel terms enter
-multiplied by $q_0^3$, $b_1$ by $q_0^2$ and $t_{21}$ by $q_0$. Here
-$q_0\propto\Delta\gamma_{qq}^{(0)}$ vanishes at $N=1$, and every input
-is analytic there (the apparent poles at $N=1$ are removable). These
-terms therefore do not contribute to the first moment, which tests
-$c_3$, $q_2$ and the three-loop scheme conversion but not $b_1$,
-$t_{21}$ or the $e^3$ kernel terms. In the unpolarized calculation the
-corresponding $F_2$ and $F_L$ inputs come from the same ancillary files
-of Ref.~\cite{dis2022}, with the same conventions, and enter in the same
-way; there they are tested by the eleven moments of
-Sec.~\ref{sec:checks}. The polarized $b_1$, $t_{21}$ and the $e^3$
-terms of Eq.~\eqref{eq:polkernel} have no independent test here.
-Likewise, a finite $gq$ term arising first at three loops would shift
-$\Delta G$ by $z^{(3)}_{gq}q_0$ and would not be seen at $N=1$.
+\paragraph{Complementarity of the two moments.}
+The inputs entering Eq.~\eqref{eq:master} for the first time at four
+loops are $b_1$, $t_{21}$, $c_3$, $q_2$ and the $e^3$ terms of the
+kernel moments. The factors multiplying $b_1$, $t_{21}$ and the
+$e^3$ terms are proportional to $q_0^2$, $q_0$ and $q_0^3$,
+respectively. At $N=1$, $q_0\propto\Delta\gamma_{qq}^{(0)}$ vanishes
+and the other factors are regular. At $N=3$ these terms survive.
+The direct calculation therefore tests their combination with $c_3$
+and $q_2$ at a point where the anomaly supplies no constraint.
+A finite $gq$ rotation starting at three loops would also contribute
+through $z^{(3)}_{gq}q_0$ at this spin. Agreement at one such point
+does not determine the general-$N$ dependence.
 
-Nor do the small-$x$ logarithms provide a check. The infrared evolution
+The infrared evolution
 equations~\cite{ber,bv} predict physical evolution kernels, and for
 $\Delta P_{gq}$ the $\overline{\rm MS}$ leading logarithm differs from
 them by coefficient-function terms~\cite{pol3}. In the present colour
@@ -736,8 +738,10 @@ Fig.~\ref{fig:slope} occurs at the smallest $x$ shown, where the two
 diagonal fits respond quite differently. The common shift of the
 off-diagonal fits leaves their separation unchanged. This limits the
 gain in precision one can infer from the two exact terms alone.
-A direct odd-spin calculation would test the polarized projection
-beyond the first moment. The full-colour photon row and the finite
+
+For the polarized quark-to-gluon entry, the direct four-loop
+calculation at spin three tests the dimensional DIS inputs that
+drop out of the first moment. The full-colour photon row and the finite
 matching coefficient can meanwhile be used separately in studies of
 photon-initiated processes.
 
@@ -757,14 +761,16 @@ $P_{gq},P_{gg}$ & Single-line and single-trace projections &
 Published moments are external. The diagonal moments suggested the
 relation. The trace test assumes self-tuning.\\[4pt]
 $\Delta P_{gq}$ & Polarized DIS and finite quark renormalization &
-The anomaly fixes the first moment. Mellin inversion tests the
-representation at higher spin.\\ \bottomrule
+The anomaly fixes the first moment. A direct calculation tests
+spin three before the common finite conversion.\\ \bottomrule
 \end{tabular}
 \end{center}
 We used FORM 4.3.1 \cite{form} with \texttt{harmpol} and
 \texttt{summer} from FORM packages 1.0.0 for the inverse transforms.
 The symbolic and high-precision numerical calculations use SymPy
 1.14.0 and mpmath 1.3.0.
+
+\input{spin-three.tex}
 
 \section*{Ancillary material}
 The photon rows are supplied as \texttt{Pgamma21} and \texttt{Pgamma31}
@@ -858,6 +864,15 @@ companion manuscript.
 \emph{The three-loop splitting functions in QCD: the helicity-dependent case},
 Nucl.\ Phys.\ B \textbf{889} (2014) 351,
 \href{https://arxiv.org/abs/1409.5131}{arXiv:1409.5131}.
+\bibitem{offproj} J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
+\emph{The two-loop massless off-shell QCD operator matrix elements to finite terms},
+\href{https://arxiv.org/abs/2202.03216}{arXiv:2202.03216}.
+\bibitem{fieldZ} T.~Gehrmann, A.~von Manteuffel and T.-Z.~Yang,
+\emph{Renormalization of twist-two operators in covariant gauge to three loops in QCD},
+\href{https://arxiv.org/abs/2302.00022}{arXiv:2302.00022}.
+\bibitem{forcer} B.~Ruijl, T.~Ueda and J.~A.~M.~Vermaseren,
+\emph{Forcer, a FORM program for the parametric reduction of four-loop massless propagator diagrams},
+\href{https://arxiv.org/abs/1704.06650}{arXiv:1704.06650}.
 \bibitem{bmss2021} J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
 \emph{The three-loop polarized singlet anomalous dimensions from off-shell operator matrix elements},
 JHEP \textbf{01} (2022) 193,

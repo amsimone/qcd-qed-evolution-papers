@@ -632,17 +632,28 @@ The local axial current determines the full first moment even though
 the finite singlet conversion at higher spin remains open. Determining
 that conversion would allow the quark contribution to be combined
 with the four-loop gluon curve in Fig.~\ref{fig:benchmark} using a
-common M-scheme input. A direct spin-three operator calculation would
-test the projections in Appendix~\ref{app:pred} independently of
-the DIS coefficients.
+common M-scheme input. For the highest-$C_F$ quark term a direct
+four-loop calculation in Ref.~\cite{comp} confirms the spin-three
+moment. Extending this test to the gluon source would require an
+external gluon state.
 
 \appendix
 \section{Abelian projections and higher moments}\label{app:pred}
-The highest-\(C_F\) quark coefficient agrees with the separate
-\(C_F^4\) projection of \(\Delta P_{gq}^{(3)}\) in Ref.~\cite{comp}.
-The endpoint expansions give a more differential check of this
-identification. With $A_{\rm L}^{(3)}(x)$ denoting the inverse
-transform of the Larin coefficient, we obtain
+At spin three, the direct gluon-operator matrix element between
+quark states in Ref.~\cite{comp} provides a check that is independent
+of the DIS coefficient functions. With $A_{\rm L}^{(3)}$ the Larin
+coefficient, the comparison reads
+\begin{equation}
+ -16[C_F^3]A_{\rm L}^{(3)}(N{=}3)
+ =\frac{316408625}{2239488}-\frac{1795}{324}\zeta_3
+   +\frac{25}{2}\zeta_4+\frac{100}{3}\zeta_5 .
+\end{equation}
+The factor $-16$ converts from our coupling normalization and
+splitting-function sign to the QCD anomalous dimension. Applying
+the same finite non-singlet rotation to both results gives the
+first quark-to-gluon entry of Table~\ref{tab:oddmom}.
+
+For the inverse Mellin transform $A_{\rm L}^{(3)}(x)$ we obtain
 \begin{align}
  [C_F^3] A_{\rm L}^{(3)}(x)
  &=-\frac{67}{1080}\ln^6 x + O(\ln^5 x)
@@ -681,7 +692,7 @@ gives \(23\). At \(N=3\) Eq.~\eqref{eq:gg-projection} predicts
 \end{equation}
 This is in the splitting-function sign convention. The same projection
 reproduces the corresponding known gluon coefficients through three
-loops. Both four-loop projections share the dimensional DIS input
+loops. The two general-spin projections share the dimensional DIS input
 with the photon-row calculation. The projected four-loop gluon
 diagonal awaits a separate operator calculation in the same scheme.
 
@@ -698,7 +709,7 @@ $25$ & $23.067792$ & $-22.452815$\\
 $27$ & $20.846909$ & $-22.594754$\\
 \bottomrule
 \end{tabular}
-\caption{Predictions in the anomalous-dimension convention
+\caption{Odd moments in the anomalous-dimension convention
 $\Delta\gamma=-\M[\Delta P]$, including the diagonal virtual term.
 The expansion parameter is $\alpha_s/(4\pi)$.}
 \label{tab:oddmom}
@@ -718,6 +729,9 @@ lower orders test signs and normalizations.\\[4pt]
 Quark first moment & Odd continuation and local current &
 Direct integration of the Larin kernels tests the continuation.
 The finite axial factor is an external input.\\[4pt]
+Quark projection & Spin-three operator matrix element~\cite{comp} &
+The direct Larin result tests the $C_F^3$ part of $A^{(3)}$.
+The M conversion is shared.\\[4pt]
 Gluon projection & Single-trace colour relation &
 The lower orders test the operator identification. The four-loop
 comparison shares DIS data.\\[4pt]

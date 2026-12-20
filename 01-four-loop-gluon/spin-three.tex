@@ -1,0 +1,88 @@
+\section{Direct calculation of the polarized moment at spin three}
+\label{app:spin3}
+
+We calculate the forward matrix element of the spin-three gluon
+operator between off-shell quark states in Feynman gauge. We retain
+only $\CF^L$ at $L$ loops and set $a=\CF\alpha_s/(4\pi)$. In this
+projection there are no closed fermion loops or gauge-field
+self-interactions. With $p$ the external momentum, $\Delta^2=0$ and
+$D=4-2e$, we use the physical Larin projector of
+Ref.~\cite{offproj}, Eq.~(31). For the amputated vertex $V$ it reads
+\begin{equation}
+ -\frac{\varepsilon_{\mu\nu\rho\sigma}p^\rho\Delta^\sigma}
+ {4(D-2)(D-3)(\Delta\cdot p)^5}
+ \,{\rm tr}\!\left[
+ \big((\Delta\cdot p)\not p+p^2\not\!\Delta\big)
+ \gamma^\mu\gamma^\nu V\right] .
+\end{equation}
+The term proportional to $p^2$ removes the equation-of-motion contribution.
+Contracting the two Levi-Civita tensors in $D$ dimensions and
+projecting the rank-five traceless tensor reduces the problem to
+massless propagator integrals. We use FORM 4.3.1~\cite{form} and
+\textsc{Forcer}~\cite{forcer} (revision \texttt{68a30bfb}).
+
+At four loops the eight ordered vertices on the quark line admit
+74 pairings in which every internal quark cut is crossed by a gauge
+line. Marking the line carrying the operator gives 296 diagrams.
+Reflection leaves 26 invariant and pairs the other 270. We checked
+the reflection of the $D$-dimensional numerator for each of the
+161 representatives before using these multiplicities. A separate
+Dirac-algebra implementation agrees term by term with the FORM
+traces for all 35 gluon insertions through three loops and four
+four-loop diagrams.
+
+Let $Q$ and $H$ denote the bare projected quark and gluon vertices,
+with tree values 1 and 0. For $Q$ we include the one- and two-gauge-field
+vertices from the covariant derivatives. In the normalization of
+Ref.~\cite{fieldZ}, App.~D, the external quark field contributes
+\begin{equation}
+ Z_\psi=1-\frac{a}{e}
+ +a^2\left(\frac{1}{2e^2}+\frac{3}{4e}\right)
+ -a^3\left(\frac{1}{6e^3}+\frac{3}{4e^2}
+           +\frac{1}{2e}\right)+O(a^4).
+\end{equation}
+Here $\mathcal{Z}$ denotes minimal subtraction and $Z_{qq}$ the finite
+rotation. The beta function vanishes in this colour projection and $\mathcal{Z}_{gg}=1$.
+We determine the pole counterterms $\mathcal{Z}_{qq}-1$ and $\mathcal{Z}_{gq}$ by requiring
+$Z_\psi \mathcal{Z}_{qq}Q$ and $Z_\psi(H+\mathcal{Z}_{gq}Q)$ to be finite. Thus
+$\Delta\gamma^{\rm L}_{gq}= [e^{-1}]\,a\,\partial_a \mathcal{Z}_{gq}$
+in the convention of this paper. Both quark-column entries reproduce
+Ref.~\cite{pol3} through three loops after the finite conversion.
+
+Write $S_{-j}=[a^4e^{-j}]H$ at unit Euclidean virtuality and
+renormalization scale. The pole equation
+$e a\,\partial_a \mathcal{Z}_{gq}=\Delta\gamma^{\rm L}_{gq}\mathcal{Z}_{qq}$
+fixes $S_{-4},S_{-3},S_{-2}$ from lower orders. All three coefficients
+in Table~\ref{tab:direct} agree exactly with this prediction.
+The simple pole supplies new information. In particular, the
+$\zeta_2$ term in $S_{-1}$ cancels in the anomalous dimension.
+
+\begin{table}[htb]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Rational & $\zeta_2$ & $\zeta_3$ & $\zeta_4$ & $\zeta_5$\\
+\midrule
+\csname @@input\endcsname spin-three-poles.tex
+\bottomrule
+\end{tabular}
+\caption{Spin-three quark-to-gluon matrix element. The first four
+rows give the bare poles before field and operator renormalization.
+The last two give the $\CF^4$ coefficient of the anomalous dimension
+in the Larin and M schemes, respectively.}
+\label{tab:direct}
+\end{table}
+
+The Larin result agrees with the DIS extraction before applying the
+finite quark renormalization. At this spin the common input from
+Ref.~\cite{dis2022} is
+\begin{equation}
+ Z_{qq}(3)=1-\frac23 a+\frac{241}{108}a^2
+ +\left(\frac{232}{9}\zeta_3-\frac{469}{3888}\right)a^3+O(a^4).
+\end{equation}
+Expanding $\Delta\gamma_{gq}^{\rm L}/Z_{qq}$ reproduces
+Eq.~\eqref{eq:spin3} separately for the rational term and each zeta
+value. The pure-singlet rotation cannot contribute to this colour
+factor. The directory \texttt{anc/spin-three} contains the FORM inputs,
+the Laurent coefficients and a script to repeat the subtraction.

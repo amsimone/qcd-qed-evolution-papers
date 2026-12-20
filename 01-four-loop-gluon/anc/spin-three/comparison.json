@@ -1,0 +1,31 @@
+{
+  "direct": {
+    "bare": "1567691*z2/(93312*ep) + 2078243*z3/(14580*ep) + 37*z4/(72*ep) - 399*z5/ep + 1070427913/(134369280*ep) + 25805*z2/(15552*ep**2) + 37*z3/(108*ep**2) - 191602585/(4478976*ep**2) - 1567691/(186624*ep**3) - 25805/(31104*ep**4)",
+    "Larin": "-1795*z3/324 + 25*z4/2 + 100*z5/3 + 316408625/2239488",
+    "M": "2285*z3/324 + 25*z4/2 + 100*z5/3 + 258369665/2239488"
+  },
+  "DIS": "2285*z3/324 + 25*z4/2 + 100*z5/3 + 258369665/2239488",
+  "difference": "0",
+  "residuals": {
+    "z2": "0",
+    "z3": "0",
+    "z4": "0",
+    "z5": "0",
+    "rational": "0"
+  },
+  "value": "171.9407388606310929582",
+  "DIS_Larin": "-1795*z3/324 + 25*z4/2 + 100*z5/3 + 316408625/2239488",
+  "difference_Larin": "0",
+  "residuals_Larin": {
+    "z2": "0",
+    "z3": "0",
+    "z4": "0",
+    "z5": "0",
+    "rational": "0"
+  },
+  "references": {
+    "01-four-loop-gluon/anc/reports/lux-polarized-v1/full-result.json": "add9559369bdd610c020e857dca6d0639f57e9dc639177ed3b3fb6b4df5e9236",
+    "03-polarized-photon-evolution/anc/odd-predictions.json": "b9e443872f1d57cfcb5ca7e6f330a0c2a972c644ad7a413993b682c14ee816f7",
+    "03-polarized-photon-evolution/anc/31/larin-result.json": "6782405f2ca01d63fcf052ef5553f020382669329abf168aab829271662dcd17"
+  }
+}

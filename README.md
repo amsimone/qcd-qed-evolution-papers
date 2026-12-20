@@ -28,6 +28,7 @@ The second command compiles each paper in a clean temporary directory. Add `--ta
 The quick numerical checks below need the Python dependencies documented
 in the corresponding ancillary guides:
 
+    python3 -B 01-four-loop-gluon/anc/spin-three/audit.py
     python3 01-four-loop-gluon/anc/scripts/recompute_b2_momentum.py --check
     python3 02-mixed-three-loop-matrix/anc/evaluator/check.py
     python3 02-mixed-three-loop-matrix/anc/evaluator/spin2_benchmark.py
@@ -36,9 +37,10 @@ in the corresponding ancillary guides:
 The papers describe the factorization schemes, normalization and sign conventions.
 In the polarized paper the four-loop M-scheme quark result at general spin
 contains an explicit pure-singlet conversion input. The complete first
-moments in both schemes are included. The polarized gluon-diagonal
-projection is accompanied by its checks and the qualification on the
-independent four-loop test.
+moments in both schemes are included. A [direct spin-three calculation](01-four-loop-gluon/anc/spin-three/README.md)
+confirms the \(C_F^4\) quark-to-gluon moment in Paper 1 and the corresponding
+\(C_F^3\) quark coefficient in Paper 3. The Larin comparison precedes the shared
+finite rotation. A direct gluon-diagonal test remains open.
 
 The manuscript bibliography and ancillary guides credit published inputs.
 
@@ -54,6 +56,6 @@ From the repository root, run the commands below in order to rebuild the new dat
 
 The calculation uses NumPy 1.26.4, SciPy 1.13.1, SymPy 1.14.0 and mpmath 1.3.0. Plotting also needs Matplotlib. Regenerating data can change low-order digits across platforms. The SHA-256 manifests describe the distributed files.
 
-The table test compares exact coefficients and numerical cells at the precision printed in LaTeX, including the BB10 source, both finite matching convolutions and the spin-three gluon decomposition. It checks the archived inverse-transform residuals and the threshold expansion of the polarized Abelian projection. These tests share the original DIS inputs.
+The table test compares exact coefficients and numerical cells at the precision printed in LaTeX, including the BB10 source, both finite matching convolutions and the spin-three gluon decomposition. It checks the archived inverse-transform residuals and the threshold expansion of the polarized Abelian projection. The spin-three check also reconstructs the direct operator result from the archived FORM logs and compares both schemes with the all-spin DIS expressions.
 
 The model evolution in Paper 2 uses a five-flavour initial condition. The finite matching examples in Papers 1 and 3 use different fixed inputs. They are separate benchmarks and should not be added to one another.

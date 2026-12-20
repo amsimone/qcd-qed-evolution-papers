@@ -88,7 +88,7 @@ harmonic-sum algebra. The construction fits nothing.
 
 - Python 3.9 or later, with `sympy==1.14.0` and `mpmath==1.3.0` (`pip install -r requirements.txt`).
   The optional figure of the re-fit also needs numpy and matplotlib.
-- Only the inverse Mellin transform also needs FORM (version 4.3.1 was used) and the `harmpol` and `summer`
+- For the DIS construction the inverse Mellin transform also needs FORM (version 4.3.1 was used) and the `harmpol` and `summer`
   libraries of https://github.com/form-dev/form-packages/tree/v1.0.0 . Set the environment variable `FORM`
   to the FORM executable, or put `form` on `PATH`.
 
@@ -217,3 +217,11 @@ Compare `moments` with `build/lux-polarized-numeric-b-v1/evaluation.json`.
 ## Predictions and numerical tables
 
 `gg_moments.json` includes the predictions at even spins 24, 26 and 28. The quark-to-gluon predictions are in the analytic results under `reports/`. `quark-quadrature.json` gives numerical integration controls. `refit-shifts.csv` gives changes in the gluon slope for the refit figure. `matching.csv` gives unscaled contributions to the finite shift in the photon momentum density including couplings. The last column is the maximum absolute change on quadrature refinement. See `plot_benchmarks.py` and `matching_benchmarks.py` at the collection root.
+
+## Spin-three operator calculation
+
+[The direct calculation](spin-three/README.md) provides the independent four-loop
+check in Appendix B. Run `python3 -B spin-three/audit.py` here to reproduce the
+subtraction from FORM logs. The archive includes the graph generator, the
+projected FORCER inputs and the exact lower-order matrix elements. A fresh
+integral reduction needs FORM and FORCER. Replaying the logs needs only SymPy.

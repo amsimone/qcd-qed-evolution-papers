@@ -71,6 +71,9 @@ the maximum absolute change under quadrature refinement.
 **odd-predictions.json** gives both polarized QCD projections at
 \(N=3,5,7,23,25,27\) with \(\Delta\gamma=-\mathcal M[\Delta P]\)
 and powers of \(\alpha_s/(4\pi)\). The diagonal includes the virtual term.
+At spin three the [direct quark-state calculation](../../01-four-loop-gluon/anc/spin-three/README.md)
+checks the quark-to-gluon entry and the Larin coefficient `A:CF^3`.
+The gluon diagonal requires a separate external-gluon calculation.
 Run `polarized_predictions.py` and `matching_benchmarks.py` at the collection
 root to regenerate the prediction table and the matching convolutions.
 
@@ -85,6 +88,6 @@ and test records. Repeating the DIS extraction requires the original workspace.
   \(z_{\rm ps}^{(3)}(N)\) for the same finite quark transformation and
   apply the stored multiplier. The spin-one value must reproduce the
   local axial-current conversion and the complete quark first moment.
-- **Direct four-loop check.** Compute a spin-three matrix element for the
+- **Direct four-loop gluon check.** Compute a spin-three matrix element for the
   photon operator with an incoming gluon. Compare the separate colour and
   charge coefficients with **31/gluon-moments.json**.

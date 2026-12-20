@@ -220,6 +220,7 @@ def polarized():
 
 
 if __name__ == '__main__':
+    subprocess.run([sys.executable, '-B', ONE/'anc/spin-three/check_release.py'], check=True)
     for check in (gluon,mixed,polarized):
         check()
         print(check.__name__, 'tables verified')
