@@ -1,0 +1,6 @@
+{
+  "regular": "0",
+  "virtual": "46",
+  "stripped_coefficient": "CF^3 TF nf",
+  "method": "exact HPL primitive and endpoint limits, with zero constant at x=0"
+}

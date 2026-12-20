@@ -1,0 +1,77 @@
+[
+  {
+    "url": "https://arxiv.org/src/2208.14325v1",
+    "destination_prefix": "external/arxiv-2208.14325v1",
+    "files": {
+      "external/arxiv-2208.14325v1/formulae/eqs_l1.tex": "3eded248d0a3ea1595347b5278d1d61baa71c80bbbc3b167fd3868d52b9460a5",
+      "external/arxiv-2208.14325v1/formulae/poly_l1.tex": "c20995d9178d444107a611ef43ccb1d0170278f4558a1cef187d6dd8afc210a8",
+      "external/arxiv-2208.14325v1/formulae/eqs_l2-F2uFL.tex": "24dc118e046a719490bfa5274735290cc5262bd415f0774de35e41ffc0da83a1",
+      "external/arxiv-2208.14325v1/formulae/poly_l2-F2uFL.tex": "720bd03b1887e4eb3664d4ef95d49cca56bfed80a204a343108d29f205f4fb6d",
+      "external/arxiv-2208.14325v1/anc/Nspace.m": "a675cfddac891e32034de3b43c770d7b2518ca8a84bc35ea597ff35fa6fa0e69",
+      "external/arxiv-2208.14325v1/formulae/eqs_l2-g1.tex": "155b1ed0577475bf2eefef4e89f14210ee26858ef7ec92e0a39cf41f0af3c682",
+      "external/arxiv-2208.14325v1/formulae/poly_l2-g1.tex": "f509dd810cb20223e8e62ae6d24c7c9538ea0d0debee5fb64db040c9ef16963f",
+      "external/arxiv-2208.14325v1/paper.tex": "d0b4494d951a94ca298c5d6dc15a91f2bdd6851784270111d81ffbab6619bc6e"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/hep-ph/0403192v1",
+    "destination_prefix": "external/arxiv-hep-ph-0403192v1",
+    "files": {
+      "external/arxiv-hep-ph-0403192v1/hepres.h": "1b648afa3661fdef408590f215b2af823b71763edea8f9e7a7e103fea2fc49df"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/hep-ph/0504242v1",
+    "destination_prefix": "external/arxiv-hep-ph-0504242v1",
+    "files": {
+      "external/arxiv-hep-ph-0504242v1/MVV6.tex": "3e0164038d37041c452ab902d78400a3e0758e5a7dd1af0b620702e62a8715fe",
+      "external/arxiv-hep-ph-0504242v1/hepres3.h": "ddfc88aea4606a4657bf582a0c66e717d704cff0338ded74e188b0206095178f"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/2404.09701v1",
+    "destination_prefix": "external/arxiv-2404.09701v1",
+    "files": {
+      "external/arxiv-2404.09701v1/anc/FHMPVgq-anc.h": "0730851f241e78b71a1df613f7c0cc12dc0f4b31bdf7251d61fd8721e0519dbe",
+      "external/arxiv-2404.09701v1/FHMPVgq.tex": "af62b450fcf8bb4b0f75a796e6e2bc7aefac93c45cb57322e339418f30b5b003"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/2512.10783v1",
+    "destination_prefix": "external/arxiv-2512.10783v1",
+    "files": {
+      "external/arxiv-2512.10783v1/anc/gij3N22.h": "21a56f526abb3d9a02af08c9c9893796c00e3790d5e3e855b6a3c66daef84f8c",
+      "external/arxiv-2512.10783v1/anc/xPgq3a.f": "7ced6343b904afa4f84d19f00126f67068436c1b8204f73baca5a6a6672c702c",
+      "external/arxiv-2512.10783v1/SplitSG22.tex": "a62624b260a3389f8f512810275228b7a897b0bca5818744874890165247f7dd"
+    }
+  },
+  {
+    "url": "https://codeload.github.com/form-dev/form-packages/tar.gz/refs/tags/v1.0.0",
+    "destination_prefix": "external/form-packages-1.0.0",
+    "files": {
+      "external/form-packages-1.0.0/harmpol/harmpol.h": "79e506fc20ce2b2c955dd5d616b5968da2111b1f27b54ac1257c8e8d468aad9f",
+      "external/form-packages-1.0.0/summer/summer.h.gz": "6699d592e92804dde143422d396d4eb7118129f7be38180e40d9cd1a22b8d71f"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/1409.5131v1",
+    "destination_prefix": "external/arxiv-1409.5131v1",
+    "files": {
+      "external/arxiv-1409.5131v1/dPij012MN.h": "2d08d37a4352b18fe268810e894d941a082ce0b132c9ce8c1ed2accbb8f94482"
+    }
+  },
+  {
+    "url": "https://arxiv.org/src/2201.01797v2",
+    "destination_prefix": "external/arxiv-2201.01797v2",
+    "files": {
+      "external/arxiv-2201.01797v2/anc/Zms5L_Results.m": "d98e3197de660408edf9fd84d37818f1e49b6342b2867e8c10d8bc49a3156e06"
+    }
+  },
+  {
+    "url": "https://www.liverpool.ac.uk/~avogt/hepres.h",
+    "plain_file": true,
+    "files": {
+      "external/official-vogt-hepres.h": "f5fd1ae6f75cdd0c759a0a20378c06aa70e297827cfa8d155541c510e85a217d"
+    }
+  }
+]

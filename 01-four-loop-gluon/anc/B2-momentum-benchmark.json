@@ -1,0 +1,32 @@
+{
+  "observable": "additive finite conversion contribution to the photon momentum fraction at fixed scale",
+  "quantity": "B_i(N=2)*(alpha/2pi)*(alpha_s/4pi)^i",
+  "boundary": "mu^2/(1-z)",
+  "input": "arXiv:2410.08089v1, Eq. (18)",
+  "nf": 4,
+  "alpha": 0.0078125,
+  "alpha_s": 0.2,
+  "up_type_singlet_fraction": 0.5,
+  "input_moments": {
+    "singlet": 0.5357844533329916,
+    "gluon": 0.4671676553811698,
+    "charge_weighted_singlet": 0.14882901481471988
+  },
+  "values": {
+    "0": {
+      "quark": -6.168456610223852e-05,
+      "gluon": 0.0,
+      "total": -6.168456610223852e-05
+    },
+    "1": {
+      "quark": 1.5829048285914736e-05,
+      "gluon": -2.694849190902596e-06,
+      "total": 1.313419909501214e-05
+    },
+    "2": {
+      "quark": -1.7767086621866921e-06,
+      "gluon": -2.0248782747468167e-06,
+      "total": -3.801586936933509e-06
+    }
+  }
+}

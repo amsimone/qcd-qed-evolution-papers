@@ -1,0 +1,205 @@
+{
+  "normalization": "P21 in (alpha_s/(2*pi))^2 alpha/(2*pi); coefficient of TF CA sum_i Qi^2",
+  "source_relation": "Pgg_CA = QCD_Pgg2_CFCA_nf/4 - Pgamma,g_CA - P_g,gamma_CFCA_Nc_CF_CA_charge_trace_stripped + (133/72)*delta(1-x)",
+  "regular_xspace_HPL": [
+    {
+      "word": [],
+      "coefficient": "(-144*Z2**2*x**2 - 264*Z2**2*x - 1040*Z2*x**2 + 300*Z2*x - 240*Z3*x**3 - 240*Z3*x**2 - 480*Z3*x + 400*Z3 + 495*x**3 - 495*x**2 + 770*x - 495)/(30*x)"
+    },
+    {
+      "word": [
+        -1
+      ],
+      "coefficient": "(-8*Z2*x**3 + 24*Z2*x**2 + 24*Z2*x - 8*Z2)/(3*x)"
+    },
+    {
+      "word": [
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "(-16*x**3 + 48*x**2 + 48*x - 16)/(3*x)"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "coefficient": "-134*x/3 - 134/3"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "(8*x**3 - 24*x**2 - 24*x + 8)/(3*x)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "coefficient": "16*Z3*x + 10*x**2/3 + 8*x - 2"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "coefficient": "-8*Z2*x + 8*Z2"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "16 - 16*x"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "16*x**2/3 - 16"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "8*x - 8"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "coefficient": "104*x/3"
+    },
+    {
+      "word": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "-16"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "coefficient": "8*Z2*x + 8*Z2 - 10*x - 10"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-8*x - 8"
+    },
+    {
+      "word": [
+        1
+      ],
+      "coefficient": "(-8*Z2*x**3 - 24*Z2*x**2 + 24*Z2*x + 8*Z2 + 10*x**3 + 30*x**2 - 30*x - 10)/(3*x)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "coefficient": "(8*x**3 + 24*x**2 - 24*x - 8)/(3*x)"
+    }
+  ],
+  "plus_coefficient": "8*Z3 - 55/6",
+  "delta_coefficient": "-3/2",
+  "generic_even_N_harmonic_sums": [
+    {
+      "harmonic_indices": [],
+      "coefficient": "(-9*N**6 - 27*N**5 + 96*N**4*Z3 - 143*N**4 + 192*N**3*Z3 - 241*N**3 + 336*N**2*Z3 - 310*N**2 + 240*N*Z3 - 194*N + 288*Z3 - 24)/(6*N**6 + 18*N**5 + 6*N**4 - 18*N**3 - 12*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        -3
+      ],
+      "coefficient": "(8*N**2 + 8*N + 16)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        -2
+      ],
+      "coefficient": "(-2*N**6 - 6*N**5 - 2*N**4 + 6*N**3 + 52*N**2 + 48*N + 32)/(N**8 + 4*N**7 + 4*N**6 - 2*N**5 - 5*N**4 - 2*N**3)"
+    },
+    {
+      "harmonic_indices": [
+        1
+      ],
+      "coefficient": "(-48*N**6*Z3 + 55*N**6 - 144*N**5*Z3 + 165*N**5 - 48*N**4*Z3 + 55*N**4 + 144*N**3*Z3 - 165*N**3 + 96*N**2*Z3 - 170*N**2 - 60*N - 120)/(6*N**6 + 18*N**5 + 6*N**4 - 18*N**3 - 12*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        -2
+      ],
+      "coefficient": "(-16*N**2 - 16*N - 32)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        3
+      ],
+      "coefficient": "(-8*N**2 - 8*N - 16)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    }
+  ],
+  "generic_even_N_domain": "Every even integer N>=2; exact full-distribution Mellin transform",
+  "full_distribution_exact_Mellin_transform_proved": true,
+  "N2_moment": "343/72 - 6*Z3",
+  "six_independent_moment_controls": [
+    {
+      "N": 2,
+      "moment": "343/72 - 6*Z3",
+      "residual": "0"
+    },
+    {
+      "N": 4,
+      "moment": "7049/432 - 783*Z3/50",
+      "residual": "0"
+    },
+    {
+      "N": 6,
+      "moment": "1440457/70560 - 4698*Z3/245",
+      "residual": "0"
+    },
+    {
+      "N": 8,
+      "moment": "3169910287/137168640 - 162587*Z3/7560",
+      "residual": "0"
+    },
+    {
+      "N": 10,
+      "moment": "173952998437/6915585600 - 4436623*Z3/190575",
+      "residual": "0"
+    },
+    {
+      "N": 12,
+      "moment": "417783882091447/15583119552000 - 28951453*Z3/1171170",
+      "residual": "0"
+    }
+  ],
+  "Mellin_pair_provenance": "Linear combination of the exact author QCD x/N pair and the independently checked LUX x/N pair, including the stated delta term. No Laurent-polynomial Mellin restriction is imposed on the diagonal regular part. Subtract the independently derived and exactly Mellin-certified incoming-gluon pair.",
+  "incoming_gluon_function_subtracted": true,
+  "physical_gluon_diagonal_complete": true,
+  "incoming_gluon_CFCA_exact_derived": true,
+  "target_moments_used_to_fit_coefficients": false,
+  "momentum_constraint_used_to_fill_function": false,
+  "independent_native_three_loop_gg_integration_claimed": false
+}

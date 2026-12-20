@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-13",
+  "paper": "The C_F^4 contribution to the four-loop quark-to-gluon splitting function from the photon-PDF identity",
+  "checks": {
+    "form_vs_paper_N2": {
+      "statement": "The FORM attachment of hep-ph/0504242, evaluated in full at N=2 (theta(N-3)=0, delta rows plus theta-less den(1+N) rows), equals the printed paper in every sector. Reading only the delta rows produces an apparent difference; it is not a source discrepancy.",
+      "rows": [
+        {
+          "coefficient": "c2qq3",
+          "colour": "CF^3",
+          "N": 2,
+          "paper": "-50864*z3/405 + 64*z4/3 + 416*z5/3 - 201577/7290",
+          "form_full_expression_at_N2": {
+            "1": "-201577/7290",
+            "z3": "-50864/405",
+            "z4": "64/3",
+            "z5": "416/3"
+          },
+          "form_delta_rows_only": {
+            "1": "-201577/7290",
+            "z3": "-33584/405",
+            "z4": "64/3",
+            "z5": "2336/3"
+          },
+          "full_minus_paper_residual": "0",
+          "delta_only_minus_paper": {
+            "1": "0",
+            "z3": "128/3",
+            "z4": "0",
+            "z5": "640"
+          }
+        },
+        {
+          "coefficient": "cLqq3",
+          "colour": "CF^3",
+          "N": 2,
+          "paper": "-39424*z3/45 + 3584*z5/3 - 232798/1215",
+          "form_full_expression_at_N2": {
+            "1": "-232798/1215",
+            "z3": "-39424/45",
+            "z4": "0",
+            "z5": "3584/3"
+          },
+          "form_delta_rows_only": {
+            "1": "-232798/1215",
+            "z3": "-38144/45",
+            "z4": "0",
+            "z5": "4864/3"
+          },
+          "full_minus_paper_residual": "0",
+          "delta_only_minus_paper": {
+            "1": "0",
+            "z3": "256/9",
+            "z4": "0",
+            "z5": "1280/3"
+          }
+        }
+      ],
+      "passed": true,
+      "seconds": 17.6
+    },
+    "endpoint_literature": {
+      "statement": "CF^4 projections of the published small-x (2202.10362v1 eq. 5.11) and threshold (0912.0369v1 eq. 5.16) predictions equal the endpoint coefficients of the result. The transcribed colour-resolved formulas reproduce the SU(3) nf-dependent coefficients coded in 2512.10783 anc/xPgq3a.f (and printed in 2404.09701).",
+      "rows": [
+        {
+          "term": "ln(x)^6",
+          "result": "-2/9",
+          "published_projection": "-2/9",
+          "residual": "0"
+        },
+        {
+          "term": "ln(x)^5",
+          "result": "8/3",
+          "published_projection": "8/3",
+          "residual": "0"
+        },
+        {
+          "term": "ln(x)^4",
+          "result": "208*z2/3 - 25/18",
+          "published_projection": "208*z2/3 - 25/18",
+          "residual": "0"
+        },
+        {
+          "term": "ln(1-x)^6",
+          "result": "0",
+          "published_projection": "0",
+          "residual": "0"
+        },
+        {
+          "term": "ln(1-x)^5",
+          "result": "-28/9",
+          "published_projection": "-28/9",
+          "residual": "0"
+        },
+        {
+          "term": "ln(1-x)^4",
+          "result": "-88*z2/9 - 9/2",
+          "published_projection": "-88*z2/9 - 9/2",
+          "residual": "0"
+        }
+      ],
+      "anchors": [
+        {
+          "term": "ln(x)^6",
+          "fortran_name": "x0L6cff",
+          "transcription_su3": [
+            "52.2359396",
+            "-7.37448560"
+          ],
+          "published": [
+            "52.2359400",
+            "-7.37448560"
+          ],
+          "max_relative_difference": 6.827731006189647e-09
+        },
+        {
+          "term": "ln(x)^5",
+          "fortran_name": "x0L5cff",
+          "transcription_su3": [
+            "-292.213992",
+            "1.84362140"
+          ],
+          "published": [
+            "-292.213990",
+            "1.84362140"
+          ],
+          "max_relative_difference": 6.055655590061995e-09
+        },
+        {
+          "term": "ln(x)^4",
+          "fortran_name": "x0L4cff",
+          "transcription_su3": [
+            "7310.60770",
+            "-378.871351",
+            "-32.4389575"
+          ],
+          "published": [
+            "7310.60770",
+            "-378.871350",
+            "-32.4389570"
+          ],
+          "max_relative_difference": 1.4673545495372504e-08
+        },
+        {
+          "term": "ln(1-x)^5",
+          "fortran_name": "x1L5cff",
+          "transcription_su3": [
+            "13.4430727",
+            "-0.548696845"
+          ],
+          "published": [
+            "13.4430730",
+            "-0.548696840"
+          ],
+          "max_relative_difference": 2.2142856605346216e-08
+        },
+        {
+          "term": "ln(1-x)^4",
+          "fortran_name": "x1L4cff",
+          "transcription_su3": [
+            "375.398315",
+            "-34.4947417",
+            "0.877914952"
+          ],
+          "published": [
+            "375.398310",
+            "-34.4947420",
+            "0.877914950"
+          ],
+          "max_relative_difference": 1.2495395059914497e-08
+        }
+      ],
+      "passed": true,
+      "seconds": 0.2
+    },
+    "lower_order_control": {
+      "statement": "Master formula at QCD orders 1 and 2 (coefficient -2(n+1) times the simple pole) reproduces the published lower-order moments exactly. These orders exercise c1, a1, t20, q0, q1, the kernels and Phi(e); b1, t21 and c3 first enter at order 3.",
+      "rows": [
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 4,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 6,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 8,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 10,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 12,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 14,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 16,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 18,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^2] gamma_gq^(1)",
+          "N": 20,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 4,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 6,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 8,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 10,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 12,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 14,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 16,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 18,
+          "residual": "0"
+        },
+        {
+          "quantity": "[CF^3] gamma_gq^(2)",
+          "N": 20,
+          "residual": "0"
+        }
+      ],
+      "passed": true,
+      "seconds": 0.8
+    },
+    "quadrature_moments": {
+      "statement": "G(N) = -int_0^1 x^(N-1) p(x) dx by tanh-sinh quadrature of the numerical evaluator (25 working digits); N=6 and 26 are not in the note table.",
+      "rows": [
+        {
+          "N": 2,
+          "quadrature_G": "192.0758075021577175946",
+          "exact_G": "192.0758075021577175946",
+          "absolute_difference": "3.31e-24"
+        },
+        {
+          "N": 6,
+          "quadrature_G": "28.83315487541876007074",
+          "exact_G": "28.83315487541876007074",
+          "absolute_difference": "0.0"
+        },
+        {
+          "N": 26,
+          "quadrature_G": "-12.14384880607140383201",
+          "exact_G": "-12.14384880607140383201",
+          "absolute_difference": "0.0"
+        }
+      ],
+      "passed": true,
+      "seconds": 3.6
+    },
+    "significance_nf4": {
+      "statement": "SU(3) value (4/3)^4 p(x) compared with the two nf=4 approximations of the full P_gq^(3)(x) from 2512.10783v1 anc/xPgq3a.f (transcribed; not executed). Not used in the note: the full kernel changes sign near x~0.2 and A/B are fitted to moments that already contain CF^4, so CF4_over_half_band does not measure an improvement of the band.",
+      "transcription_check": {
+        "published_gamma_N2_nf4": -2555.563162573089,
+        "approx_A_gamma_N2": -2555.664376388023,
+        "approx_B_gamma_N2": -2555.4667136802045,
+        "passed": true
+      },
+      "rows": [
+        {
+          "x": "1e-4",
+          "CF4_part_SU3": -36825702.428225555,
+          "approx_A": 2807870362.83037,
+          "approx_B": 7683080756.994807,
+          "CF4_over_average": -0.00702046973770272,
+          "CF4_over_half_band": 0.01510732848465594
+        },
+        {
+          "x": "1e-3",
+          "CF4_part_SU3": -3353243.769666341,
+          "approx_A": 21399921.96180535,
+          "approx_B": 183093764.04699197,
+          "CF4_over_average": -0.03279557266645469,
+          "CF4_over_half_band": 0.04147645607802085
+        },
+        {
+          "x": "0.01",
+          "CF4_part_SU3": -234303.4414246665,
+          "approx_A": -512696.4859527083,
+          "approx_B": -1283135.9428609388,
+          "CF4_over_average": 0.2609413190956249,
+          "CF4_over_half_band": 0.6082332344839267
+        },
+        {
+          "x": "0.1",
+          "CF4_part_SU3": -6693.039404836273,
+          "approx_A": -52458.70565642293,
+          "approx_B": -54581.54054918846,
+          "CF4_over_average": 0.12505650242955818,
+          "CF4_over_half_band": 6.3057559753192995
+        },
+        {
+          "x": "0.3",
+          "CF4_part_SU3": -1177.971240462937,
+          "approx_A": 11473.285937621966,
+          "approx_B": 11032.87808181404,
+          "CF4_over_average": -0.10467987698353728,
+          "CF4_over_half_band": 5.34945607771668
+        },
+        {
+          "x": "0.5",
+          "CF4_part_SU3": -1078.7002016865588,
+          "approx_A": 6280.020555149997,
+          "approx_B": 6395.558138542732,
+          "CF4_over_average": -0.17020133403823398,
+          "CF4_over_half_band": 18.67271531930601
+        },
+        {
+          "x": "0.7",
+          "CF4_part_SU3": -1036.5242858153827,
+          "approx_A": 4500.336364344291,
+          "approx_B": 4446.332299922485,
+          "CF4_over_average": -0.23171178562927838,
+          "CF4_over_half_band": 38.3868990940931
+        },
+        {
+          "x": "0.9",
+          "CF4_part_SU3": -777.710430600274,
+          "approx_A": 5789.98336374597,
+          "approx_B": 5693.77303114604,
+          "CF4_over_average": -0.1354453027140493,
+          "CF4_over_half_band": 16.16687957694145
+        },
+        {
+          "x": "0.99",
+          "CF4_part_SU3": -3309.5176561331396,
+          "approx_A": 15458.301510653759,
+          "approx_B": 14892.85417608266,
+          "CF4_over_average": -0.21808182135083656,
+          "CF4_over_half_band": 11.705838736134309
+        }
+      ],
+      "seconds": 1.5
+    },
+    "distributed_file_moments": {
+      "statement": "reports/lux-full-v1/ggq3-CF4.h re-evaluated with an independent exact nested-sum evaluator; every published CF^4 moment agrees in each zeta sector.",
+      "distinct_sum_words": 163,
+      "rows": [
+        {
+          "N": 2,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 4,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 6,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 8,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 10,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 12,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 14,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 16,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 18,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 20,
+          "source": "2404.09701",
+          "residual": "0"
+        },
+        {
+          "N": 22,
+          "source": "2512.10783",
+          "residual": "0"
+        }
+      ],
+      "passed": true,
+      "seconds": 1.5
+    },
+    "numerator_structure": {
+      "statement": "The only terms of G(N) whose coefficients grow with N are (8/3)(N+2) f(N), with f(N) the combination of eq. (fNfct) of arXiv:2609.34837v1, including its non-zeta sums.",
+      "growing_terms": {
+        "z3*S(-2)": "32*(N + 2)/3",
+        "z5*S(1)": "40*(N + 2)/3",
+        "1*S(-5)": "-16*(N + 2)/3",
+        "1*S(-2,-3)": "-32*(N + 2)/3",
+        "1*S(-2,-2,1)": "64*(N + 2)/3",
+        "1*S(3,-2)": "32*(N + 2)/3",
+        "1*S(4,1)": "-32*(N + 2)/3",
+        "1*S(5)": "16*(N + 2)/3"
+      },
+      "passed": true,
+      "seconds": 0.4
+    },
+    "moment_fraction": {
+      "statement": "SU(3) value (4/3)^4 G(N) of the CF^4 part compared with the complete published gamma_gq^(3)(N) (2404.09701v1 anc, N<=20; 2512.10783v1 anc, N=22), with d4RA/nc=5/2 and d4RR/nc=5/36.",
+      "rows": [
+        {
+          "N": 2,
+          "CF4_part_SU3": 607.0544039574368,
+          "full_nf3": -5340.929101169156,
+          "ratio_nf3": -0.11366082426081064,
+          "full_nf4": -2555.563162573089,
+          "ratio_nf4": -0.23754232055302413,
+          "full_nf5": -328.31755965462906,
+          "ratio_nf5": -1.8489854901334628
+        },
+        {
+          "N": 4,
+          "CF4_part_SU3": 176.37170766664875,
+          "full_nf3": -2860.722230194137,
+          "ratio_nf3": -0.06165286017813748,
+          "full_nf4": -1713.81006123723,
+          "ratio_nf4": -0.10291205055671272,
+          "full_nf5": -619.3445943111664,
+          "ratio_nf5": -0.28477152991511767
+        },
+        {
+          "N": 6,
+          "CF4_part_SU3": 91.12700800132349,
+          "full_nf3": -1914.4469979287776,
+          "ratio_nf3": -0.0475996504995505,
+          "full_nf4": -1249.5054249919654,
+          "ratio_nf4": -0.07293046206814945,
+          "full_nf5": -590.6630709642604,
+          "ratio_nf5": -0.15427916942997333
+        },
+        {
+          "N": 8,
+          "CF4_part_SU3": 50.073796897257985,
+          "full_nf3": -1476.143527205143,
+          "ratio_nf3": -0.03392203805009749,
+          "full_nf4": -1024.3230686240124,
+          "ratio_nf4": -0.04888476929893107,
+          "full_nf5": -567.1065916244752,
+          "ratio_nf5": -0.08829697562467355
+        },
+        {
+          "N": 10,
+          "CF4_part_SU3": 25.647448868768635,
+          "full_nf3": -1221.146531025964,
+          "ratio_nf3": -0.021002761107809527,
+          "full_nf4": -886.6725660244606,
+          "ratio_nf4": -0.028925501759644045,
+          "full_nf5": -543.1131789180574,
+          "ratio_nf5": -0.04722302802495281
+        },
+        {
+          "N": 12,
+          "CF4_part_SU3": 9.270737459594946,
+          "full_nf3": -1052.5224431012261,
+          "ratio_nf3": -0.00880811380352042,
+          "full_nf4": -791.233769553886,
+          "ratio_nf4": -0.011716812168952269,
+          "full_nf5": -519.67787534697,
+          "ratio_nf5": -0.017839392245446683
+        },
+        {
+          "N": 14,
+          "CF4_part_SU3": -2.6149411630877952,
+          "full_nf3": -931.790437445841,
+          "ratio_nf3": 0.002806361879239381,
+          "full_nf4": -719.9812517421408,
+          "ratio_nf4": 0.00363195729994415,
+          "full_nf5": -497.6817649988624,
+          "ratio_nf5": 0.005254243468401485
+        },
+        {
+          "N": 16,
+          "CF4_part_SU3": -11.739102415107332,
+          "full_nf3": -840.5570339416172,
+          "ratio_nf3": 0.013965860662731304,
+          "full_nf4": -664.1509906053909,
+          "ratio_nf4": 0.017675351811802367,
+          "full_nf5": -477.42941435763174,
+          "ratio_nf5": 0.024588142376820193
+        },
+        {
+          "N": 18,
+          "CF4_part_SU3": -19.038341343020193,
+          "full_nf3": -768.870973019726,
+          "ratio_nf3": 0.02476142553313916,
+          "full_nf4": -618.8842557956457,
+          "ratio_nf4": 0.030762361725528552,
+          "full_nf5": -458.92334274698203,
+          "ratio_nf5": 0.041484796195073025
+        },
+        {
+          "N": 20,
+          "CF4_part_SU3": -25.06246006624552,
+          "full_nf3": -710.8539238264672,
+          "ratio_nf3": 0.03525683579452779,
+          "full_nf4": -581.2330481107555,
+          "ratio_nf4": 0.04311946842614807,
+          "full_nf5": -442.0424641740051,
+          "ratio_nf5": 0.05669695130551974
+        },
+        {
+          "N": 22,
+          "CF4_part_SU3": -30.155231987925678,
+          "full_nf3": -662.7982227335877,
+          "ratio_nf3": 0.04549685100777133,
+          "full_nf4": -549.2876771602748,
+          "ratio_nf4": 0.05489879573454692,
+          "full_nf5": -426.62664922557803,
+          "ratio_nf5": 0.07068295438802079
+        }
+      ],
+      "seconds": 0.2
+    }
+  }
+}

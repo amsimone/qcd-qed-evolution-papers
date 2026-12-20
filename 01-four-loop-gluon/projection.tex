@@ -1,0 +1,173 @@
+\section{Four-loop QCD from the photon row: the Abelian projection}\label{sec:abelian}
+
+\paragraph{Notation.}
+QCD splitting functions are expanded as $P_{ij}=\sum_{m\ge0}\as^{m+1}P_{ij}^{(m)}$ with
+$\as=\alpha_s/(4\pi)$, and $\gamma_{ij}(N)=-\int_0^1dx\,x^{N-1}P_{ij}(x)$; colour coefficients refer to the
+general-group basis of Refs.~\cite{gq2024,gg2024,gq2025}, in which quartic invariants such as
+$d_F^{abcd}d_A^{abcd}/N_R$ are separate structures. The photon row is expanded as
+$P_{\gamma i}=\sum_{m}(\alpha_s/2\pi)^m(\alpha/2\pi)\,P_{\gamma i}^{(m,1)}$, with $\alpha$ and $\alpha_s$ in the
+$\overline{\rm MS}$ scheme. $[\,c\,]X$ denotes the coefficient of the colour and charge monomial $c$ in $X$;
+$e_j$ is the charge of the initial quark, $\Sigma_{e^2}=\sum_q e_q^2$ runs over the $n_f$ active quarks, and
+$d_R$ is the dimension of the quark representation.
+
+\subsection{Statement}
+For $0\le m\le3$,
+\begin{align}
+ [\CF^{m+1}]\,P_{gq}^{(m)}(x)&=2^{m+1}\,[\CF^{m}e_j^2]\,P_{\gamma q}^{(m,1)}(x),\label{eq:ab-gq}\\[2pt]
+ [\CF^{m}T_Fn_f]\,P_{gg}^{(m)}(x)&=2^{m+1}\Big\{[\CF^{m-1}T_F\Sigma_{e^2}]\,P_{\gamma g}^{(m,1)}(x)
+   +c_m\,\delta(1-x)\Big\},\label{eq:ab-gg}
+\end{align}
+with $c_m\equiv[d_R\CF^{m}\Sigma_{e^2}]\,b_m^\gamma$. The first term in braces is absent for $m=0$.
+The constants $c_m$ are fixed by the QCD corrections to the
+running of $\alpha$ (Sec.~\ref{sec:pgammagamma}), $c_m=-\tfrac23,\,-1,\,\tfrac14,\,\tfrac{23}{8}$ for
+$m=0,\dots,3$, and satisfy
+\begin{equation}\label{eq:ab-beta}
+ 2^{m+1}c_m=[\CF^{m}T_Fn_f]\,\beta_m=-\tfrac43,\;-4,\;2,\;46 ,
+\end{equation}
+the $C_A$-free, single-fermion-loop terms of the QCD $\beta$-function \cite{vrvl}. No number in
+Eqs.~\eqref{eq:ab-gq}--\eqref{eq:ab-beta} is fitted. Steps 2--4 of the derivation below hold at every
+order; Step~1 uses the colour bases, which are known, and which we have checked, through four loops.
+
+At $m=3$, Eq.~\eqref{eq:ab-gq} is the quark projection studied below. Equation~\eqref{eq:ab-gg} gives, in
+the per-$n_f$ normalisation of Refs.~\cite{gg2024,gq2025} ($T_F=\tfrac12$),
+\begin{equation}\label{eq:cf3nf}
+ [\CF^3n_f]\,P_{gg}^{(3)}(x)=8\,H_2(x)+23\,\delta(1-x),\qquad
+ [\CF^3n_f]\,\gamma_{gg}^{(3)}(N)=-8\,H_2(N)-23,
+\end{equation}
+with $H_2=[\CF^2T_F\Sigma_{e^2}]P_{\gamma g}^{(3,1)}$ the corresponding sector of our photon row and $H_2(N)$ its
+Mellin moment. The $\zeta_3$, $\zeta_4$ and $\zeta_5$ parts of Eq.~\eqref{eq:cf3nf} were known for all $N$
+\cite{gg2026}; to our knowledge its rational part was not \cite{status2026}. The sector $H_2$ does not involve the
+repaired line of the two-loop $C_L$ coefficient discussed in Sec.~\ref{sec:row}.
+
+\subsection{Derivation}
+\paragraph{Step 1: Abelian limit.}
+In the sectors of Eqs.~\eqref{eq:ab-gq} and \eqref{eq:ab-gg} every contributing diagram has either a single open
+quark line and no closed fermion loop ($gq$, $n_f^0$), or exactly one closed fermion loop carrying at least two
+gauge bosons ($gg$, $n_f^1$). Its colour factor is then a polynomial in $\CF$ and $\CA$ (times $T_F$ for the loop),
+plus, at four loops, a multiple of $d_F^{abcd}d_A^{abcd}$ (divided by $N_R$ for $gq$ and by $N_A$ for $gg$); in the
+bases of Refs.~\cite{gq2024,gg2024}, $n_fd_F^{abcd}d_F^{abcd}$ appears only in $\gamma_{gq}$ and $n_f^2d_F^{abcd}d_F^{abcd}$
+only in $\gamma_{gg}$. Following Ref.~\cite{vrvl}, a general-group result
+specialises to an Abelian gauge theory with unit fermion charge by $\CA=0$, $d_A^{abcd}=0$, $\CF=T_F=1$,
+$d_F^{abcd}=1$, $N_A=1$. Diagrams that vanish for a simple group because ${\rm Tr}\,t^a=0$ (a fermion loop
+attached to a single boson) vanish in the Abelian theory by Furry's theorem, so the substitution is consistent
+here. At $n_f^0$ in $\gamma_{gq}^{(3)}$ and at $n_f^1$ in $\gamma_{gg}^{(3)}$ exactly one invariant survives the
+substitution, $\CF^4$ and $\CF^3T_Fn_f$ respectively. Hence $[\CF^{m}T_Fn_f]P_{gg}^{(m)}$ is the
+single-fermion-loop part of the boson--boson kernel $P_{AA}$ of an Abelian theory with $n_f$ unit-charge fermions,
+at order $(g^2/16\pi^2)^{m+1}$; likewise $[\CF^{m+1}]P_{gq}^{(m)}$ is its quenched boson--fermion kernel
+$P_{A\psi}$.
+
+\paragraph{Step 2: two Abelian fields.}
+Couple the fermions to two Abelian fields $A_1$, $A_2$ through the same current, with couplings $g_1$, $g_2$, and
+rotate to $A=(g_1A_1+g_2A_2)/g$, $A'=(-g_2A_1+g_1A_2)/g$, $g^2=g_1^2+g_2^2$. The fermions couple only to $A$, with
+coupling $g$, and $A'$ is free. Write $P_{AA}=R+B\,\delta(1-x)$, where $B\,\delta(1-x)$ is the contribution of
+the field anomalous dimension of $A$ (both legs of the operator) and $R$ is the rest. In the rotated basis the
+twist-two gauge operators are $O_{AA}$, $O_{AA'}$ and $O_{A'A'}$. The mixed operator $O_{AA'}$ cannot mix into
+fermion or $O_{AA}$ operators, since $A'$ cannot attach to a fermion; it is renormalised by the field
+renormalisation of its $A$ leg alone and evolves with $B/2$. $O_{A'A'}$ does not evolve. Rotating back to
+$O_{ij}\sim F_iF_j$ gives, exactly in $g_1$ and $g_2$,
+\begin{equation}\label{eq:rotation}
+ P_{1\leftarrow 2}=\frac{g_1^2g_2^2}{g^4}\,R,\qquad
+ P_{1\leftarrow 1}=\frac{g_1^4}{g^4}\,R+\frac{g_1^2}{g^2}\,B\,\delta(1-x),\qquad
+ P_{1\leftarrow\psi}=\frac{g_1^2}{g^2}\,P_{A\psi},
+\end{equation}
+where $P_{1\leftarrow k}$ is the kernel for $A_1$ produced from $k$ and the cross terms through $O_{AA'}$ cancel
+the $\delta$-term in $P_{1\leftarrow2}$. Expand $R$, $B$ and $P_{A\psi}$ in powers of $g^2/16\pi^2$ and keep the
+first order in $g_1^2$: the coefficient of $g_1^2g_2^{2m}$ in $P_{1\leftarrow2}$, $P_{1\leftarrow1}$ and
+$P_{1\leftarrow\psi}$ is the order-$(m+1)$ coefficient of $R$, of $B$ and of $P_{A\psi}$, each with multiplicity
+one. (The lowest-order $R$ vanishes, because $P_{AA}$ starts as a pure $\delta$-term.) Thus the single-field kernel
+$P_{AA}$ at order $m+1$ is the sum of the order-$g_1^2$ boson--boson kernels $P_{1\leftarrow2}$ and
+$P_{1\leftarrow1}$ at order $g_2^{2m}$.
+
+\paragraph{Step 3: identification with QCD$\times$QED.}
+Identify $A_1$ with the photon and $A_2$ with the Abelianised gluon. The two-field model differs from the
+Abelian projection of QCD$\times$QED in two ways only: a fermion loop attached to exactly one $A_2$, which vanishes
+in QCD$\times$QED because ${\rm Tr}\,t^a=0$ (this includes the photon--gluon kinetic mixing), and the mixed
+operator $O_{12}$, which is a colour octet in QCD$\times$QED. Neither enters here. At order $g_1^2$ and first order
+in $n_f$, the only fermion loop of $P_{1\leftarrow2}$ carries the incoming boson in the amplitude and in its
+conjugate, and the only loop of $P_{1\leftarrow1}$ is the vacuum polarisation between the two photon legs. The
+$O_{12}$ channel enters only through the product of two kernels, $P_{1\leftarrow12}$ and $P_{12\leftarrow2}$, each
+proportional to $n_f$. In the quenched $P_{1\leftarrow\psi}$ there is no loop at all. Applying Step~1 to the photon
+row as well, the order-$g_1^2$ kernels of Eq.~\eqref{eq:rotation} in these sectors are
+$[\CF^{m-1}T_F\Sigma_{e^2}]P_{\gamma g}^{(m,1)}$, $[d_R\CF^m\Sigma_{e^2}]P_{\gamma\gamma}^{(m,1)}$ and
+$[\CF^me_j^2]P_{\gamma q}^{(m,1)}$, each with the charges set to one.
+
+\paragraph{Step 4: normalisation.}
+$(\alpha_s/2\pi)^m(\alpha/2\pi)=2^{m+1}(g_2^2/16\pi^2)^m(g_1^2/16\pi^2)$ gives the factor $2^{m+1}$. Restoring
+the charges, a single fermion loop of flavour $q$ carries $e_q^2$ on the photon side and $T_F$ on the gluon side,
+so $T_F\Sigma_{e^2}$ and $d_R\Sigma_{e^2}$ both map to $T_Fn_f$. On the open line, the two photon vertices of the
+operator carry $e_j^2$ and the two gluon vertices carry $\CF$. This gives Eqs.~\eqref{eq:ab-gq} and
+\eqref{eq:ab-gg}.
+
+\paragraph{The constant.}
+In an Abelian theory the Ward identity $Z_gZ_3^{1/2}=1$ ties the field anomalous dimension $B$ to the
+$\beta$-function. With the photon, this makes $P_{\gamma\gamma}^{(m,1)}$ a pure $\delta(1-x)$ term equal to
+$-(1/\alpha)\,d\alpha/d\ln\mu^2$ from quark loops (Sec.~\ref{sec:pgammagamma}). With the Abelianised gluon, it makes
+the $\delta(1-x)$ coefficient of $[\CF^mT_Fn_f]P_{gg}^{(m)}$ equal to $[\CF^mT_Fn_f]\beta_m$, which is
+Eq.~\eqref{eq:ab-beta}. At $m=3$ the constant $23$ in Eq.~\eqref{eq:cf3nf} is therefore fixed three ways: by the
+QCD corrections to the running of $\alpha$ \cite{bckr,erler}, by the $46\,\CF^3T_Fn_f$ of the four-loop
+$\beta$-function \cite{vrvl}, and by the $n_f\CF^3$ part of the large-$x$ coefficient $B_4^{g}$ of
+Ref.~\cite{mv2026}.
+
+\subsection{Why no other colour structure follows}
+The two differences listed in Step~3 are absent only in the sectors of Eqs.~\eqref{eq:ab-gq} and
+\eqref{eq:ab-gg}. With one more fermion loop they appear:
+\begin{itemize}
+\item In $[\CF^3n_f]\gamma_{gq}^{(3)}$ and $[\CF^2n_f^2]\gamma_{gq}^{(3)}$ a fermion loop can sit on an operator
+leg, between the operator and the quark line. In QCD this is the gluon vacuum polarisation, proportional to
+$T_Fn_f$. In QCD$\times$QED at order $\alpha$ the corresponding loop, with one photon and one gluon, vanishes; the
+photon vacuum polarisation itself is of order $\alpha^2$. In addition,
+$n_fd_F^{abcd}d_F^{abcd}/N_R$ and $\CF^3n_f$ coincide under the Abelian substitution.
+\item In $[\CF^2n_f^2]\gamma_{gg}^{(3)}$ the second loop can sit on an operator leg, between the operator and the
+loop that carries the incoming gluon. On the photon side this is again a loop with one photon and one gluon, which
+vanishes, or a photon vacuum polarisation of order $\alpha^2$. In addition, $n_f^2d_F^{abcd}d_F^{abcd}/N_A$ and
+$\CF^2n_f^2$ coincide under the Abelian substitution. (The $\delta(1-x)$ part is not where this sector fails: the
+$n_f^2$ and $n_f^3$ Abelian terms of the $\beta$-function follow from the order-$\alpha$ $P_{\gamma\gamma}$ as well.)
+\end{itemize}
+The derivation therefore does not apply to these sectors. The exact moment test shows that it cannot be rescued by
+adjusting coefficients: for each of them no fixed rational combination of photon-row sectors (plus a constant for $gg$) reproduces the eleven
+published moments $N=2,\dots,22$, with 44 equations in the rational, $\zeta_3$, $\zeta_4$ and $\zeta_5$
+components. The pure $\CF^k$ parts of $\gamma_{gg}$ vanish, consistently with an Abelian gauge field without
+fermions being free.
+
+\subsection{Tests}
+Table~\ref{tab:abelian} lists the tests of Eqs.~\eqref{eq:ab-gq}--\eqref{eq:ab-beta}. All factors $2^{m+1}$ and
+all constants $c_m$ are inserted as predicted; nothing is adjusted. At every order the photon row is
+computed from deep-inelastic coefficient functions through the photon-PDF identity \cite{lux}. Its inputs include
+lower-order QCD splitting functions, but not the same-order $P_{gq}^{(m)}$ and $P_{gg}^{(m)}$ it is compared with. At
+$m=1$ our row also agrees with the kernels of Ref.~\cite{dfsr1}, which were obtained by Abelianising $P^{(1)}$.
+Planted errors are detected: dropping $c_m$, using $2^m$ in place of $2^{m+1}$, or shifting $c_3$ by
+$-\tfrac18$ each makes the corresponding test fail.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}l l l l@{}}
+\toprule
+$m$ & relation & compared with & extent\\
+\midrule
+0 & \eqref{eq:ab-gq}, \eqref{eq:ab-gg}, \eqref{eq:ab-beta} & LO $P_{gq}$, $P_{gg}$, $\beta_0$ & $N=2,4,6,8$\\
+1 & \eqref{eq:ab-gq}, \eqref{eq:ab-gg}, \eqref{eq:ab-beta} & $P^{(1)}$ \cite{mvv}, $\beta_1$ & $N=2,4,6,8$\\
+2 & \eqref{eq:ab-gq}, \eqref{eq:ab-gg}, \eqref{eq:ab-beta} & $P^{(2)}$ \cite{mvv}, $\beta_2$ & identity in $N$; also exact in $x$\\
+3 & \eqref{eq:ab-gq} & $\gamma_{gq}^{(3)}$ \cite{gq2024,gq2025} & 11 moments\\
+3 & \eqref{eq:ab-gg} & $\gamma_{gg}^{(3)}$ \cite{gg2024,gq2025} & 11 moments, 44 equations, no free parameter\\
+3 & \eqref{eq:ab-gg}, $\zeta$ parts & $\gamma_{gg}^{(3)}\big|_{\zeta_3,\zeta_4,\zeta_5}$ \cite{gg2026} & identity in $N$\\
+3 & \eqref{eq:ab-beta} & $\beta_3$ \cite{vrvl}, $B_4^g$ \cite{mv2026} & exact\\
+\bottomrule
+\end{tabular}
+\caption{Tests of the Abelian-projection relations. ``Identity in $N$'' means exact equality of the all-$N$
+expressions after reduction to a basis of harmonic sums. The $\zeta_3$ reference of Ref.~\cite{gg2026} is itself a
+reconstruction from moments.}
+\label{tab:abelian}
+\end{table}
+
+Two further tests concern Eq.~\eqref{eq:cf3nf} alone. Its large-$x$ and small-$x$ limits agree with the
+$n_f\CF^3$ parts of the known endpoint expansions \cite{mv2026,dkmv}. Its sum with the four-loop $n_f\CF^3$
+non-singlet \cite{nscf3nf} and pure-singlet \cite{ps4} anomalous dimensions passes a finite large-$N$ reciprocity test. For this test we
+apply the self-tuning relation in the form of Ref.~\cite{kv2026} to each eigenvalue of the singlet matrix, as in
+Ref.~\cite{gg2026}, and sum over eigenvalues, which gives a relation for the trace in matrix form. Signs are
+calibrated at two and three loops, where the relation holds. In the large-$\bar N$ expansion,
+$\bar N=N+\tfrac12$, the reciprocity-violating terms cancel through $1/\bar N^{19}$. This tests 45 conditions on
+the rational part, which none of the other tests reaches for $N>22$. The test assumes self-tuning at four loops, and
+it cannot detect reciprocity-respecting additions.
+
+The derivation above is what makes Eq.~\eqref{eq:cf3nf} hold for every $N$. The moments and the reciprocity test
+check its implementation and its inputs; they do not replace it.

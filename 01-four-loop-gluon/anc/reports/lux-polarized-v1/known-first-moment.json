@@ -1,0 +1,13 @@
+{
+  "source": "2201.01797v2 eq.(10) and ancillary gammaSbar",
+  "anomaly_relation": "1409.5131 eq.(4.16): Delta P_ps^(n)(1)=-2 nf Delta P_gq^(n-1)(1)",
+  "scheme": "Physical axial-current finite renormalization; standard polarized M convention.",
+  "colour_stripped_P_moments": {
+    "1": "3",
+    "2": "-9",
+    "3": "63/2",
+    "4": "-9/2"
+  },
+  "four_loop_target_known_previously": true,
+  "independent_of_N_space_construction": true
+}

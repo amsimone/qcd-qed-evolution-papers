@@ -1,0 +1,844 @@
+\pdfoutput=1
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,mathrsfs,booktabs,array}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\CF}{C_F}
+\newcommand{\CA}{C_A}
+\newcommand{\as}{a_s}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\Res}{\mathop{\rm Res}}
+\newcommand{\M}{\mathcal M}
+
+\usepackage{xcolor}
+\setlength{\emergencystretch}{2em}
+
+\title{Four-loop gluon splitting functions in the Abelian limit\\
+and photon evolution through $\alpha\alpha_s^3$}
+\author{Simone Amoroso\\[3pt]\small\emph{Technology Innovation Institute, Abu Dhabi, United Arab Emirates}}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We obtain two colour coefficients of the four-loop space-like QCD
+splitting matrix from deep-inelastic scattering through three loops.
+The photon parton density determines the full quark and gluon sources
+of photon evolution at orders $\alpha\alpha_s^2$ and $\alpha\alpha_s^3$.
+We also give the finite conversion from the physical photon
+integral to the $\overline{\rm MS}$ density through $\alpha\alpha_s^2$.
+Rotating two Abelian gauge fields coupled to the same current relates
+these sources to the $\CF^4$ part of $P_{gq}^{(3)}$ and the
+$\CF^3 n_f$ part of $P_{gg}^{(3)}$. In the latter, electromagnetic
+charge renormalization supplies a virtual contribution
+$23\delta(1-x)$. Both results reproduce the eleven available even
+moments through $N=22$. We give Mellin and momentum-fraction expressions
+and their endpoint checks. For the polarized quark-to-gluon kernel we
+also obtain the $\CF^4$ term in the M scheme. Its first moment agrees
+with the axial anomaly, leaving a higher-spin test open.
+\end{abstract}
+\section{Introduction and conventions}
+The four-loop splitting functions are required for N$^3$LO evolution
+of parton distributions. The four-loop non-singlet splitting functions are
+completely known \cite{ns4}, and so is the pure-singlet quark-quark
+splitting function \cite{ps4}. For the other three flavour-singlet
+entries, existing general-$N$ results include the highest powers of
+$n_f$. Approximations to the complete functions use fixed moments
+together with endpoint information
+\cite{lowmom2021,lowmom2023,gq2024,gq2025,status2026}.
+For the quark-to-gluon entry, even moments are known up to $N=22$
+\cite{gq2024,gq2025}. Its $\zeta_5$ and $\zeta_4$ parts are known for
+general $N$ \cite{gq2024,nopi}, while the status review identifies the $n_f^0$ $\zeta_3$ terms and the $n_f^1$ $\zeta_3$
+terms of $\gamma_{qg}^{(3)}$ as open \cite{gq2025,gg2026,status2026}; the all-$N$
+$\zeta_3$ results of Ref.~\cite{gq2025} explicitly exclude the $n_f^0$
+quadratic-Casimir terms, to which the coefficient studied here belongs.
+Here we determine this $\CF^4$ coefficient completely, including its
+rational part, from published lower-order information.
+
+We also extract the single-fermion-loop contribution proportional to
+$\CF^3 n_f$ in the gluon diagonal. Its virtual term distinguishes this
+projection from the quark case. The pattern was first identified by
+comparing moments. Section~\ref{sec:abelian} derives the coefficients
+independently of their values at fixed spin. The photon row itself
+retains the non-Abelian colour structures discarded in these projections.
+
+The same method applies to the helicity-dependent splitting functions,
+which govern the evolution of polarized parton distributions. These are
+known completely to three loops~\cite{pol3,bmss2021}, and the four-loop
+non-singlet ones follow from Ref.~\cite{ns4}. For the four-loop
+quark-to-gluon entry we are aware only of its first moment, which
+follows from the five-loop singlet axial anomalous
+dimension~\cite{cc2022} through the anomaly relation of
+Ref.~\cite{pol3}, and of double-logarithmic small-$x$ terms in the limit
+of large $n_c$ and $n_f$~\cite{bkl}. Section~\ref{sec:polarized} gives
+the $\CF^4$ coefficient of $\Delta\gamma_{gq}^{(3)}(N)$ for general $N$.
+Its validation is weaker than in the unpolarized case, and we state
+precisely what it does and does not test.
+
+We write
+\begin{equation}
+ \gamma_{gq}(N,\as)=\sum_{r\geq0}\as^{r+1}\gamma_{gq}^{(r)}(N),
+ \qquad G(N)\equiv[\CF^4]\,\gamma_{gq}^{(3)}(N),\qquad
+ \as=\frac{\alpha_s}{4\pi},
+\end{equation}
+in the $\overline{\rm MS}$ scheme, with
+\begin{equation}\label{eq:sign}
+ \gamma_{gq}^{(r)}(N)=-\int_0^1 dx\,x^{N-1}P_{gq}^{(r)}(x).
+\end{equation}
+The $x$-space coefficient $p(x)\equiv[\CF^4]P_{gq}^{(3)}(x)$ therefore
+has the opposite sign to the inverse Mellin transform of $G$. The
+coefficient is defined in the general colour basis of
+Refs.~\cite{gq2024,gq2025}: the quartic invariants
+$d_F^{abcd}d_A^{abcd}/N_R$ and $n_fd_F^{abcd}d_F^{abcd}/N_R$ are
+independent structures and are not absorbed into $\CF^4$.
+Harmonic sums are
+\begin{equation}
+ S_{a,\vec b}(N)=\sum_{j=1}^N\frac{\operatorname{sgn}(a)^j}{j^{|a|}}
+ S_{\vec b}(j),\qquad S_{\emptyset}(N)=1,
+\end{equation}
+continued analytically from even $N$; evaluating the signed sums at odd
+integers gives a different continuation. Throughout,
+$p_{gq}(N)\equiv 2/(N-1)-2/N+1/(N+1)=(N^2+N+2)/(N(N-1)(N+1))$, so
+that $\gamma_{gq}^{(0)}=-2\CF\,p_{gq}(N)$.
+
+
+\input{row}
+\input{projection}
+\subsection{The regular gluon coefficient}
+Write $H_2=[\CF^2 T_F]H$. At spin two our result gives
+\[
+ [\CF^3 n_f]\gamma_{gg}^{(3)}(2)
+ =-23-8\left(-\frac{139}{2916}+\frac{92}{81}\zeta_3
+ +\frac{32}{9}\zeta_4-\frac{40}{3}\zeta_5\right).
+\]
+There is no plus distribution in this projection. The regular term
+vanishes at leading power at threshold. At small $x$ the three highest
+logarithms at power $x^0$ are
+\[
+ -160\ln^6 x+\frac{64}{3}\ln^5 x+
+ \left(-520+\frac{1184}{3}\zeta_2\right)\ln^4 x .
+\]
+These terms provide a test independent of the fixed spins. For numerical
+comparison we give the regular function without its colour factor.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+$x$ & $0.001$ & $0.01$ & $0.1$ & $0.5$ & $0.99$\\
+$8H_2(x)$ & $-68246.90245$ & $-7880.95974$ & $-599.14554$ & $-149.59538$ & $27.56536$\\\bottomrule
+\end{tabular}\end{center}
+
+To facilitate a future direct comparison beyond the published range
+we also give the following consequences of Eq.~\eqref{eq:cf3nf}.
+The sign is that of the anomalous dimension and the virtual term
+is included.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+$N$ & 24 & 26 & 28\\
+$[\CF^3 n_f]\gamma_{gg}^{(3)}(N)$ &
+$-22.52100519286$ & $-22.67183882603$ & $-22.78956378518$\\
+\bottomrule\end{tabular}
+\end{center}
+These are evaluations of the analytic function. The separate rational
+and zeta coefficients are in \texttt{gg\_moments.json}.
+\section{The scalar quark projection}\label{sec:colour}
+We obtain the quark result directly from the pole
+of the dimensional integral. In this section we denote the coefficient
+of $(\alpha/4\pi)(\alpha_s/4\pi)^3$ by a hat. Equation~\eqref{eq:ab-gq}
+then reads
+\begin{equation}\label{eq:photon}
+G(N)=[e_q^2\CF^3]\widehat\gamma_{\gamma q}^{(3,1)}(N)
+=-16[\CF^3]\M[A](N).
+\end{equation}
+On the photon side only the non-singlet $e_q^2$ part of the quark
+structure functions contributes to Eq.~\eqref{eq:photon}.
+Pure-singlet ($\propto\sum_{q'}e_{q'}^2$) and $d^{abc}d_{abc}$-type
+($\propto e_q\sum_{q'}e_{q'}$) charge structures correspond to QCD
+diagrams with closed quark loops and hence to $n_f$-dependent colour
+factors. In this projection the quark-gluon mixing $\gamma_{qg}$ and
+the pure-singlet $\gamma_{\rm ps}$ carry $n_f$, all $\beta$-function
+coefficients needed at this order vanish, and photon feedback into
+quark evolution is of higher order in $\alpha$. The factorization
+problem is therefore scalar. The lower-order controls of
+Sec.~\ref{sec:checks} test this normalization and channel selection.
+
+\section{Extraction from lower-order DIS}\label{sec:extraction}
+We use the exact $D$-dimensional form of the photon-PDF identity,
+Eq.~(7.1) of Ref.~\cite{lux} (arXiv v2 numbering), with $D=4-2e$. For a quark target and to
+first order in $\alpha$ (where the vacuum-polarization factor in that
+equation can be dropped), its $\overline{\rm MS}$ counterterm part reads
+\begin{equation}\label{eq:lux}
+ f_\gamma^{\rm con}(\chi,\mu^2)=\frac{\alpha}{2\pi}\,\Phi(e)
+ \int_{xyz,\chi}\int_1^\infty\frac{ds}{s^{1+e}}
+ \sum_{I=2,L}\big[p_I(z)+e\,r_I(z)\big]\,
+ \mathscr F_{I,q}\big(x,\mu^2s/(1-z),\mu^2,e\big)\,f_q(y,\mu^2),
+\end{equation}
+where $\int_{xyz,\chi}\equiv\int_0^1dx\,dy\,dz\,\delta(xyz-\chi)$ as in
+Ref.~\cite{lux}, and
+\begin{equation}
+ \Phi(e)=\frac{e^{\gamma_E e}}{\Gamma(1-e)}
+       =1-\frac{\zeta_2}{2}e^2-\frac{\zeta_3}{3}e^3+O(e^4),
+ \qquad
+ (p_2,r_2)=(2/z-2+z,\,-z),\quad (p_L,r_L)=(-z,\,z).
+\end{equation}
+The kernel $p_I+e\,r_I$ is exact in $e$. The coefficient functions
+$\mathscr F_{I,q}$ are the $D$-dimensional structure functions per
+$\overline{\rm MS}$ quark density. With $\CF$ stripped, the $j$-loop
+bare partonic structure function of a massless quark at virtuality
+$Q^2=\mu^2s/(1-z)$ is $T_{I,j}(N,e)\,[s/(1-z)]^{-je}$, so in Mellin space
+$\mathscr F_I=\sum_{j,k}\as^{j+k}\,T_{I,j}\,[s/(1-z)]^{-je}\,\Z^{-1}_k$,
+where $\Z^{-1}$ is the inverse quark transition factor. The $s$ integral
+then gives $1/((j+1)e)$, the factor $(1-z)^{je}$ enters the Mellin
+transform of the kernel,
+\begin{equation}
+ K_{I,j}(N,e)=\int_0^1 dz\,z^{N-1}\big[p_I(z)+e\,r_I(z)\big](1-z)^{je},
+\end{equation}
+whose logarithmic moments follow from derivatives of the beta
+function, for instance
+\begin{equation}
+ \int_0^1dz\,z^{m-1}\ln(1-z)=-\frac{S_1(m)}{m},\qquad
+ \int_0^1dz\,z^{m-1}\ln^2(1-z)=\frac{S_1^2(m)+S_2(m)}{m}.
+\end{equation}
+
+With $q_r\equiv[\CF^{r+1}]\gamma_{qq}^{(r)}$ the even-parity quark
+anomalous dimensions \cite{ns3} and $B_2=1$, $B_L=0$ the Born
+coefficients, mass factorization fixes the pole structure of the bare
+input (channel index suppressed):
+\begin{align}
+ T_0={}&B,\qquad
+ T_1=\frac{Bq_0}{e}+c_1+e\, a_1+e^2 b_1+O(e^3),\\
+ T_2={}&\frac{Bq_0^2}{2e^2}
+ +\frac{Bq_1/2+c_1q_0}{e}+t_{20}+e\, t_{21}+O(e^2),\\
+ T_3={}&\frac{Bq_0^3}{6e^3}
+ +\frac{Bq_0q_1+c_1q_0^2}{2e^2}
+ +\frac{Bq_2/3+c_1q_1/2+q_0t_{20}-a_1q_0^2/2}{e}\nonumber\\
+ &+c_3+q_0t_{21}+a_1q_1/2-b_1q_0^2/2+O(e),
+\end{align}
+with $c_3$ the finite three-loop coefficient function and
+$c_2=t_{20}-a_1q_0$. Since all $\beta$-function terms vanish in this
+projection,
+\begin{equation}
+ \Z^{-1}_0=1,\quad\Z^{-1}_1=-\frac{q_0}{e},\quad
+ \Z^{-1}_2=\frac{q_0^2}{2e^2}-\frac{q_1}{2e},\quad
+ \Z^{-1}_3=-\frac{q_0^3}{6e^3}+\frac{q_0q_1}{2e^2}-\frac{q_2}{3e}.
+\end{equation}
+The $\overline{\rm MS}$ counterterm removes the poles of
+Eq.~\eqref{eq:lux}. At total coupling order four
+($\alpha\,\as^3$) the anomalous dimension is four times the simple-pole
+residue; converting $\alpha/2\pi$ to $\alpha/4\pi$ and using
+Eqs.~\eqref{eq:sign} and \eqref{eq:photon} gives
+\begin{equation}\boxed{
+ G(N)=-8\sum_{I=2,L}\Res_{e=0}\left[
+ \Phi(e)\sum_{j=0}^3\frac{K_{I,j}(N,e)\,T_{I,j}(N,e)\,
+                            \Z^{-1}_{3-j}(N,e)}{(j+1)e}\right].
+ }\label{eq:master}
+\end{equation}
+The same expression at QCD order $n$, with $-8\to-2(n+1)$, gives the
+lower-order coefficients. All higher poles of Eq.~\eqref{eq:master}
+satisfy the scalar $\overline{\rm MS}$ renormalization-group hierarchy
+as identities in the symbolic inputs. A second organization, using the
+four-dimensional physical source and the finite conversion term of
+Ref.~\cite{lux}, gives the same $G(N)$ for arbitrary input values.
+
+The required inputs are therefore $c_1,a_1,b_1$ (one loop through
+$e^2$), $t_{20},t_{21}$ (two loops through $e$), $c_3$, and $q_0,q_1,q_2$.
+No four-loop quantity enters. The bare coefficients are taken from the
+ancillary files of Ref.~\cite{dis2022}, which use $\epsilon=D-4=-2e$,
+so their $\epsilon^1$ and $\epsilon^2$ coefficients are multiplied by
+$-2$ and $4$. The finite three-loop coefficients of
+Refs.~\cite{dis2022} and \cite{dis2005} agree for general $N$ in every
+sector. At $N=2$ we use the values printed in Ref.~\cite{dis2005};
+they agree with the $N=2$ limit of the 2022 expressions and with the
+FORM attachment of Ref.~\cite{dis2005} evaluated in full at $N=2$.
+
+\section[General spin result]{General-$N$ result}\label{sec:result}
+Reducing products with the quasi-shuffle algebra of harmonic sums gives
+\begin{equation}
+ G(N)=R(N)+\zeta_3\, U_3(N)+\zeta_4\, U_4(N)+\zeta_5\, U_5(N),
+\end{equation}
+with $164$, $12$, $5$ and $2$ terms, respectively, and harmonic weight
+at most six in $R$. There is no explicit $\zeta_2$: this cancellation
+is an identity of Eq.~\eqref{eq:master}, not an assumption. With
+$S_{\vec a}\equiv S_{\vec a}(N)$, the transcendental parts are
+{\small\input{zeta-sectors.tex}}
+$U_4$ and $U_5$ agree identically with the published results
+\cite{nopi,gq2024}; they were used as checks, not inputs. $R(N)$ and
+the complete expression are given in the ancillary file
+\texttt{ggq3-CF4.h}.
+
+As in the DIS coefficient functions \cite{dis2005} and in the all-$N$
+$\zeta_3$ results of Ref.~\cite{gq2025}, the rational part $R(N)$
+contains removable factors $1/(N-2)$. Evaluated with integer-$N$ finite
+sums these terms are $0/0$ at $N=2$. Their limit on the continuation
+from even $N$ is finite, but derivatives of the sums move contributions
+from the rational into the $\zeta_3$ coefficient. The ancillary file
+therefore quotes the full $N=2$ value separately:
+\begin{equation}
+ G(2)=-\frac{194392}{2187}-\frac{10880}{81}\zeta_3
+                          +\frac{1280}{3}\zeta_5.
+\end{equation}
+The $x$-space function needs no special treatment: its second moment
+reproduces $G(2)$ directly (Table~\ref{tab:numeric}).
+
+\section{Checks of the quark projection}\label{sec:checks}
+The construction contains no adjustable parameter and uses no
+four-loop input. The following comparisons are therefore tests, not
+fits.
+\begin{enumerate}
+\item \emph{Fixed moments.} All directly published moments
+ $N=2,4,\ldots,22$ \cite{gq2024,gq2025} agree exactly, separately in
+ the rational, $\zeta_3$, $\zeta_4$ and $\zeta_5$ coefficients. This
+ holds both for the construction and for the distributed file
+ \texttt{ggq3-CF4.h}, re-evaluated with an independent exact
+ nested-sum evaluator.
+\item \emph{Lower orders.} Evaluated at QCD orders one and two,
+ Eq.~\eqref{eq:master} reproduces the published moments of
+ $[\CF^2]\gamma_{gq}^{(1)}$ and $[\CF^3]\gamma_{gq}^{(2)}$ at
+ $N=4,\ldots,20$ \cite{gq2024}, including their rational parts. These
+ orders test the normalization, the channel selection, $\Phi(e)$, the
+ kernels and the inputs $c_1,a_1,t_{20},q_0,q_1$. The inputs
+ $b_1,t_{21},c_3$ and $q_2$ enter only at order three.
+\item \emph{Known transcendental sectors.} $U_4$ coincides with the
+ prediction from the absence of $\pi^2$ terms in physical evolution
+ kernels \cite{nopi}, and $U_5$ with the result of Ref.~\cite{gq2024}.
+\item \emph{Small $x$.} The $\ln^6x$, $\ln^5x$ and $\ln^4x$ coefficients
+ in Eq.~\eqref{eq:small} below equal the $\CF^4$ projection of the
+ leading, next-to-leading and next-to-next-to-leading small-$x$
+ double-logarithmic predictions, Eq.~(5.11) of Ref.~\cite{dkmv} (arXiv v1 numbering).
+ In the non-singlet case, the complete four-loop result \cite{ns4}
+ deviates from the corresponding next-to-next-to-leading predictions
+ of Ref.~\cite{dkmv} by
+ $\zeta_2$ terms in all $n_f^0$ colour factors beyond the large-$n_c$
+ limit \cite{status2026}. For the present coefficient the prediction,
+ including its $\zeta_2$ term, is reproduced.
+\item \emph{Threshold.} The vanishing $\ln^6(1-x)$ coefficient and the
+ $\ln^5(1-x)$ and $\ln^4(1-x)$ coefficients in
+ Eq.~\eqref{eq:threshold} equal the $\CF^4$ projection
+ ($\CA-\CF\to-\CF$) of Eq.~(5.16) of Ref.~\cite{threshold} (arXiv v1 numbering).
+\item \emph{Large-$N$ structure.} The only terms of $G(N)$ whose
+ coefficients grow with $N$ are
+ \begin{align}
+  G(N)&\ni\tfrac83\,(N+2)\,f(N),\nonumber\\
+  f(N)&=5\zeta_5+4\zeta_3S_{-2}-2S_{-5}-4S_{-2,-3}+8S_{-2,-2,1}
+       +4S_{3,-2}-4S_{4,1}+2S_5 ,
+ \end{align}
+ with $f(N)$ as defined in Ref.~\cite{status2026}. The $\zeta_5$ part
+ was known \cite{gq2024}; the $\zeta_3$ part confirms the expectation
+ of Refs.~\cite{gq2024,status2026} for this numerator structure, and the rational sums show that the
+ complete $f(N)$, not only its $\zeta$-function part, occurs.
+\item \emph{$x$ space.} The exact forward Mellin transform of the
+ $x$-space result reproduces $G(N)$ for general $N$. Independently, the
+ numerical evaluator of Sec.~\ref{sec:numerics} reproduces the moments
+ in Table~\ref{tab:numeric}. Adaptive quadrature of the same evaluator
+ at 25 digits reproduces $G(6)$ and the prediction for $G(26)$ to
+ better than $10^{-20}$.
+\end{enumerate}
+The endpoint coefficients used in checks 4 and 5 were transcribed in
+colour-resolved form and verified against the SU(3) values quoted in
+Refs.~\cite{gq2024,gq2025}, including their $n_f$ dependence. The
+lower small-$x$ and threshold logarithms and the constants
+$\mathcal C_0$, $\mathcal C_1$ below have no external check.
+
+\section{Inverse transform and numerical evaluation}\label{sec:numerics}
+Rational prefactors are removed by finite-difference identities such as
+$S_{\vec a}(N)/N^k=S_{k,\vec a}(N)-S_{k,\vec a}(N-1)$, keeping the
+parity changes of alternating sums under argument shifts. The resulting
+375 pure-sum kernels are inverted with the public FORM
+harmonic-polylogarithm library \cite{hpl}. The inverse uses 302
+distinct HPL words of weight at most six, with letters $0,\pm1$. Writing
+$\M^{-1}G=F_0-xF_1'$, the possible distributional coefficients and the
+boundary value $F_1(1)$ vanish exactly. The result has logarithmic
+threshold behaviour and no plus or delta distributions, and apparent
+powers stronger than $1/x$ cancel. An equivalent representation in
+terms of 94 Lyndon-word primitives is also provided.
+
+For an independent numerical evaluation, the HPLs are computed directly
+from their defining differential equations,
+\begin{equation}
+ \frac{d H_{a,\vec b}(x)}{dx}=f_a(x)H_{\vec b}(x),\qquad
+ (f_0,f_1,f_{-1})=\left(\frac1x,\frac1{1-x},\frac1{1+x}\right),
+\end{equation}
+by multiprecision Taylor transport between panel centres, initialized
+by convergent power-log expansions near $x=0$. Rational prefactors are
+combined before rounding, which retains the endpoint cancellations.
+Panel polynomials are integrated against $x^{N-1}$; only the endpoint
+tails use the asymptotic expansions of Sec.~\ref{sec:endpoints}. This
+engine uses no Mellin-space input and no FORM transform table.
+
+\begin{table}[ht]
+\centering
+\input{numeric-table.tex}
+\label{tab:numeric}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{kernel.pdf}
+\caption{The colour coefficient $p(x)=[\CF^4]P_{gq}^{(3)}(x)$, without
+$\CF^4\as^4$. Left: $x\,p(x)$ approaches the constant $\mathcal C_0$ of
+Eq.~\eqref{eq:small}. Right: absolute difference between $p(x)$ and
+its threshold expansion through $(1-x)^0$ (solid) and through
+$(1-x)^1$ (dashed), compared with $|p(x)|$ (dotted).}
+\end{figure}
+
+\section{Endpoint expansions}\label{sec:endpoints}
+With $L_0=\ln x$, the small-$x$ expansion is
+\begin{align}
+ p(x)={}&\frac{\mathcal C_0}{x}-\frac29L_0^6+\frac83L_0^5
+       +\left(-\frac{25}{18}+\frac{208}{3}\zeta_2\right)L_0^4
+       +O(L_0^3),\label{eq:small}\\
+ \mathcal C_0={}&\frac{3458}{3}-\frac{3496}{3}\zeta_2+2016\zeta_3
+       -\frac{36880}{3}\zeta_4+3200\zeta_2\zeta_3+9536\zeta_5
+    -\frac{50696}{9}\zeta_6-\frac{64}{3}\zeta_3^2\nonumber\\
+    \simeq{}&-1192.13224196144803.
+\end{align}
+There are no $x^{-1}\ln^kx$ terms with $k\geq1$. All coefficients
+through order $x^1$ are given in the ancillary files.
+
+With $L_1=\ln(1-x)$, the threshold expansion is
+\begin{align}
+ p(x)={}&-\frac{28}{9}L_1^5
+ -\left(\frac92+\frac{88}{9}\zeta_2\right)L_1^4
+ +\left(\frac{14}{3}-\frac{536}{9}\zeta_2+\frac{272}{3}\zeta_3\right)L_1^3
+ \nonumber\\
+ &+\left(\frac{242}{3}-248\zeta_2+\frac{1648}{3}\zeta_3-108\zeta_4\right)L_1^2
+ \nonumber\\
+ &+\left(\frac{146}{3}-\frac{1400}{3}\zeta_2-\frac{32}{3}\zeta_3
+          -\frac{1652}{3}\zeta_4+\frac{224}{3}\zeta_2\zeta_3+1376\zeta_5\right)L_1
+ +\mathcal C_1+O\big((1-x)L_1^5\big),\label{eq:threshold}\\
+ \mathcal C_1={}&-\frac{10433}{24}-748\zeta_2-\frac{5768}{3}\zeta_3-1550\zeta_4
+       +520\zeta_2\zeta_3+\frac{10456}{3}\zeta_5
+       +\frac{5816}{9}\zeta_6+96\zeta_3^2.
+\end{align}
+The vanishing $L_1^6$ coefficient agrees with Eq.~(5.16) of
+Ref.~\cite{threshold}; see also the leading-logarithmic large-$x$
+resummation of off-diagonal splitting functions \cite{llx}.
+
+\section{The helicity-dependent case}\label{sec:polarized}
+\paragraph{Identity and inputs.}
+Reference~\cite{lux} also expresses the polarized photon PDF
+$f_{\Delta\gamma}$ through the structure function $g_1$, Eqs.~(6.13b)
+and (6.113b) there, with the $\epsilon$-tensor of the photon operator
+taken in four dimensions ('t~Hooft--Veltman). With $g_1$ normalized to
+$e_q^2\Delta q/2$ at Born level, the kernel that multiplies the
+$D$-dimensional $g_1$ per polarized quark density is
+\begin{equation}\label{eq:polkernel}
+ \Delta K(z,e)=2-z+\frac{e}{1-e}\,2(1-z),
+\end{equation}
+exact in $e$. Equation~\eqref{eq:master} then applies with the single
+channel $g_1$ ($B=1$), with $p_I+e\,r_I$ replaced by $\Delta K$, with the
+bare $g_1$ coefficient functions of Ref.~\cite{dis2022} for $T_j$, and
+with $q_r$ the $\CF^{r+1}$ parts of the polarized quark anomalous
+dimensions~\cite{pol3}. Unlike the unpolarized kernel, the factor
+$e/(1-e)$ contributes at every order in $e$ and is needed through
+$e^3$. Harmonic sums are now continued from odd $N$.
+
+The $g_1$ inputs are given in Larin's scheme~\cite{larin}, so
+Eq.~\eqref{eq:master} yields $\Delta\gamma^{\rm L}_{gq}$. We quote the
+result in the standard M scheme~\cite{msvn,pol3}, which is defined by a
+finite renormalization $Z_{qq}$ of the quark operator alone. Since all
+$\beta$-function terms vanish in this projection,
+\begin{equation}
+ \Delta\gamma_{gq}^{\rm M}=\Delta\gamma_{gq}^{\rm L}/Z_{qq}
+\end{equation}
+order by order, and the $q_r$ are the same in both schemes. We take
+$Z_{qq}=C^{\rm L}_{g_1,q}/C^{\rm M}_{g_1,q}$ from the ancillary file of
+Ref.~\cite{dis2022}. Through three loops it agrees for general $N$ with
+the two-loop $x$-space conversion of Ref.~\cite{pol3} (App.~A) and the
+three-loop $N$-space conversion of Ref.~\cite{dis2022} (App.~A).
+
+\paragraph{Result.}
+We write $\Delta G(N)\equiv[\CF^4]\Delta\gamma_{gq}^{(3)}(N)$ and
+$\Delta p_{gq}(N)=(N+2)/(N(N+1))$, so that
+$\Delta\gamma^{(0)}_{gq}=-2\CF\,\Delta p_{gq}$. Then
+\begin{equation}
+ \Delta G(N)=\Delta R(N)+\zeta_3\,\Delta U_3(N)+\zeta_4\,\Delta U_4(N)
+            +\zeta_5\,\Delta U_5(N),
+\end{equation}
+again with $164$, $12$, $5$ and $2$ terms and without $\zeta_2$, where
+{\small\input{pol-zeta-sectors.tex}}
+The complete expression is given in the ancillary file
+\texttt{Dggq3-CF4.h}. It holds for odd $N\geq3$. At $N=1$ the apparent
+poles $1/(N-1)$ cancel, and the value is obtained from the $x$-space
+function. For example,
+\begin{equation}
+ \Delta G(3)=\frac{258369665}{2239488}+\frac{2285}{324}\zeta_3
+             +\frac{25}{2}\zeta_4+\frac{100}{3}\zeta_5 .
+\end{equation}
+Table~\ref{tab:pol} lists the values at odd $N\leq21$.
+
+The $x$-space function $\Delta p(x)\equiv[\CF^4]\Delta P_{gq}^{(3)}(x)$
+(file \texttt{DPgq3-CF4.h}) is obtained as in Sec.~\ref{sec:numerics},
+keeping the odd branch under all argument shifts of alternating sums.
+It uses harmonic polylogarithms of weight up to six. It has no $1/x$
+term:
+\begin{equation}\label{eq:polsmall}
+ \Delta p(x)=-\frac{134}{135}L_0^6-\frac{34}{45}L_0^5
+   +\Big(\frac{1369}{18}+\frac{472}{9}\zeta_2\Big)L_0^4+O(L_0^3).
+\end{equation}
+Its threshold behaviour is logarithmic, and the $L_1^6$ term vanishes:
+\begin{equation}\label{eq:polthreshold}
+ \Delta p(x)=-\frac43L_1^5+\Big(\frac{61}{6}-\frac{88}{9}\zeta_2\Big)L_1^4
+   +\Big(\frac{40}{3}-56\zeta_2+\frac{272}{3}\zeta_3\Big)L_1^3+O(L_1^2).
+\end{equation}
+The polarized and unpolarized $L_1^5$ coefficients differ ($-4/3$
+versus $-28/9$). In the M scheme $P_{gq}-\Delta P_{gq}$ is not suppressed
+as $x\to1$; this is already the case at three loops, where the $\CF^3$
+part of the difference starts with $8\CF^3\ln^3(1-x)$ (Sec.~5 of
+Ref.~\cite{pol3}). All
+coefficients through $x^1$ and $(1-x)^1$ are given in the ancillary files.
+Figure~\ref{fig:pol} shows $\Delta p(x)$.
+
+\paragraph{Checks.}
+\begin{enumerate}
+\item \emph{Lower orders.} At QCD orders one to three, the same
+ construction reproduces $[\CF^{n+1}]\Delta\gamma^{(n)}_{gq}$,
+ $n=0,1,2$, of Ref.~\cite{pol3} exactly for general odd $N$. This tests
+ the kernel~\eqref{eq:polkernel} through $e^2$, the scheme conversion
+ through two loops, and the inputs $c_1,a_1,t_{20},q_0,q_1$. A finite
+ $gq$ renormalization $z_{gq}^{(k)}$ between the photon operator of
+ Ref.~\cite{lux} and the M-scheme gluon operator would shift the result
+ at order $k+1$ by $z^{(k)}_{gq}q_0$. The agreement therefore excludes
+ such terms at one and two loops in this colour projection.
+\item \emph{First moment.} The anomaly relation, Eq.~(4.16) of
+ Ref.~\cite{pol3},
+ \begin{equation}
+  \Delta P_{\rm ps}^{(n)}(N=1)=-2n_f\,\Delta P_{gq}^{(n-1)}(N=1),
+ \end{equation}
+ together with the five-loop singlet axial anomalous dimension of
+ Ref.~\cite{cc2022}, implies that the first moment of $\Delta p(x)$ is
+ $-9/2$. The same extraction gives $3$, $-9$ and $63/2$ at the three
+ lower orders, as published. The numerical integral
+ of $\Delta p(x)$ agrees with $-9/2$ to $1.2\times10^{-30}$.
+\item \emph{Internal consistency.} The exact forward Mellin transform of
+ $\Delta p(x)$ reproduces $\Delta G(N)$ for general $N$. The numerical
+ evaluator reproduces $\Delta G(3)$ and $\Delta G(11)$ to $10^{-35}$.
+ The distributed file was re-evaluated at odd $N=3,\ldots,21$ with the
+ independent nested-sum evaluator. The second organization of
+ Sec.~\ref{sec:extraction} gives the same result for arbitrary inputs.
+\end{enumerate}
+
+\paragraph{What these checks do not test.}
+The first moment is the only four-loop number available for comparison,
+and it does not probe every four-loop input. The inputs that first enter
+Eq.~\eqref{eq:master} at four loops are $b_1$, $t_{21}$, $c_3$, $q_2$
+and the $e^3$ terms of the kernel moments. The $e^3$ kernel terms enter
+multiplied by $q_0^3$, $b_1$ by $q_0^2$ and $t_{21}$ by $q_0$. Here
+$q_0\propto\Delta\gamma_{qq}^{(0)}$ vanishes at $N=1$, and every input
+is analytic there (the apparent poles at $N=1$ are removable). These
+terms therefore do not contribute to the first moment, which tests
+$c_3$, $q_2$ and the three-loop scheme conversion but not $b_1$,
+$t_{21}$ or the $e^3$ kernel terms. In the unpolarized calculation the
+corresponding $F_2$ and $F_L$ inputs come from the same ancillary files
+of Ref.~\cite{dis2022}, with the same conventions, and enter in the same
+way; there they are tested by the eleven moments of
+Sec.~\ref{sec:checks}. The polarized $b_1$, $t_{21}$ and the $e^3$
+terms of Eq.~\eqref{eq:polkernel} have no independent test here.
+Likewise, a finite $gq$ term arising first at three loops would shift
+$\Delta G$ by $z^{(3)}_{gq}q_0$ and would not be seen at $N=1$.
+
+Nor do the small-$x$ logarithms provide a check. The infrared evolution
+equations~\cite{ber,bv} predict physical evolution kernels, and for
+$\Delta P_{gq}$ the $\overline{\rm MS}$ leading logarithm differs from
+them by coefficient-function terms~\cite{pol3}. In the present colour
+projection we find that the equations reproduce the non-singlet $\CF^3$
+coefficient of $\ln^4x$ of Ref.~\cite{pol3} ($-10/3$). For $\Delta
+P_{gq}$ they give $-4/3$, compared with $-8/3$ in $\overline{\rm MS}$,
+so the $\ln^6x$ coefficient in Eq.~\eqref{eq:polsmall} cannot be
+compared directly. The double-logarithmic results of Ref.~\cite{bkl}
+hold for large $n_c$ and $n_f$, where $\CF^4$ cannot be separated.
+
+\paragraph{Size.}
+At $N=1$ the complete $\Delta P_{gq}^{(3)}$ follows from
+Refs.~\cite{cc2022,pol3}. In SU(3) the $\CF^4$ term,
+$(4/3)^4(-9/2)\simeq-14.2$, is $0.35\%$, $0.14\%$ and $0.08\%$ of it
+for $n_f=3,4,5$ (the complete value is $\simeq-1.05\times10^4$ for
+$n_f=4$). No complete moment is known for $N\geq3$.
+
+\begin{table}[ht]
+\centering
+\input{pol-table.tex}
+\caption{$\Delta G(N)=[\CF^4]\Delta\gamma_{gq}^{(3)}(N)$ and its SU(3)
+value at odd $N$, coefficients of $\as^4$. The $N=1$ entry is the
+numerical integral of $-\Delta p(x)$.}
+\label{tab:pol}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{polarized.pdf}
+\caption{The polarized coefficient $\Delta p(x)=[\CF^4]\Delta
+P_{gq}^{(3)}(x)$, without $\CF^4\as^4$. Left: $\Delta p(x)$ on a
+symmetric-logarithmic scale, with its small-$x$ expansion through $x^0$
+and its threshold expansion through $(1-x)^1$. Right: absolute difference
+between $\Delta p(x)$ and its threshold expansion through $(1-x)^0$
+(solid) and $(1-x)^1$ (dashed), compared with $|\Delta p(x)|$
+(dotted).}
+\label{fig:pol}
+\end{figure}
+
+\section{Numerical size of the quark contribution}\label{sec:size}
+Table~\ref{tab:size} compares the SU(3) value $(4/3)^4G(N)$ with the
+complete $\gamma_{gq}^{(3)}(N)$ of Refs.~\cite{gq2024,gq2025}, evaluated
+with $d_F^{abcd}d_A^{abcd}/N_R=5/2$ and $d_F^{abcd}d_F^{abcd}/N_R=5/36$.
+For $n_f=4$ the $\CF^4$ term has the opposite sign to the full moment at
+low $N$ and amounts to $-24\%$ of it at $N=2$ and $-10\%$ at $N=4$; for
+$6\le N\le22$ it stays below $8\%$ in magnitude. The large ratio for
+$n_f=5$ at $N=2$ reflects a cancellation in the full moment.
+
+The $n_f=4$ approximations of $P_{gq}^{(3)}(x)$ in Ref.~\cite{gq2025}
+change sign between $x=0.1$ and $x=0.3$, so pointwise ratios in $x$
+space are not informative. Instead we ask how these approximations
+change when the exact $\CF^4$ term is used. Each of them (two forms, A
+and B, for each $n_f$) is the sum of known endpoint terms $p_{gq,0}$, a
+fixed multiple of an estimate of the $x^{-1}\ln x$ term, and ten
+functions whose coefficients are fitted to the moments
+$N=2,\ldots,20$~\cite{gq2024,gq2025}. The spread between A and B serves
+as the uncertainty estimate. We have repeated this construction with the
+$\CF^4$ part $\hat p\equiv(4/3)^4p$ removed from the moments and from
+$p_{gq,0}$, and then added back exactly. Because the fit is linear, all
+six forms change by the same function
+\begin{equation}
+ \Delta(x)=\hat p(x)-\hat p_0(x)-\Pi\big[\hat p-\hat p_0\big](x),
+\end{equation}
+where $\hat p_0$ is the $\CF^4$ part of the terms in $p_{gq,0}$, taken
+from the endpoint expansions of Sec.~\ref{sec:numerics}, and $\Pi$
+denotes the ten-function fit to the moments $N=2,\ldots,20$. The fixed
+$x^{-1}\ln x$ term and the $x^{-1}\ln^{2,3}x$ terms of $p_{gq,0}$ have no
+$\CF^4$ part. Hence the difference between A and B is unchanged, and
+$\Delta$ is the error that the published construction makes on the
+$\CF^4$ part alone.
+
+On 36 points with $10^{-5}\le x\le0.99$, $|\Delta|$ has a median of
+$0.5\%$ of the half-width $|A-B|/2$ for $n_f=3,4,5$ and stays below it
+at every point. Larger ratios arise only near the zeros of $A-B$, which
+changes sign repeatedly because its moments $N=2,\ldots,20$ vanish.
+Relative to $(A+B)/2$ the median is $(4$--$6)\times10^{-4}$. The shift of
+$\gamma_{gq}^{(3)}(22)$ is $-6\times10^{-7}$, compared with differences
+of $3\times10^{-3}$ to $2\times10^{-2}$ between the approximations and
+the exact moment~\cite{gq2025}. Relative to $\hat p$ itself, $|\Delta|$
+is at most $0.4\%$ for $x\ge0.1$ and $1.6\%$ for $0.01\le x\le0.1$, and
+it grows to $7$--$12\%$ for $x\le10^{-3}$. For this colour factor the published
+construction is therefore accurate well within its band. Using the exact
+result leaves the approximations, and their uncertainty, essentially
+unchanged; a narrower band requires information on the other colour
+factors. Our solution of the fit reproduces the published coefficients
+to within five units in the last printed digit (35 of 60 exactly).
+$\Delta$ depends only on the construction and on $\hat p$, not on the
+fitted coefficients, so these differences do not affect it.
+\begin{table}[ht]
+\centering
+\input{size-table.tex}
+\caption{The $\CF^4$ part of $\gamma_{gq}^{(3)}(N)$ in SU(3), the
+complete published moments for $n_f=4$
+\cite{gq2024,gq2025}, and their ratio for $n_f=3,4,5$; coefficients of
+$\as^4$.}
+\label{tab:size}
+\end{table}
+
+\subsection{Replacing the exact sector in the gluon diagonal}
+We repeat the replacement for the \(C_F^3 n_f\) part of \(P_{gg}^{(3)}\)
+with the two fitting bases of Refs.~\cite{gg2024,gq2025}. The fixed
+part of the exact colour sector contains the three supplied
+small-\(x\) logarithms, the \((1-x)\ln^4(1-x)\) and
+\((1-x)\ln^3(1-x)\) terms, and \(23\delta(1-x)\) per \(C_F^3 n_f\).
+The virtual term is removed with the sector and restored once.
+The replacement therefore leaves the total plus and delta
+coefficients of each approximation unchanged.
+
+For each basis \(i=A,B\) let \(\Pi_i\) denote the fit to the ten even
+moments through \(N=20\). If \(R_{gg}\) is the exact sector minus its
+fixed endpoint part, the shift is \(R_{gg}-\Pi_i R_{gg}\).
+We check this relation against a direct refit of the remaining
+moments. Its first ten moments vanish, including the momentum moment.
+The printed approximants miss the target moments by up to \(0.057\)
+in absolute units. We evaluate the replacement relative to an
+exact-moment baseline in the same basis, and add that shift to each
+printed curve for the slope comparison. The shift at the held-out
+\(N=22\) is below \(1.7\times10^{-6}\) in absolute value for the six
+fits with \(n_f=3,4,5\).
+
+Table~\ref{tab:gg-refit} compares the change from \(gq\), from \(gg\),
+and from the two together in the four-loop contribution to
+\(x\,d g/d\ln\mu^2\). We use \(n_f=4\), \(\alpha_s=0.2\) and the fixed
+reference singlet and gluon distributions of Eq.~(18) of
+Ref.~\cite{gg2024}. The two \(gg\) fits give different shifts because
+their fitting bases differ. The combined shift of their mean is at
+most \(6.3\%\) of the original A/B half-width on the eleven tested
+points. The half-width can increase or decrease. The test probes the
+response to these colour coefficients within the two chosen bases.
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+\(x\) & \(gq\) shift & \(gg\), A & \(gg\), B & Combined mean shift\\
+\midrule
+\(10^{-4}\)    & \(56.07\)   & \(-1619\)    & \(-424.7\)   & \(-965.8\)\\
+\(3\,10^{-4}\) & \(22.58\)   & \(-193.7\)   & \(-384.2\)   & \(-266.4\)\\
+\(10^{-3}\)    & \(2.983\)   & \(166.1\)    & \(-123.5\)   & \(24.29\)\\
+\(10^{-2}\)    & \(-1.325\)  & \(7.207\)    & \(-1.850\)   & \(1.354\)\\
+\(0.03\)       & \(-0.0845\) & \(-0.4166\)  & \(0.0749\)   & \(-0.2554\)\\
+\(0.10\)       & \(0.00531\) & \(0.00567\)  & \(-0.00123\) & \(0.00753\)\\
+\bottomrule
+\end{tabular}
+\caption{Signed shifts in \(10^{6}x\,d g/d\ln\mu^2\) from replacing
+the two exact four-loop colour sectors, with the coupling included.
+The combined mean shift adds the common \(gq\) shift to the mean of
+the two \(gg\) shifts. The ancillary file also reports the original
+curves and quadrature refinement.}
+\label{tab:gg-refit}
+\end{table}
+
+\section{Conclusions}
+The two projections isolate different parts of the same photon
+calculation. The off-diagonal kernel follows from radiation alone,
+whereas the diagonal one retains the virtual correction. This
+distinction fixes the normalization even at the momentum moment.
+Additional fermion traces obstruct a direct extension to the other
+QCD colour factors. The full photon source remains available for
+evolution independently of that restriction.
+
+\section*{Ancillary material}
+The photon rows are supplied as \texttt{Pgamma21} and \texttt{Pgamma31}
+FORM files, with separate spin-two data for the latter. The gluon
+diagonal is given in \texttt{Pgg3-cf3nf-x.frm} and its Mellin counterpart.
+The $N=2$ photon data are in \texttt{n2-result.json}.
+The gluon replacement fit and fixed-input slope benchmark are supplied
+in \texttt{gg-refit.json}.
+The following description refers specifically to the quark projection.
+
+The ancillary files (described in \texttt{anc/README.md}) contain, for
+the unpolarized result, the general-$N$ expression \texttt{ggq3-CF4.h},
+its exact coefficients by $\zeta$ sector with the predictions for
+$N=24,26,28$ in JSON, the $x$-space result \texttt{Pgq3-CF4.h} with its
+collected and Lyndon-basis forms, the endpoint expansions through $x^1$
+and $(1-x)^1$, and the numerical evaluator with its panel data. The
+polarized result is given in the same form (\texttt{Dggq3-CF4.h},
+\texttt{DPgq3-CF4.h}, its collected and Lyndon forms, endpoint
+expansions and evaluator). Python scripts reproduce the constructions,
+the alternative derivations, the inverse transforms, the numerical
+evaluations and the checks of Secs.~\ref{sec:checks}
+and~\ref{sec:polarized}, and the re-fit of Sec.~\ref{sec:size}; with the software versions listed there, regenerated files are
+byte-identical to the shipped ones. The published
+inputs are not redistributed: a helper retrieves them from versioned
+arXiv source archives, the original authors' web page and the FORM
+packages release, and checks their hashes. The inverse transform
+additionally requires FORM with the \texttt{harmpol} and
+\texttt{summer} libraries \cite{hpl}.
+\begin{thebibliography}{30}
+\bibitem{luxprl} A.~Manohar, P.~Nason, G.~P.~Salam and G.~Zanderighi,
+\emph{How bright is the proton? A precise determination of the photon parton distribution function},
+\href{https://arxiv.org/abs/1607.04266}{arXiv:1607.04266}.
+\bibitem{lux} A.~V.~Manohar, P.~Nason, G.~P.~Salam and G.~Zanderighi,
+\emph{The photon content of the proton}, \href{https://arxiv.org/abs/1708.01256}{arXiv:1708.01256}.
+\bibitem{dfsr1} D.~de~Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
+\emph{QED corrections to the Altarelli--Parisi splitting functions},
+\href{https://arxiv.org/abs/1512.00612}{arXiv:1512.00612}.
+\bibitem{dfsr2} D.~de~Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
+\emph{Two-loop QED corrections to the Altarelli--Parisi splitting functions},
+\href{https://arxiv.org/abs/1606.02887}{arXiv:1606.02887}.
+\bibitem{dis2022} J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
+\emph{The massless three-loop Wilson coefficients for the deep-inelastic structure functions $F_2,F_L,xF_3$ and $g_1$},
+\href{https://arxiv.org/abs/2208.14325}{arXiv:2208.14325}.
+\bibitem{ns3} S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{The three-loop splitting functions in QCD: the non-singlet case},
+\href{https://arxiv.org/abs/hep-ph/0403192}{hep-ph/0403192}.
+\bibitem{dis2005} J.~A.~M.~Vermaseren, A.~Vogt and S.~Moch,
+\emph{The third-order QCD corrections to deep-inelastic scattering by photon exchange},
+\href{https://arxiv.org/abs/hep-ph/0504242}{hep-ph/0504242}.
+\bibitem{ns4} T.~Gehrmann, A.~von~Manteuffel, V.~Sotnikov and T.-Z.~Yang,
+\emph{The four-loop non-singlet splitting functions in QCD},
+\href{https://arxiv.org/abs/2604.09534}{arXiv:2604.09534}.
+\bibitem{ps4} T.~Gehrmann, A.~von~Manteuffel, V.~Sotnikov and T.-Z.~Yang,
+\emph{The four-loop quark-to-quark splitting function in QCD},
+\href{https://arxiv.org/abs/2609.37563}{arXiv:2609.37563}.
+\bibitem{lowmom2021} S.~Moch, B.~Ruijl, T.~Ueda, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{Low moments of the four-loop splitting functions in QCD},
+\href{https://arxiv.org/abs/2111.15561}{arXiv:2111.15561}.
+\bibitem{lowmom2023} S.~Moch, B.~Ruijl, T.~Ueda, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{Additional moments and $x$-space approximations of four-loop splitting functions in QCD},
+\href{https://arxiv.org/abs/2310.05744}{arXiv:2310.05744}.
+\bibitem{gq2024} G.~Falcioni, F.~Herzog, S.~Moch, A.~Pelloni and A.~Vogt,
+\emph{Four-loop splitting functions in QCD -- the quark-to-gluon case},
+\href{https://arxiv.org/abs/2404.09701}{arXiv:2404.09701}.
+\bibitem{gq2025} G.~Falcioni, F.~Herzog, S.~Moch, A.~Pelloni and A.~Vogt,
+\emph{Additional results on the four-loop flavour-singlet splitting functions in QCD},
+\href{https://arxiv.org/abs/2512.10783}{arXiv:2512.10783}.
+\bibitem{status2026} S.~Moch and A.~Vogt,
+\emph{On the status of the 4-loop splitting functions in QCD},
+\href{https://arxiv.org/abs/2609.34837}{arXiv:2609.34837}.
+\bibitem{gg2026} B.~A.~Kniehl, S.~Moch, V.~N.~Velizhanin and A.~Vogt,
+\emph{Four-loop gluon anomalous dimension of general Lorentz spin: transcendental part},
+\href{https://arxiv.org/abs/2604.25833}{arXiv:2604.25833}.
+\bibitem{nopi} J.~Davies and A.~Vogt,
+\emph{Absence of $\pi^2$ terms in physical anomalous dimensions in DIS: verification and resulting predictions},
+\href{https://arxiv.org/abs/1711.05267}{arXiv:1711.05267}.
+\bibitem{dkmv} J.~Davies, C.~H.~Kom, S.~Moch and A.~Vogt,
+\emph{Resummation of small-$x$ double logarithms in QCD: inclusive deep-inelastic scattering},
+\href{https://arxiv.org/abs/2202.10362}{arXiv:2202.10362}.
+\bibitem{threshold} G.~Soar, S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{On Higgs-exchange DIS, physical evolution kernels and fourth-order splitting functions at large $x$},
+\href{https://arxiv.org/abs/0912.0369}{arXiv:0912.0369}.
+\bibitem{llx} A.~Vogt, \emph{Leading logarithmic large-$x$ resummation of off-diagonal splitting functions and coefficient functions},
+\href{https://arxiv.org/abs/1005.1606}{arXiv:1005.1606}.
+\bibitem{pol3} S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{The three-loop splitting functions in QCD: the helicity-dependent case},
+Nucl.\ Phys.\ B \textbf{889} (2014) 351,
+\href{https://arxiv.org/abs/1409.5131}{arXiv:1409.5131}.
+\bibitem{bmss2021} J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
+\emph{The three-loop polarized singlet anomalous dimensions from off-shell operator matrix elements},
+JHEP \textbf{01} (2022) 193,
+\href{https://arxiv.org/abs/2111.12401}{arXiv:2111.12401}.
+\bibitem{cc2022} L.~Chen and M.~Czakon,
+\emph{The $\overline{\rm MS}$ renormalization constant of the singlet axial current operator at $O(\alpha_s^5)$ in QCD},
+Phys.\ Lett.\ B \textbf{832} (2022) 137266,
+\href{https://arxiv.org/abs/2201.01797}{arXiv:2201.01797}.
+\bibitem{bkl} J.~Borden, Y.~V.~Kovchegov and M.~Li,
+\emph{Helicity evolution at small $x$: quark to gluon and gluon to quark transition operators},
+JHEP \textbf{09} (2024) 037,
+\href{https://arxiv.org/abs/2406.11647}{arXiv:2406.11647}.
+\bibitem{larin} S.~A.~Larin,
+\emph{The renormalization of the axial anomaly in dimensional regularization},
+Phys.\ Lett.\ B \textbf{303} (1993) 113,
+\href{https://arxiv.org/abs/hep-ph/9302240}{hep-ph/9302240}.
+\bibitem{msvn} Y.~Matiounine, J.~Smith and W.~L.~van~Neerven,
+\emph{Two-loop operator matrix elements calculated up to finite terms},
+Phys.\ Rev.\ D \textbf{57} (1998) 6701,
+\href{https://arxiv.org/abs/hep-ph/9801224}{hep-ph/9801224}.
+\bibitem{ber} J.~Bartels, B.~I.~Ermolaev and M.~G.~Ryskin,
+\emph{Flavor singlet contribution to the structure function $g_1$ at small $x$},
+Z.\ Phys.\ C \textbf{72} (1996) 627,
+\href{https://arxiv.org/abs/hep-ph/9603204}{hep-ph/9603204}.
+\bibitem{bv} J.~Bl\"umlein and A.~Vogt,
+\emph{The singlet contribution to the structure function $g_1(x,Q^2)$ at small $x$},
+Phys.\ Lett.\ B \textbf{386} (1996) 350,
+\href{https://arxiv.org/abs/hep-ph/9606254}{hep-ph/9606254}.
+\bibitem{hpl} E.~Remiddi and J.~A.~M.~Vermaseren, \emph{Harmonic polylogarithms},
+\href{https://arxiv.org/abs/hep-ph/9905237}{hep-ph/9905237};
+FORM packages, \url{https://github.com/form-dev/form-packages/tree/v1.0.0}.
+\bibitem{mvv} A.~Vogt, S.~Moch and J.~A.~M.~Vermaseren,
+\emph{The three-loop splitting functions in QCD: the singlet case},
+\href{https://arxiv.org/abs/hep-ph/0404111}{hep-ph/0404111}.
+\bibitem{vrvl} T.~van~Ritbergen, J.~A.~M.~Vermaseren and S.~A.~Larin,
+\emph{The four-loop $\beta$-function in quantum chromodynamics},
+\href{https://arxiv.org/abs/hep-ph/9701390}{hep-ph/9701390}.
+\bibitem{bckr} P.~A.~Baikov, K.~G.~Chetyrkin, J.~H.~K\"uhn and J.~Rittinger,
+\emph{Vector correlator in massless QCD at order $O(\alpha_s^4)$ and the QED $\beta$-function at five loop},
+\href{https://arxiv.org/abs/1206.1284}{arXiv:1206.1284}.
+\bibitem{erler} J.~Erler,
+\emph{Calculation of the QED coupling $\hat\alpha(M_Z)$ in the modified minimal-subtraction scheme},
+\href{https://arxiv.org/abs/hep-ph/9803453}{hep-ph/9803453}.
+\bibitem{gg2024} G.~Falcioni, F.~Herzog, S.~Moch, A.~Pelloni and A.~Vogt,
+\emph{Four-loop splitting functions in QCD -- the gluon-gluon case},
+\href{https://arxiv.org/abs/2410.08089}{arXiv:2410.08089}.
+\bibitem{mv2026} S.~Moch and A.~Vogt,
+\emph{Properties and implications of the four-loop non-singlet splitting functions in QCD},
+\href{https://arxiv.org/abs/2605.03889}{arXiv:2605.03889}.
+\bibitem{kv2026} B.~A.~Kniehl and V.~N.~Velizhanin,
+\emph{Four-loop anomalous dimension of flavor non-singlet quark operator of twist two and Lorentz spin $N$ for
+general gauge group: transcendental part},
+\href{https://arxiv.org/abs/2605.10284}{arXiv:2605.10284}.
+\bibitem{nscf3nf} T.~Gehrmann, A.~von~Manteuffel, V.~Sotnikov and T.-Z.~Yang,
+\emph{The $N_f\,C_F^3$ contribution to the non-singlet splitting function at four-loop order},
+\href{https://arxiv.org/abs/2310.12240}{arXiv:2310.12240}.
+\end{thebibliography}
+\end{document}

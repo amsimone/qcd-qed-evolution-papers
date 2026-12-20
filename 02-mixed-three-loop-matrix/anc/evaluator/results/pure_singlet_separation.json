@@ -1,0 +1,715 @@
+{
+  "all_N_Mellin_identity": true,
+  "closed_kernel_positive_HPL_terms": [
+    {
+      "x_power": -1,
+      "word": [],
+      "zeta_weight": 0,
+      "coefficient": "55/3"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-371/27"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "92/9"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "92/9"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "8/3"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-16/3"
+    },
+    {
+      "x_power": -1,
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8/3"
+    },
+    {
+      "x_power": -1,
+      "word": [],
+      "zeta_weight": 3,
+      "coefficient": "-16"
+    },
+    {
+      "x_power": 0,
+      "word": [],
+      "zeta_weight": 0,
+      "coefficient": "97/54"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "305/18"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-344/9"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-143/3"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-48"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-32/3"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-34/3"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "10"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "8"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "6"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "2"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-4"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-2"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-20"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-16"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-12"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "4"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-4"
+    },
+    {
+      "x_power": 0,
+      "word": [],
+      "zeta_weight": 2,
+      "coefficient": "48"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0
+      ],
+      "zeta_weight": 2,
+      "coefficient": "-10"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0,
+        0
+      ],
+      "zeta_weight": 2,
+      "coefficient": "20"
+    },
+    {
+      "x_power": 0,
+      "word": [],
+      "zeta_weight": 3,
+      "coefficient": "-12"
+    },
+    {
+      "x_power": 0,
+      "word": [
+        0
+      ],
+      "zeta_weight": 3,
+      "coefficient": "-24"
+    },
+    {
+      "x_power": 0,
+      "word": [],
+      "zeta_weight": 4,
+      "coefficient": "-43"
+    },
+    {
+      "x_power": 1,
+      "word": [],
+      "zeta_weight": 0,
+      "coefficient": "2405/54"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "2203/18"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "401/9"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-100/3"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-15"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "68/3"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "70/3"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "20"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "30"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "28"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "22"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-2"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "4"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "2"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-20"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-16"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-12"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "4"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-4"
+    },
+    {
+      "x_power": 1,
+      "word": [],
+      "zeta_weight": 2,
+      "coefficient": "15"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0
+      ],
+      "zeta_weight": 2,
+      "coefficient": "-30"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0,
+        0
+      ],
+      "zeta_weight": 2,
+      "coefficient": "20"
+    },
+    {
+      "x_power": 1,
+      "word": [],
+      "zeta_weight": 3,
+      "coefficient": "16"
+    },
+    {
+      "x_power": 1,
+      "word": [
+        0
+      ],
+      "zeta_weight": 3,
+      "coefficient": "-24"
+    },
+    {
+      "x_power": 1,
+      "word": [],
+      "zeta_weight": 4,
+      "coefficient": "-43"
+    },
+    {
+      "x_power": 2,
+      "word": [],
+      "zeta_weight": 0,
+      "coefficient": "-194/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "740/27"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "200/27"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-328/9"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-328/9"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-200/9"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-200/9"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "56/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "64/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "16"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "40/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "-8/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "zeta_weight": 0,
+      "coefficient": "16/3"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "zeta_weight": 0,
+      "coefficient": "8/3"
+    },
+    {
+      "x_power": 2,
+      "word": [],
+      "zeta_weight": 2,
+      "coefficient": "328/9"
+    },
+    {
+      "x_power": 2,
+      "word": [
+        0
+      ],
+      "zeta_weight": 2,
+      "coefficient": "-64/3"
+    },
+    {
+      "x_power": 2,
+      "word": [],
+      "zeta_weight": 3,
+      "coefficient": "40/3"
+    }
+  ],
+  "input_sha256": {
+    "src/pure_singlet_insertion.py": "92f1e58c781378ae467d01f6dc155c161efc3367e1efc6ee3f834862844061cf",
+    "src/pure_singlet_reconstruction.py": "033e677aa5eba93ce729fdfb49c4749b933bef27864cddd6c7849ee818bd367e",
+    "src/positive_hpl_mellin.py": "fe0ed61b2b379f2a359ebe64eb6b78a0b5b41cbea6c6de8d7f2bde8cff6d4858",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "src/singlet_input.py": "4a6f2ebcb14ec1f1841e0fb503e305631afa80e16bc56520343a70b1ec5de6ec",
+    "external/mvv2004/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe"
+  }
+}

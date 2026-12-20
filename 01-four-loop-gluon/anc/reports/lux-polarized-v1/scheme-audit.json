@@ -1,0 +1,13 @@
+{
+  "z1_all_N_residual": "0",
+  "z2_from_2014_xspace_all_N_residual": "0",
+  "z3_from_2022_appendix_all_N_residual": "0",
+  "bare_to_finite_one_loop_residual": "0",
+  "bare_to_finite_two_loop_residual": "0",
+  "sources": [
+    "1409.5131v1 Appendix A",
+    "2208.14325v1 Appendix A and anc/Nspace.m"
+  ],
+  "beta_function": "zero in the CA=nf=0 colour projection",
+  "finite_scheme_matrix": "diag(Zqq,1); Zgq=Zqg=0; gamma_gq^M=gamma_gq^L/Zqq"
+}

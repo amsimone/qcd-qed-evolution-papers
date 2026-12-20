@@ -1,0 +1,17 @@
+% values from reports/lux-numeric-v1/accuracy.json (refined run of scripts/lux_numeric.py)
+\begin{tabular}{r r r}
+\toprule
+$N$ & $\int_0^1 dx\,x^{N-1}p(x)$ & absolute difference to $-G(N)$ \\
+\midrule
+2 & $-192.07580750215772$ & $8.79\times10^{-29}$ \\
+4 & $-55.805110628900578$ & $1.29\times10^{-28}$ \\
+24 & $10.929574447604993$ & $1.29\times10^{-28}$ \\
+\bottomrule
+\end{tabular}
+\caption{Moments of the $x$-space result from the independent numerical
+evaluator (100 working digits, Taylor order 130, 339 panels on
+$[10^{-12},1-10^{-18}]$, asymptotic tails outside), compared with the
+exact $G(2)$ and the general-$N$ expression at $N=4,24$. A coarser run
+(70 digits, order 90, $[10^{-8},1-10^{-12}]$) changes the moments by
+about $2\times10^{-17}$. These are convergence tests, not a rigorous
+error bound.}

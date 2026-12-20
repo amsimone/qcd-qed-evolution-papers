@@ -1,0 +1,8 @@
+{
+  "source": "2201.01797v3 Zms5L_Results.m",
+  "scheme": "finite Larin-to-M pure-singlet conversion of the spin-one quark axial operator",
+  "zps2_N1": "3*CF*NF*TF",
+  "zps3_N1": "52*CA*CF*NF*TF*Z3 - 326*CA*CF*NF*TF/27 - 48*CF**2*NF*TF*Z3 + 23*CF**2*NF*TF + 352*CF*NF**2*TF**2/27",
+  "shift_of_quark_B_N1": "-39*CA*CF*TF*Z3/4 + 163*CA*CF*TF/72 + 9*CF**2*TF*Z3 - 69*CF**2*TF/16 - 22*CF*NF*TF**2/9",
+  "gamma_ratio_agrees_with_FTlar2che": true
+}

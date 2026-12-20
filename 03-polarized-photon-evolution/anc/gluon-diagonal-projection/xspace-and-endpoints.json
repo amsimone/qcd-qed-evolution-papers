@@ -1,0 +1,23 @@
+{
+  "all_N_forward_inverse_residual": "0",
+  "branch": "odd",
+  "distribution_and_boundary_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "small_x": {
+    "expression": "-99296*Z2**3*t/35 - 35552*Z2**3/35 + 3248*Z2**2*ell**2*t/15 - 4496*Z2**2*ell**2/15 - 528*Z2**2*ell*t - 19408*Z2**2*ell/15 + 6112*Z2**2*t/15 - 29704*Z2**2/5 + 128*Z2*Z3*ell*t/3 + 1408*Z2*Z3*ell/3 - 704*Z2*Z3*t - 4160*Z2*Z3/3 + 296*Z2*ell**4*t/9 + 296*Z2*ell**4/9 - 1424*Z2*ell**3*t/9 + 3376*Z2*ell**3/9 - 240*Z2*ell**2*t + 2680*Z2*ell**2/3 - 544*Z2*ell*t/3 + 3032*Z2*ell/3 + 5264*Z2*t - 4960*Z2/3 + 1888*Z3**2*t/3 - 3872*Z3**2/3 + 2240*Z3*ell**3*t/9 + 2240*Z3*ell**3/9 - 1312*Z3*ell**2*t/3 + 8992*Z3*ell**2/3 - 992*Z3*ell*t - 21952*Z3*ell/3 + 1520*Z3*t/3 - 57872*Z3/3 - 3712*Z5*ell*t/3 + 51328*Z5*ell/3 + 4544*Z5*t + 118912*Z5/3 - 4*ell**6*t/9 + 4*ell**6/27 + 268*ell**5*t/45 + 452*ell**5/45 - 628*ell**4*t/9 + 1004*ell**4/9 + 368*ell**3*t - 536*ell**3/9 - 1132*ell**2*t/3 - 10852*ell**2/3 - 9878*ell*t/3 - 43198*ell/3 + 22723*t/3 - 2917",
+    "through_power": 1,
+    "variable": "t=x, ell=ln(x)"
+  },
+  "large_x": {
+    "expression": "-1664*Z2**2*ell*t/15 + 256*Z2**2*t/3 + 256*Z2*Z3*t/3 + 160*Z2*ell**3*t/9 - 208*Z2*ell**2*t/3 + 1552*Z2*ell*t/3 - 200*Z2*t/3 - 704*Z3*ell**2*t/3 - 800*Z3*ell*t/3 + 832*Z3*t/3 - 3520*Z5*t/3 + 40*ell**4*t/3 - 788*ell**3*t/9 + 436*ell**2*t/3 + 308*ell*t/3 - 115*t/3",
+    "through_power": 1,
+    "variable": "t=1-x, ell=ln(1-x)"
+  },
+  "no_small_x_inverse_power": true,
+  "no_threshold_inverse_power": true,
+  "independent_general_N_four_loop_reference_compared": false,
+  "external_peer_review_obtained": false
+}

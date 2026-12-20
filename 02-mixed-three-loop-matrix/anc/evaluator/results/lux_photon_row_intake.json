@@ -1,0 +1,12 @@
+{
+  "status": "LUX_even_moment_packet_replayed_and_checked",
+  "input_sha256": {
+    "src/lux_moment_input.py": "fb1aae6297f11c9de7e182dffe9b73d593823a330567146fc2bbb1f63b4781e5",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "src/gauge_block_complement.py": "38de411ee09deea14e86a1ecca0b0ce058b9effd3a8be477c9cb769d51540430",
+    "src/photon_gluon_cf_kernel.py": "345a4add393c1d152123665d07396c500074e2963e5d90dd9d16ffff782a4fe9",
+    "src/low_order.py": "be86e3cd748702b83ceab7d32d7b5cd4400a42d81bd219b430a57e7a4482f4af",
+    "external/mvv2004/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe",
+    "external/lux-photon-row-v1/reports/lux-photon-row-v1/photon-row-results.json": "7569a9aa3e4947038f55b09227be942801471c8f7dbee78d692189d64f0b47bf"
+  }
+}

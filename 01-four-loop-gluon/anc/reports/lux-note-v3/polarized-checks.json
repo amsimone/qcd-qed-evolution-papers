@@ -1,0 +1,296 @@
+{
+  "convention": "[CF^4] Delta gamma_gq^(3)(N); a_s=alpha_s/(4 pi); gamma=-Mellin(P); standard M scheme; odd-N branch",
+  "lower_orders": {
+    "rows": [
+      {
+        "loops": 1,
+        "all_N_residual_zero": true
+      },
+      {
+        "loops": 2,
+        "all_N_residual_zero": true
+      },
+      {
+        "loops": 3,
+        "all_N_residual_zero": true
+      }
+    ],
+    "source": "1409.5131v1 ancillary dPij012MN.h (M scheme), CF-only parts"
+  },
+  "scheme_audit": {
+    "identical_to_stored": true,
+    "content": {
+      "z1_all_N_residual": "0",
+      "z2_from_2014_xspace_all_N_residual": "0",
+      "z3_from_2022_appendix_all_N_residual": "0",
+      "bare_to_finite_one_loop_residual": "0",
+      "bare_to_finite_two_loop_residual": "0",
+      "sources": [
+        "1409.5131v1 Appendix A",
+        "2208.14325v1 Appendix A and anc/Nspace.m"
+      ],
+      "beta_function": "zero in the CA=nf=0 colour projection",
+      "finite_scheme_matrix": "diag(Zqq,1); Zgq=Zqg=0; gamma_gq^M=gamma_gq^L/Zqq"
+    }
+  },
+  "first_moment": {
+    "colour_stripped_P_moments": [
+      "3",
+      "-9",
+      "63/2",
+      "-9/2"
+    ],
+    "relation": "Delta P_ps^(n)(1) = -2 nf Delta P_gq^(n-1)(1), 1409.5131 eq. (4.16)",
+    "source": "2201.01797v2 eq. (10), ancillary gammaSbar",
+    "xspace_quadrature": {
+      "b": {
+        "dps": 85,
+        "order": 110,
+        "abs_differences": {
+          "1": "1.15e-30",
+          "3": "1.28e-35",
+          "11": "1.28e-35"
+        }
+      },
+      "a": {
+        "dps": 70,
+        "order": 90,
+        "abs_differences": {
+          "1": "1.48e-19",
+          "3": "2.13e-24",
+          "11": "2.13e-24"
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "inputs_by_loop_order": {
+      "2": [
+        "c1",
+        "p0",
+        "p1",
+        "q0",
+        "r0"
+      ],
+      "3": [
+        "a1",
+        "c1",
+        "p0",
+        "p1",
+        "p2",
+        "q0",
+        "q1",
+        "r0",
+        "r1",
+        "t20"
+      ],
+      "4": [
+        "a1",
+        "b1",
+        "c1",
+        "c3",
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "q0",
+        "q1",
+        "q2",
+        "r0",
+        "r1",
+        "r2",
+        "t20",
+        "t21"
+      ]
+    },
+    "four_loop_only_inputs": [
+      "b1",
+      "c3",
+      "p3",
+      "q2",
+      "r2",
+      "t21"
+    ],
+    "coefficients_in_four_loop_result": {
+      "b1": "-p0*q0**2",
+      "c3": "-2*p0",
+      "p3": "-q0**3/18",
+      "q2": "-2*(p1 - r0)",
+      "r2": "q0**3/6",
+      "t21": "2*p0*q0/3"
+    },
+    "q0_at_N1": "0",
+    "inputs_entering_at_N1": [
+      "a1",
+      "c1",
+      "c3",
+      "p0",
+      "p1",
+      "q1",
+      "q2",
+      "r0"
+    ],
+    "not_tested_by_first_moment": [
+      "b1",
+      "p3",
+      "r2",
+      "t21"
+    ],
+    "meaning": {
+      "p3": "kernel, order e^3 (2-z part)",
+      "r2": "kernel, order e^3 (e/(1-e) part)",
+      "b1": "one-loop bare g1 quark coefficient, order e^2",
+      "t21": "two-loop bare g1 non-singlet coefficient, order e^1",
+      "c3": "three-loop finite g1 coefficient (Larin)",
+      "q2": "three-loop Delta gamma_qq"
+    },
+    "scheme_note": "A finite gq term z_gq^(3) between the photon operator and the M-scheme gluon operator would shift the four-loop result by z_gq^(3)(N) gamma_qq^(0)(N), which also vanishes at N=1. Lower orders exclude z_gq^(1) and z_gq^(2) in this colour sector."
+  },
+  "form_file_values": {
+    "term_count": 183,
+    "values": {
+      "3": {
+        "agree": true,
+        "value": "2285*z3/324 + 25*z4/2 + 100*z5/3 + 258369665/2239488",
+        "numeric": 171.9407388606311
+      },
+      "5": {
+        "agree": true,
+        "value": "-4456858*z3/50625 + 3332*z4/75 + 2632*z5/15 - 4679870881/437400000",
+        "numeric": 113.50585256766914
+      },
+      "7": {
+        "agree": true,
+        "value": "-4081429747*z3/57624000 + 218583*z4/3920 + 8418*z5/49 - 626796124206350317/9107726745600000",
+        "numeric": 84.53102877169005
+      },
+      "9": {
+        "agree": true,
+        "value": "-211930731331*z3/5626057500 + 472747*z4/7875 + 56012*z5/405 - 17245915015384024575859/180067686361920000000",
+        "numeric": 67.32623192887222
+      },
+      "11": {
+        "agree": true,
+        "value": "-71848789212317*z3/21965628762000 + 140400637*z4/2286900 + 319306*z5/3267 - 4212501938014677654816348139/38988997730101143648000000",
+        "numeric": 55.8182617857464
+      },
+      "13": {
+        "agree": true,
+        "value": "16352740330149434*z3/554485134027825 + 587378417*z4/9564555 + 1179340*z5/21021 - 5843234263953665733413009885424001/51895492448974215658823606400000",
+        "numeric": 47.496918923573894
+      },
+      "15": {
+        "agree": true,
+        "value": "84532080442189880177*z3/1403883240439680000 + 183952591951*z4/3027024000 + 292859*z5/19305 - 237003575877964087751584366238330159471/2102280696306577457194366402560000000",
+        "numeric": 41.14630923401944
+      },
+      "17": {
+        "agree": true,
+        "value": "195805817653086489026473*z3/2198507477339297124000 + 196167694937*z4/3280537260 - 82266086*z5/3347487 - 891140256041022390121127355824164675669575649/8087316292462096827720474494083633152000000",
+        "numeric": 36.106167202043075
+      },
+      "19": {
+        "agree": true,
+        "value": "51863458145106204974962279*z3/445863200987137473540000 + 27028763458*z4/460735275 - 276767043*z5/4387955 - 2383331351561362282367389965945423997672104528418987/22499294983461335459013021916998700208578560000000",
+        "numeric": 31.98625326750492
+      },
+      "21": {
+        "agree": true,
+        "value": "3238750962992537565566852953*z3/22767183031458988254132000 + 59484434656709*z4/1035170316180 - 22497882170*z5/224062839 - 101855421605874079023152681549425219448813514643997/1013126148378083526516960636028596442140672000000",
+        "numeric": 28.540437578765424
+      }
+    }
+  },
+  "endpoints": {
+    "small_x": {
+      "ell^6": {
+        "polarized": "-134/135",
+        "polarized_minus_unpolarized": "-104/135"
+      },
+      "ell^5": {
+        "polarized": "-34/45",
+        "polarized_minus_unpolarized": "-154/45"
+      },
+      "ell^4": {
+        "polarized": "472*Z2/9 + 1369/18",
+        "polarized_minus_unpolarized": "697/9 - 152*Z2/9"
+      },
+      "ell^3": {
+        "polarized": "3184*Z2/9 + 2992*Z3/9 + 2267/9",
+        "polarized_minus_unpolarized": "784*Z2/9 + 1280*Z3/9 + 240"
+      },
+      "ell^2": {
+        "polarized": "13976*Z2**2/15 + 48*Z2 + 3152*Z3/3 - 340/3",
+        "polarized_minus_unpolarized": "736*Z2**2 - 4048*Z2/3 + 1504*Z3/3 - 411"
+      },
+      "ell^1": {
+        "polarized": "39632*Z2**2/15 - 1408*Z2*Z3/3 - 1864*Z2/3 - 4760*Z3/3 + 18256*Z5/3 - 23293/3",
+        "polarized_minus_unpolarized": "14528*Z2**2/5 + 2240*Z2*Z3/3 - 8624*Z2/3 - 15488*Z3/3 + 9440*Z5 - 23140/3"
+      },
+      "ell^0": {
+        "polarized": "-350128*Z2**3/315 + 7652*Z2**2/15 + 10720*Z2*Z3/3 + 2572*Z2 - 5312*Z3**2/3 - 1944*Z3 + 17176*Z5 - 345209/12",
+        "polarized_minus_unpolarized": "329632*Z2**3/315 - 10168*Z2**2/5 + 29824*Z2*Z3/3 - 4096*Z2/3 - 1408*Z3**2/3 - 20224*Z3/3 + 58432*Z5/3 - 29188"
+      }
+    },
+    "large_x": {
+      "ell^6": {
+        "polarized": "0",
+        "polarized_minus_unpolarized": "0"
+      },
+      "ell^5": {
+        "polarized": "-4/3",
+        "polarized_minus_unpolarized": "16/9"
+      },
+      "ell^4": {
+        "polarized": "61/6 - 88*Z2/9",
+        "polarized_minus_unpolarized": "44/3"
+      },
+      "ell^3": {
+        "polarized": "-56*Z2 + 272*Z3/3 + 40/3",
+        "polarized_minus_unpolarized": "32*Z2/9 + 26/3"
+      },
+      "ell^2": {
+        "polarized": "-216*Z2**2/5 - 192*Z2 + 416*Z3 + 158/3",
+        "polarized_minus_unpolarized": "56*Z2 - 400*Z3/3 - 28"
+      },
+      "ell^1": {
+        "polarized": "-1384*Z2**2/5 + 224*Z2*Z3/3 - 584*Z2/3 - 896*Z3/3 + 1376*Z5 + 60",
+        "polarized_minus_unpolarized": "-848*Z2**2/15 + 272*Z2 - 288*Z3 + 34/3"
+      },
+      "ell^0": {
+        "polarized": "46528*Z2**3/315 - 3072*Z2**2/5 + 584*Z2*Z3 - 468*Z2 + 96*Z3**2 - 6340*Z3/3 + 3048*Z5 - 9371/24",
+        "polarized_minus_unpolarized": "28*Z2**2/5 + 64*Z2*Z3 + 280*Z2 - 572*Z3/3 - 1312*Z5/3 + 177/4"
+      }
+    },
+    "variables": "small_x: ell=ln x, t=x (coefficients at x^0); large_x: ell=ln(1-x), t=1-x (at (1-x)^0)",
+    "no_inverse_powers": {
+      "small_x": true,
+      "large_x": true
+    }
+  },
+  "small_x_infrared_evolution": {
+    "ns_LL_by_loop": [
+      "2",
+      "-6",
+      "-10/3",
+      "-19/45"
+    ],
+    "gq_LL_by_loop_IREE": [
+      "4",
+      "4",
+      "-4/3",
+      "-2/3"
+    ],
+    "gq_three_loop_MSbar_1409_5131": "-8/3",
+    "ns_three_loop_MSbar_1409_5131": "-10/3",
+    "four_loop_MSbar_result": "-134/135",
+    "conclusion": "IREE predicts physical kernels; MSbar gq differs from three loops on, so no comparison."
+  },
+  "regenerate": {
+    "identical": {
+      "Dggq3-CF4.h": true,
+      "lower-loop-controls.json": true,
+      "full-result.json (content; stored key order differs)": true
+    }
+  }
+}

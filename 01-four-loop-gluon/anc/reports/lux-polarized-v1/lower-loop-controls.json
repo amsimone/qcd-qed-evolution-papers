@@ -1,0 +1,23 @@
+{
+  "convention": "gamma=-Mellin(P), a_s=alpha_s/(4*pi), odd-N branch",
+  "lower_loop_controls": [
+    {
+      "loops": 1,
+      "all_N_residual": "0",
+      "sample_residuals": {}
+    },
+    {
+      "loops": 2,
+      "all_N_residual": "0",
+      "sample_residuals": {}
+    },
+    {
+      "loops": 3,
+      "all_N_residual": "0",
+      "sample_residuals": {}
+    }
+  ],
+  "kernel": "2-z + 2*epsilon*(1-z)/(1-epsilon), after g1 Born factor 1/2",
+  "LUX_source": "1708.01256v2 eq. (6.13b)",
+  "scheme_source": "1409.5131v1 Appendix A and 2208.14325v1 Nspace.m"
+}

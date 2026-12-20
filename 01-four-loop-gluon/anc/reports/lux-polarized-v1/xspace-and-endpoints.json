@@ -1,0 +1,21 @@
+{
+  "all_N_forward_inverse_residual": "0",
+  "branch": "odd",
+  "distribution_and_boundary_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "small_x": {
+    "expression": "-67976*Z2**3*t/63 - 350128*Z2**3/315 + 1468*Z2**2*ell**2*t/15 + 13976*Z2**2*ell**2/15 - 1028*Z2**2*ell*t/15 + 39632*Z2**2*ell/15 + 1376*Z2**2*t/5 + 7652*Z2**2/15 - 608*Z2*Z3*ell*t - 1408*Z2*Z3*ell/3 - 2144*Z2*Z3*t + 10720*Z2*Z3/3 + 104*Z2*ell**4*t/3 + 472*Z2*ell**4/9 - 296*Z2*ell**3*t/9 + 3184*Z2*ell**3/9 + 648*Z2*ell**2*t + 48*Z2*ell**2 - 14456*Z2*ell*t/3 - 1864*Z2*ell/3 + 3500*Z2*t + 2572*Z2 - 1952*Z3**2*t/3 - 5312*Z3**2/3 + 856*Z3*ell**3*t/9 + 2992*Z3*ell**3/9 + 460*Z3*ell**2*t + 3152*Z3*ell**2/3 - 2536*Z3*ell*t/3 - 4760*Z3*ell/3 - 88*Z3*t/3 - 1944*Z3 - 5032*Z5*ell*t/3 + 18256*Z5*ell/3 + 2960*Z5*t + 17176*Z5 - ell**6*t/9 - 134*ell**6/135 + 23*ell**5*t/45 - 34*ell**5/45 - 83*ell**4*t/12 + 1369*ell**4/18 + 682*ell**3*t/3 + 2267*ell**3/9 - 6155*ell**2*t/6 - 340*ell**2/3 - 1196*ell*t - 23293*ell/3 + 120151*t/24 - 345209/12",
+    "through_power": 1,
+    "variable": "t=x, ell=ln(x)"
+  },
+  "large_x": {
+    "expression": "46528*Z2**3*t/315 + 46528*Z2**3/315 - 216*Z2**2*ell**2*t/5 - 216*Z2**2*ell**2/5 - 3704*Z2**2*ell*t/15 - 1384*Z2**2*ell/5 - 2664*Z2**2*t/5 - 3072*Z2**2/5 + 224*Z2*Z3*ell*t/3 + 224*Z2*Z3*ell/3 + 1720*Z2*Z3*t/3 + 584*Z2*Z3 - 88*Z2*ell**4*t/9 - 88*Z2*ell**4/9 - 40*Z2*ell**3*t/3 - 56*Z2*ell**3 - 944*Z2*ell**2*t/3 - 192*Z2*ell**2 + 2216*Z2*ell*t/3 - 584*Z2*ell/3 - 828*Z2*t - 468*Z2 + 96*Z3**2*t + 96*Z3**2 + 272*Z3*ell**3*t/3 + 272*Z3*ell**3/3 + 32*Z3*ell**2*t/3 + 416*Z3*ell**2 - 448*Z3*ell*t/3 - 896*Z3*ell/3 - 4804*Z3*t/3 - 6340*Z3/3 + 1376*Z5*ell*t + 1376*Z5*ell + 3704*Z5*t/3 + 3048*Z5 + 4*ell**5*t/9 - 4*ell**5/3 + 245*ell**4*t/6 + 61*ell**4/6 - 196*ell**3*t/3 + 40*ell**3/3 + 1720*ell**2*t/3 + 158*ell**2/3 - 5624*ell*t/3 + 60*ell + 9211*t/8 - 9371/24",
+    "through_power": 1,
+    "variable": "t=1-x, ell=ln(1-x)"
+  },
+  "no_small_x_inverse_power": true,
+  "no_threshold_inverse_power": true
+}

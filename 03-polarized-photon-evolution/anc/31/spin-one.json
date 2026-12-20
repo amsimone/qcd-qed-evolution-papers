@@ -1,0 +1,48 @@
+{
+  "normalization": "Mellin(P) at N=1, coefficient of (alpha_s/2pi)^3*(alpha/2pi)",
+  "Larin": {
+    "A:CF*CA*TF*NF": "21*Z3 - 10*Z5 + 5333/1296",
+    "A:CF*CA^2": "-23*Z3/2 + 55*Z5/2 - 126563/5184",
+    "A:CF*TF^2*NF^2": "541/324",
+    "A:CF^2*CA": "1901/32 - 191*Z3/6",
+    "A:CF^2*TF*NF": "-37*Z3/3 - 35/24",
+    "A:CF^3": "18*Z3 - 1397/32",
+    "B:CF*CA*TF": "-197*Z3/36 - 11*Z4 + 10*Z5 + 434/27",
+    "B:CF*TF^2*NF": "4*Z3/9 + 4*Z4 - 737/54",
+    "B:CF^2*TF": "9*Z3 - 60*Z5 + 155/4",
+    "Dg:D33/NA": "0",
+    "Dq:D33/NC": "0",
+    "G:CA*TF^2*NF": "0",
+    "G:CA^2*TF": "0",
+    "G:CF*CA*TF": "0",
+    "G:CF*TF^2*NF": "0",
+    "G:CF^2*TF": "0"
+  },
+  "M": {
+    "A:CF*CA*TF*NF": "17*Z3 - 10*Z5 + 3197/1296",
+    "A:CF*CA^2": "-22*Z3 + 55*Z5/2 - 49271/5184",
+    "A:CF*TF^2*NF^2": "385/324",
+    "A:CF^2*CA": "1517/288 - 11*Z3/6",
+    "A:CF^2*TF*NF": "137/72 - 25*Z3/3",
+    "A:CF^3": "-9/32",
+    "Dg:D33/NA": "0",
+    "Dq:D33/NC": "0",
+    "G:CA*TF^2*NF": "0",
+    "G:CA^2*TF": "0",
+    "G:CF*CA*TF": "0",
+    "G:CF*TF^2*NF": "0",
+    "G:CF^2*TF": "0",
+    "B:CF*CA*TF": "-137*Z3/9 - 11*Z4 + 10*Z5 + 3961/216",
+    "B:CF*TF^2*NF": "4*Z3/9 + 4*Z4 - 869/54",
+    "B:CF^2*TF": "30*Z3 - 60*Z5 + 185/8"
+  },
+  "checks": {
+    "apparent_poles_cancelled_in_every_sector": true,
+    "six_order_21_HPL_integrals": true,
+    "six_order_31_gluon_HPL_integrals": true,
+    "Abelian_CF3_quark_axial_anomaly": true,
+    "disconnected_quark_DIS_spin_one": true,
+    "independent_local_axial_finite_transformation": true
+  },
+  "cpu_seconds": 1.9
+}

@@ -1,0 +1,852 @@
+{
+  "P21_xspace_HPL": [
+    {
+      "word": [],
+      "coefficient": "(-648*Z2**2*x**2 - 1008*Z2**2*x - 330*Z2*x**3 - 2750*Z2*x**2 + 2440*Z2*x + 480*Z3*x**3 - 2910*Z3*x**2 - 480*Z3*x - 360*Z3 - 1175*x**3 - 2510*x**2 + 3410*x + 275)/(45*x)"
+    },
+    {
+      "word": [
+        -1
+      ],
+      "coefficient": "36*Z2*x + 36*Z2"
+    },
+    {
+      "word": [
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "(-32*x**3 + 120*x**2 + 120*x - 32)/(3*x)"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "coefficient": "(-28*x**3 - 202*x**2 - 166*x + 8)/(3*x)"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "(-8*x**3 - 72*x**2 - 72*x - 8)/(3*x)"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        1
+      ],
+      "coefficient": "(-16*x**3 - 48*x**2 - 48*x - 16)/(3*x)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "coefficient": "(-216*Z2*x**3 - 1206*Z2*x**2 - 18*Z2*x + 216*Z3*x**2 - 324*Z3*x + 530*x**3 + 2671*x**2 + 2074*x + 36)/(27*x)"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "coefficient": "-16*Z2*x + 16*Z2"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "32 - 32*x"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "32*x**2/3 - 24*x - 20"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "8*x - 8"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "coefficient": "20*Z2*x + 20*Z2 + 140*x**2/9 + 242*x/9 + 506/9"
+    },
+    {
+      "word": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "-16"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "coefficient": "58/3 - 32*x/3"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "16 - 28*x"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "-20*x - 20"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "coefficient": "8*x**2 + 62*x/3 + 2/3"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "-16*x - 16"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-12*x - 12"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "coefficient": "(180*Z2*x**2 + 180*Z2*x + 66*x**3 - 56*x**2 - 488*x + 24)/(9*x)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "coefficient": "(8*x**3 - 4*x**2 - 4*x - 16)/(3*x)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-16*x - 16"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-4*x - 4"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "coefficient": "(8*x**3 - 20*x**2 - 14*x - 8)/(3*x)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "-4*x - 4"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "coefficient": "-4*x - 4"
+    },
+    {
+      "word": [
+        1
+      ],
+      "coefficient": "(-216*Z2*x**3 - 594*Z2*x**2 + 594*Z2*x + 216*Z2 - 2*x**3 + 1938*x**2 - 1668*x - 268)/(27*x)"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "coefficient": "(16*x**3 + 30*x**2 - 66*x + 20)/(3*x)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "coefficient": "(8*x**3 + 12*x**2 - 12*x - 8)/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "coefficient": "(8*x**3 + 6*x**2 - 6*x - 8)/(3*x)"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "coefficient": "(22*x**3 + 41*x**2 - 77*x + 14)/(3*x)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "coefficient": "(8*x**3 + 6*x**2 - 6*x - 8)/(3*x)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "coefficient": "(8*x**3 + 6*x**2 - 6*x - 8)/(3*x)"
+    }
+  ],
+  "P21_even_N_harmonic_sums": [
+    {
+      "harmonic_indices": [],
+      "coefficient": "(-162*N**14*Z3 - 28*N**14 - 1620*N**13*Z3 + 674*N**13 - 6642*N**12*Z3 + 10977*N**12 - 13932*N**11*Z3 + 63544*N**11 - 13446*N**10*Z3 + 194418*N**10 + 4212*N**9*Z3 + 335068*N**9 + 29322*N**8*Z3 + 295477*N**8 + 34668*N**7*Z3 + 35260*N**7 + 9072*N**6*Z3 - 206316*N**6 - 18144*N**5*Z3 - 230050*N**5 - 18144*N**4*Z3 - 103968*N**4 - 5184*N**3*Z3 + 1712*N**3 + 36672*N**2 + 26208*N + 6912)/(27*N**16 + 297*N**15 + 1323*N**14 + 2889*N**13 + 2457*N**12 - 2133*N**11 - 6831*N**10 - 5157*N**9 + 864*N**8 + 3672*N**7 + 2160*N**6 + 432*N**5)"
+    },
+    {
+      "harmonic_indices": [
+        -3
+      ],
+      "coefficient": "(-24*N**2 - 24*N + 16)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        -2
+      ],
+      "coefficient": "(6*N**6 + 14*N**5 + 26*N**4 + 10*N**3 + 64*N**2 + 40*N + 32)/(N**8 + 4*N**7 + 4*N**6 - 2*N**5 - 5*N**4 - 2*N**3)"
+    },
+    {
+      "harmonic_indices": [
+        -2,
+        1
+      ],
+      "coefficient": "32/(N**4 + 2*N**3 - N**2 - 2*N)"
+    },
+    {
+      "harmonic_indices": [
+        1
+      ],
+      "coefficient": "(-67*N**9 - 300*N**8 - 540*N**7 - 1128*N**6 - 1849*N**5 - 1090*N**4 + 248*N**3 + 1150*N**2 + 912*N + 360)/(9*N**11 + 36*N**10 + 27*N**9 - 54*N**8 - 81*N**7 + 45*N**5 + 18*N**4)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        -2
+      ],
+      "coefficient": "(-8*N**4 - 16*N**3 - 24*N**2 - 16*N - 64)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        1
+      ],
+      "coefficient": "(-7*N**7 + 10*N**6 + 128*N**5 + 226*N**4 + 7*N**3 - 20*N**2 - 80*N - 72)/(3*N**9 + 9*N**8 - 18*N**6 - 9*N**5 + 9*N**4 + 6*N**3)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        1,
+        1
+      ],
+      "coefficient": "(-2*N**4 - 4*N**3 - 10*N**2 - 8*N - 8)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        2
+      ],
+      "coefficient": "3*(16*N**4 + 32*N**3 + 80*N**2 + 64*N + 64)/(8*(3*N**6 + 9*N**5 + 3*N**4 - 9*N**3 - 6*N**2))"
+    },
+    {
+      "harmonic_indices": [
+        2
+      ],
+      "coefficient": "(-4*N**7 - 38*N**6 - 190*N**5 - 314*N**4 - 62*N**3 - 8*N**2 + 136*N + 96)/(3*N**9 + 9*N**8 - 18*N**6 - 9*N**5 + 9*N**4 + 6*N**3)"
+    },
+    {
+      "harmonic_indices": [
+        2,
+        1
+      ],
+      "coefficient": "3*(16*N**4 + 32*N**3 + 80*N**2 + 64*N + 64)/(8*(3*N**6 + 9*N**5 + 3*N**4 - 9*N**3 - 6*N**2))"
+    },
+    {
+      "harmonic_indices": [
+        3
+      ],
+      "coefficient": "(-4*N**4 - 8*N**3 - 28*N**2 - 24*N - 32)/(N**6 + 3*N**5 + N**4 - 3*N**3 - 2*N**2)"
+    }
+  ],
+  "bare_xspace_poles": {
+    "-3": [
+      {
+        "word": [],
+        "coefficient": "(288*Z2*x**2 + 288*Z2*x + 352*x**3 - 1608*x**2 + 1608*x - 352)/(27*x)"
+      },
+      {
+        "word": [
+          0
+        ],
+        "coefficient": "(224*x**2 + 176*x - 64)/(9*x)"
+      },
+      {
+        "word": [
+          0,
+          0
+        ],
+        "coefficient": "32/3 - 64*x/3"
+      },
+      {
+        "word": [
+          0,
+          1
+        ],
+        "coefficient": "-32*x/3 - 32/3"
+      },
+      {
+        "word": [
+          1
+        ],
+        "coefficient": "(64*x**3 + 48*x**2 - 48*x - 64)/(9*x)"
+      }
+    ],
+    "-2": [
+      {
+        "word": [],
+        "coefficient": "(768*Z2*x**3 - 2208*Z2*x**2 - 2352*Z2*x + 576*Z2 + 720*Z3*x**2 - 2736*Z3*x + 1544*x**3 + 1936*x**2 - 712*x - 2768)/(27*x)"
+      },
+      {
+        "word": [
+          -1,
+          0
+        ],
+        "coefficient": "(64*x**3 - 48*x**2 - 48*x + 64)/(9*x)"
+      },
+      {
+        "word": [
+          0
+        ],
+        "coefficient": "(288*Z2*x**2 - 2592*Z2*x + 496*x**3 - 2816*x**2 - 4976*x - 576)/(27*x)"
+      },
+      {
+        "word": [
+          0,
+          -1,
+          0
+        ],
+        "coefficient": "32*x/3 - 32/3"
+      },
+      {
+        "word": [
+          0,
+          0
+        ],
+        "coefficient": "-160*x/9 - 1072/9"
+      },
+      {
+        "word": [
+          0,
+          0,
+          0
+        ],
+        "coefficient": "352*x/3 - 64"
+      },
+      {
+        "word": [
+          0,
+          0,
+          1
+        ],
+        "coefficient": "96"
+      },
+      {
+        "word": [
+          0,
+          1
+        ],
+        "coefficient": "(-256*x**3 + 688*x**2 + 784*x - 128)/(9*x)"
+      },
+      {
+        "word": [
+          0,
+          1,
+          0
+        ],
+        "coefficient": "-64*x/3 - 64/3"
+      },
+      {
+        "word": [
+          0,
+          1,
+          1
+        ],
+        "coefficient": "-160*x/3 - 160/3"
+      },
+      {
+        "word": [
+          1
+        ],
+        "coefficient": "(592*x**3 - 2128*x**2 + 2128*x - 592)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          0
+        ],
+        "coefficient": "(128*x**3 + 96*x**2 - 96*x - 128)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          1
+        ],
+        "coefficient": "(320*x**3 + 240*x**2 - 240*x - 320)/(9*x)"
+      }
+    ],
+    "-1": [
+      {
+        "word": [],
+        "coefficient": "(11016*Z2**2*x**2 + 31464*Z2**2*x + 4320*Z2*x**3 + 13220*Z2*x**2 + 109100*Z2*x + 21840*Z2 - 9120*Z3*x**3 + 19560*Z3*x**2 - 2040*Z3*x + 20160*Z3 + 122980*x**3 - 249360*x**2 + 247260*x - 120880)/(135*x)"
+      },
+      {
+        "word": [
+          -1
+        ],
+        "coefficient": "(-96*Z2*x**3 - 72*Z2*x**2 - 72*Z2*x - 96*Z2)/x"
+      },
+      {
+        "word": [
+          -1,
+          -1,
+          0
+        ],
+        "coefficient": "(-832*x**3 - 48*x**2 - 48*x - 832)/(9*x)"
+      },
+      {
+        "word": [
+          -1,
+          0
+        ],
+        "coefficient": "(896*x**3 - 3152*x**2 - 3152*x + 896)/(9*x)"
+      },
+      {
+        "word": [
+          -1,
+          0,
+          0
+        ],
+        "coefficient": "(512*x**3 + 432*x**2 + 432*x + 512)/(9*x)"
+      },
+      {
+        "word": [
+          -1,
+          0,
+          1
+        ],
+        "coefficient": "(448*x**3 + 624*x**2 + 624*x + 448)/(9*x)"
+      },
+      {
+        "word": [
+          0
+        ],
+        "coefficient": "(-8640*Z2*x**3 + 30960*Z2*x**2 + 37224*Z2*x + 4320*Z2 + 10800*Z3*x**2 + 19440*Z3*x - 9608*x**3 + 20648*x**2 + 48128*x - 17856)/(81*x)"
+      },
+      {
+        "word": [
+          0,
+          -1
+        ],
+        "coefficient": "-272*Z2*x/3 + 272*Z2/3"
+      },
+      {
+        "word": [
+          0,
+          -1,
+          -1,
+          0
+        ],
+        "coefficient": "352/3 - 352*x/3"
+      },
+      {
+        "word": [
+          0,
+          -1,
+          0
+        ],
+        "coefficient": "(64*x**3 + 1872*x**2 - 1488*x + 384)/(9*x)"
+      },
+      {
+        "word": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "coefficient": "160*x/3 - 160/3"
+      },
+      {
+        "word": [
+          0,
+          -1,
+          0,
+          1
+        ],
+        "coefficient": "32*x - 32"
+      },
+      {
+        "word": [
+          0,
+          0
+        ],
+        "coefficient": "-224*Z2*x/3 + 1360*Z2/3 - 4592*x**2/27 + 7144*x/27 + 19480/27"
+      },
+      {
+        "word": [
+          0,
+          0,
+          -1,
+          0
+        ],
+        "coefficient": "-32*x - 32/3"
+      },
+      {
+        "word": [
+          0,
+          0,
+          0
+        ],
+        "coefficient": "4496/9 - 3136*x/9"
+      },
+      {
+        "word": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "800/3 - 1472*x/3"
+      },
+      {
+        "word": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": "224*x/3 - 1408/3"
+      },
+      {
+        "word": [
+          0,
+          0,
+          1
+        ],
+        "coefficient": "320*x**2/3 - 1904*x/9 - 4400/9"
+      },
+      {
+        "word": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": "544*x/3 + 256/3"
+      },
+      {
+        "word": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": "128*x + 416"
+      },
+      {
+        "word": [
+          0,
+          1
+        ],
+        "coefficient": "(2304*Z2*x**2 + 2304*Z2*x - 1392*x**3 - 9688*x**2 - 24232*x - 1152)/(27*x)"
+      },
+      {
+        "word": [
+          0,
+          1,
+          0
+        ],
+        "coefficient": "(-512*x**3 - 512*x**2 + 64*x + 256)/(9*x)"
+      },
+      {
+        "word": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "64*x/3 + 64/3"
+      },
+      {
+        "word": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": "-32*x/3 - 32/3"
+      },
+      {
+        "word": [
+          0,
+          1,
+          1
+        ],
+        "coefficient": "(-1280*x**3 + 2096*x**2 + 2864*x - 256)/(9*x)"
+      },
+      {
+        "word": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": "-32*x/3 - 32/3"
+      },
+      {
+        "word": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": "-608*x/3 - 608/3"
+      },
+      {
+        "word": [
+          1
+        ],
+        "coefficient": "(-5184*Z2*x**3 - 864*Z2*x**2 + 864*Z2*x + 5184*Z2 + 31208*x**3 + 13344*x**2 - 2328*x - 42224)/(81*x)"
+      },
+      {
+        "word": [
+          1,
+          0
+        ],
+        "coefficient": "(80*x**3 + 480*x**2 - 480*x - 80)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          0,
+          0
+        ],
+        "coefficient": "(64 - 64*x**3)/(3*x)"
+      },
+      {
+        "word": [
+          1,
+          0,
+          1
+        ],
+        "coefficient": "(64*x**3 + 48*x**2 - 48*x - 64)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          1
+        ],
+        "coefficient": "(2256*x**3 - 7424*x**2 + 7424*x - 2256)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          1,
+          0
+        ],
+        "coefficient": "(64*x**3 + 48*x**2 - 48*x - 64)/(9*x)"
+      },
+      {
+        "word": [
+          1,
+          1,
+          1
+        ],
+        "coefficient": "(1216*x**3 + 912*x**2 - 912*x - 1216)/(9*x)"
+      }
+    ]
+  },
+  "all_N_RG_higher_pole_residuals": {
+    "-3": [],
+    "-2": []
+  },
+  "xspace_RG_higher_pole_residuals": {
+    "-3": [],
+    "-2": []
+  },
+  "bare_stieltjes_reconstruction_certificates": {
+    "-3": {
+      "exact_even_reflection_residual": [],
+      "origin_negative_power_and_log_residuals": [],
+      "rational_poles_only_at_zero": true,
+      "HPL_cut_end_growth_at_most_logarithmic": true,
+      "infinity_decay": "Each rational coefficient vanishes at infinity; HPL growth is logarithmic.",
+      "origin_coefficients": [
+        {
+          "power": 0,
+          "log_power": 0,
+          "value": "176/81"
+        },
+        {
+          "power": 2,
+          "log_power": 0,
+          "value": "-484/10125"
+        }
+      ],
+      "reconstruction_argument": "The density has the same Stieltjes cut jump. Its x-weight is integrable and its transform decays at infinity. The difference has no cuts, has removable origin and cut ends (at most logarithmic growth), and vanishes at infinity. Liouville therefore excludes rational, polynomial and endpoint additions."
+    },
+    "-2": {
+      "exact_even_reflection_residual": [],
+      "origin_negative_power_and_log_residuals": [],
+      "rational_poles_only_at_zero": true,
+      "HPL_cut_end_growth_at_most_logarithmic": true,
+      "infinity_decay": "Each rational coefficient vanishes at infinity; HPL growth is logarithmic.",
+      "origin_coefficients": [
+        {
+          "power": 0,
+          "log_power": 0,
+          "value": "152/27"
+        },
+        {
+          "power": 2,
+          "log_power": 0,
+          "value": "643391/1215000"
+        }
+      ],
+      "reconstruction_argument": "The density has the same Stieltjes cut jump. Its x-weight is integrable and its transform decays at infinity. The difference has no cuts, has removable origin and cut ends (at most logarithmic growth), and vanishes at infinity. Liouville therefore excludes rational, polynomial and endpoint additions."
+    },
+    "-1": {
+      "exact_even_reflection_residual": [],
+      "origin_negative_power_and_log_residuals": [],
+      "rational_poles_only_at_zero": true,
+      "HPL_cut_end_growth_at_most_logarithmic": true,
+      "infinity_decay": "Each rational coefficient vanishes at infinity; HPL growth is logarithmic.",
+      "origin_coefficients": [
+        {
+          "power": 0,
+          "log_power": 0,
+          "value": "-88*Z2/27 - 32*Z3/9 + 22208/729"
+        },
+        {
+          "power": 2,
+          "log_power": 0,
+          "value": "242*Z2/3375 - 22*Z3/25 + 4692869/14580000"
+        }
+      ],
+      "reconstruction_argument": "The density has the same Stieltjes cut jump. Its x-weight is integrable and its transform decays at infinity. The difference has no cuts, has removable origin and cut ends (at most logarithmic growth), and vanishes at infinity. Liouville therefore excludes rational, polynomial and endpoint additions."
+    }
+  },
+  "exact_Mellin_inverse_residual": [],
+  "six_published_moment_controls": [
+    {
+      "N": 2,
+      "P21_CFCA_Nc_charge_trace_stripped": "569/1944 - 4*Z3/3",
+      "residual": "0"
+    },
+    {
+      "N": 4,
+      "P21_CFCA_Nc_charge_trace_stripped": "-33*Z3/100 - 97099523/194400000",
+      "residual": "0"
+    },
+    {
+      "N": 6,
+      "P21_CFCA_Nc_charge_trace_stripped": "-22*Z3/147 - 25354637939/65345616000",
+      "residual": "0"
+    },
+    {
+      "N": 8,
+      "P21_CFCA_Nc_charge_trace_stripped": "-37*Z3/432 - 29969084304431/103699491840000",
+      "residual": "0"
+    },
+    {
+      "N": 10,
+      "P21_CFCA_Nc_charge_trace_stripped": "-168*Z3/3025 - 32269440044009551/144973149829200000",
+      "residual": "0"
+    },
+    {
+      "N": 12,
+      "P21_CFCA_Nc_charge_trace_stripped": "-79*Z3/2028 - 117808573254816607171/664317549376056576000",
+      "residual": "0"
+    }
+  ],
+  "normalization": "4*pi bare/gamma inputs, Nc CF CA sum_i Qi^2 stripped target; final P21_2pi=-3 Zsimple/8.",
+  "xspace_domain": "0<x<1; regular function, no plus or delta terms",
+  "even_N_domain": "Even integer N>=2; weak nested signed MVV harmonic sums",
+  "bare_amplitude_complete": true,
+  "xspace_derived": true,
+  "exact_even_N_harmonic_form_derived": true,
+  "all_N_RG_higher_pole_functional_identity_proved": true,
+  "published_target_moments_used_to_fit_coefficients": false,
+  "target_P21_derived": true,
+  "incoming_gluon_CFCA_exact_derived": true
+}

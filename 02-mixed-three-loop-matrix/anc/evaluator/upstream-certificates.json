@@ -1,0 +1,22 @@
+{
+  "lux_photon_row_intake.json": {
+    "original_sha256": "8b2080a632a0bccc9f78b70368ddfb12ab5d6ad267e91116cd0510aa3dbfcd33",
+    "retained_runtime_input_digests": 7,
+    "omitted_upstream_input_digests": 30
+  },
+  "lux_photon_row_xspace_intake.json": {
+    "original_sha256": "fa56d7ffa1fb4b572e1f55f186b51f868a00a9797b634d8f8403182d3470a78b",
+    "retained_runtime_input_digests": 11,
+    "omitted_upstream_input_digests": 135
+  },
+  "pure_singlet_separation.json": {
+    "original_sha256": "6c0c8a2b5a08c36477abad88f7e07aaa1d686f790a2dd38eb66d7dd2afa23b57",
+    "retained_runtime_input_digests": 6,
+    "omitted_upstream_input_digests": 2
+  },
+  "incoming_photon_gluon_CFCA_exact_v1.json": {
+    "original_sha256": "49801fcfc47d87ed7a4a400e68da81964f35b4647eef08ed91b6072612563c80",
+    "retained_runtime_input_digests": 10,
+    "omitted_upstream_input_digests": 8
+  }
+}

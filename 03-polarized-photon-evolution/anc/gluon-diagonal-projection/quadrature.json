@@ -1,0 +1,44 @@
+{
+  "logit_boundary": 26,
+  "orders": [
+    20,
+    32
+  ],
+  "moments": [
+    {
+      "N": 1,
+      "regular_value": 2.0041928912009433e-11,
+      "exact_value": 0,
+      "difference": 2.0041928912009433e-11,
+      "refinement_shift": 1.3287149158713873e-11
+    },
+    {
+      "N": 3,
+      "regular_value": -65.48123598666311,
+      "exact_value": -65.48123598667578,
+      "difference": 1.2676082405960187e-11,
+      "refinement_shift": 9.393374966748524e-12
+    },
+    {
+      "N": 5,
+      "regular_value": -34.955173594817836,
+      "exact_value": -34.95517359482579,
+      "difference": 7.950973213155521e-12,
+      "refinement_shift": 3.083755473198835e-12
+    },
+    {
+      "N": 9,
+      "regular_value": -13.368711153955822,
+      "exact_value": -13.368711153960234,
+      "difference": 4.412470389070222e-12,
+      "refinement_shift": -1.3020695632803836e-12
+    },
+    {
+      "N": 13,
+      "regular_value": -6.4282436822015825,
+      "exact_value": -6.4282436822053555,
+      "difference": 3.772981926886132e-12,
+      "refinement_shift": -1.6626700016786344e-12
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "finite_conversion": {
+    "residual": "0",
+    "source": "B*p3*q0**3/6 + c3*p0 + p1*(B*q2 + c1*q1 + q0*(-a1*q0 + t20)) + p2*(B*q0*q1 + c1*q0**2/2)",
+    "conversions": [
+      "B*r0",
+      "B*Z2*p0*q0/4 + B*p2*q0/4 + B*q0*r1/2 + a1*p0/2 + c1*p1/2 + c1*r0/2",
+      "B*Z2*p0*q1/6 + B*Z2*p1*q0**2/12 - B*Z2*q0**2*r0/12 - B*Z3*p0*q0**2/18 + B*p2*q1/3 + 5*B*p3*q0**2/36 + B*q0**2*r2/12 + B*q1*r1/3 + Z2*c1*p0*q0/12 - a1*p1*q0/2 - a1*q0*r0/2 - b1*p0*q0/2 + 5*c1*p2*q0/12 + c1*q0*r1/6 + p0*t21/3 + 2*p1*t20/3 + r0*t20/3"
+    ],
+    "description": "Independent organization of the same photon identity (second route)."
+  },
+  "primary_finite_three": {
+    "c2qq3": {
+      "all_N_residual": "0",
+      "compared_explicit_zeta_sectors": {
+        "(0, 1, 0, 0, 0)": 0,
+        "(0, 0, 1, 0, 0)": 0,
+        "(0, 0, 0, 1, 0)": 0,
+        "(0, 0, 0, 0, 0)": 0
+      }
+    },
+    "cLqq3": {
+      "all_N_residual": "0",
+      "compared_explicit_zeta_sectors": {
+        "(0, 1, 0, 0, 0)": 0,
+        "(0, 0, 0, 1, 0)": 0,
+        "(0, 0, 0, 0, 0)": 0
+      }
+    }
+  }
+}

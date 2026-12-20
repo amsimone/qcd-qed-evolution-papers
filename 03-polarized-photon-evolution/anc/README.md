@@ -1,0 +1,63 @@
+# Polarized photon kernels
+
+All coefficients multiply \((\alpha_s/2\pi)^m(\alpha/2\pi)\) for order \((m,1)\).
+The Mellin files give moments of the splitting functions with weakly nested
+signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplies
+\(\Delta q_j+\Delta\bar q_j\) for each active flavour.
+
+## Order (2,1)
+
+- **21/DPgamma21-N.frm** and **21/DPgamma21-x.frm** give the full row in M.
+  Multiply the photon diagonal in the \(x\)-space file by \(\delta(1-x)\).
+- **21/first-moments.json** has the integrals after removing charge and colour
+  factors. The other JSON files give the exact Mellin coefficients and the
+  check results and endpoint expansions for the inverse transforms.
+
+## Order (3,1)
+
+- **31/DPgamma31-larin-N.frm** gives the full Larin row. **31/DPgamma31-M-N.frm**
+  gives the full M-scheme gluon source and the known quark terms, together
+  with the multiplier of \(z_{\rm ps}^{(3)}(N)\).
+- **31/DPgamg31-x.frm** gives the six charge- and colour-stripped M-scheme
+  gluon coefficients and the assembled `DPgamg31x` kernel. The sector JSON
+  files give the matching Mellin input, the \(x\)-space expression, and the
+  endpoint and distribution checks.
+- **31/gluon-moments.json** has exact moments at \(N=3,5,7,9,11,13\), with charge
+  and colour removed. **31/gluon-first-moments.json** records the six
+  vanishing first moments. **31/spin-one.json** gives the exact spin-one
+  continuation of all sixteen off-diagonal sectors in both Larin and M.
+  Use these values at \(N=1\), where individual terms in the general
+  Mellin expressions can have apparent poles. The local axial-current
+  pure-singlet conversion is in **31/axial-first-moment.json**. In the project
+  workspace, `python3 -B scripts/lux_polarized_photon31_spin_one.py`
+  recomputes the first moments and their analytic checks.
+- **31/bb10-gluon-benchmark.json** gives the fixed-scale three-flavour
+  convolution with the published [BB10 analytic gluon input](https://arxiv.org/abs/1005.3113).
+  It also records the numerical moment residuals and the grid-refinement check.
+  Run `python3 -B scripts/lux_polarized_gluon_benchmark.py` from the original calculation
+  workspace to recompute these values with NumPy, SciPy, SymPy and mpmath.
+- **31/bb10-photon-source.json** adds the corresponding central quark
+  distributions. It records the quark and gluon pieces and their sum through
+  order \((2,1)\), as well as the separate four-loop gluon contribution.
+  Run `python3 -B scripts/lux_polarized_quark_benchmark.py` after the gluon
+  benchmark to reproduce the full fixed-scale source comparison.
+- Load `harmpol.h` for all FORM files and `summer.h` for the Mellin files.
+  Declare `CF den;` and `S CF,CA,TF,NF,NC,NA,Q1,Q2,E1,SQ2,D33;` before
+  including an export. `den(u)` denotes \(1/u\). `Q1` and `Q2` are
+  \(e_j\) and \(e_j^2\). `E1` and `SQ2` are \(E_1\) and \(E_2\).
+  Use \(D_{33}=(N_c^2-1)(N_c^2-4)/(16N_c)\) and \(N_A=N_c^2-1\).
+  Load each scheme in its own FORM job because the exports share expression names.
+
+Use [evaluate_moments.py](evaluate_moments.py) to evaluate the shipped exact Mellin data.
+
+The [gluon-diagonal projection](gluon-diagonal-projection/PROJECTION.md) has a separate QCD normalization.
+
+## Items to complete if the scope is extended
+
+- **M-scheme pure-singlet quark kernel at general spin.** Derive
+  \(z_{\rm ps}^{(3)}(N)\) for the same finite quark transformation and
+  apply the stored multiplier. The spin-one value must reproduce the
+  local axial-current conversion and the complete quark first moment.
+- **Direct four-loop check.** Compute a spin-three matrix element for the
+  photon operator with an incoming gluon. Compare the separate colour and
+  charge coefficients with **31/gluon-moments.json**.

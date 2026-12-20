@@ -1,0 +1,16 @@
+{
+  "status": "LUX_all_N_xspace_packet_replayed_and_checked",
+  "input_sha256": {
+    "external/lux-photon-row-xspace-v1/reports/lux-photon-row-xspace-v1/Pgamma21-N.frm": "739a8bc4565594b31f1be0c27ce082979e58d9d5a3d8e30b27cbd354970ea3c0",
+    "external/lux-photon-row-xspace-v1/reports/lux-photon-row-xspace-v1/Pgamma21-x.frm": "00669a42ee116a060dc4750b98212e88b550ee64bd88fcb8349e1eb077b78543",
+    "src/lux_xspace_input.py": "2acb45eac7fe47750db8e7c550dfd2400a6c5393a7a2c4bba3e8545748e4231b",
+    "src/lux_moment_input.py": "fb1aae6297f11c9de7e182dffe9b73d593823a330567146fc2bbb1f63b4781e5",
+    "src/mixed_matrix_kernels.py": "ffa6c8b2c9943c57ac0e3879b26237776b33c784fc114a6e88a9823be0cffb43",
+    "src/numeric_kernels.py": "d2182a2994a39b8a8b63d0b67c9099e38c0848302304e695f47820b730a3745d",
+    "src/hpl_numeric.py": "4be71cd952bb9a9d399db7f96988e3a1e0a71c6f42214d20d67251721bd6b72c",
+    "src/gauge_block_complement.py": "38de411ee09deea14e86a1ecca0b0ce058b9effd3a8be477c9cb769d51540430",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "external/mvv2004/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe",
+    "results/lux_photon_row_intake.json": "808fe20887c23e9f27912f74d75bcd2e989b02077013b809959fffbb79ae2bb2"
+  }
+}

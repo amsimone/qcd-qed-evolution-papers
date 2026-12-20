@@ -1,0 +1,502 @@
+\pdfoutput=1
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{graphicx,placeins}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\eps}{\epsilon}
+\title{Polarized photon evolution from three-loop\\deep-inelastic scattering}
+\author{Simone Amoroso\\[3pt]
+\small\emph{Technology Innovation Institute, Abu Dhabi, United Arab Emirates}}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We use the leading-twist polarized photon distribution to obtain the
+space-like helicity-dependent photon splitting functions from the
+deep-inelastic structure function \(g_1\). At order \(\alpha\alpha_s^2\)
+we give the full quark and gluon sources in the M scheme, in both
+momentum-fraction and Mellin space, including their first moments. At
+order \(\alpha\alpha_s^3\) we give all sixteen colour and charge sectors
+of the off-diagonal photon row for general odd Mellin moment in the
+Larin scheme. The gluon source is invariant under the finite quark
+renormalization and includes a term proportional to the square of the
+sum of the active quark charges. We give its full momentum-fraction
+expression and find a vanishing first moment in each sector.
+In the quark source the finite M-scheme
+transformation leaves one general-moment pure-singlet input explicit.
+We determine its spin-one value from the local axial-current
+renormalization and obtain the complete first moment of the quark
+source in both schemes. We compare the dimensional pole extraction
+with a scale derivative of the structure-function representation and
+give machine-readable analytic expressions.
+\end{abstract}
+
+\section{Photon evolution and conventions}
+The polarized photon distribution can be written in terms of the inclusive
+spin structure functions \(g_1\) and \(g_2\)
+\cite{polarizedlux}, extending the structure-function representation
+of the unpolarized photon distribution \cite{lux}.
+At leading twist for the ultraviolet integral, the target-mass terms
+drop out and only \(g_1\) enters. The resulting collinear poles, or
+equivalently the factorization-scale dependence of the photon density,
+determine the photon row of the evolution matrix. We use the massless
+\(g_1\) Wilson coefficients through three QCD loops \cite{dis} and the
+helicity splitting matrix through the same QCD order \cite{mvv}.
+The analysis is at first order in the electromagnetic coupling with a
+fixed number \(n_f\) of active massless quarks.
+
+We use \(\Delta f=f^+-f^-\) for the longitudinal helicity
+density and the space-like evolution convention
+\begin{align}
+ \frac{d\Delta\gamma}{d\ln\mu^2}
+ &=
+ \sum_{j=1}^{n_f}\Delta P_{\gamma q_j}\otimes
+       (\Delta q_j+\Delta\bar q_j)
+ +\Delta P_{\gamma g}\otimes\Delta g
+ +\Delta P_{\gamma\gamma}\otimes\Delta\gamma,\\
+ \Delta P_{\gamma i}
+ &=\frac{\alpha}{2\pi}\sum_{m\ge0}
+       \left(\frac{\alpha_s}{2\pi}\right)^m
+       \Delta P_{\gamma i}^{(m,1)}+O(\alpha^2).
+ \label{eq:normalization}
+\end{align}
+We denote Mellin moments by \(\M[f](N)=\int_0^1 dx\,x^{N-1}f(x)\).
+The Mellin expressions use the sign of the splitting function.
+Write \(E_r=\sum_i e_i^r\), with \(e_i\) the signed quark charges
+in positron-charge units. We strip the charges as
+\begin{align}
+ \M[\Delta P_{\gamma q_j}^{(m,1)}]&=
+ e_j^2 A^{(m)}+E_2 B^{(m)}+e_j E_1 \frac{D_{33}}{N_c}D_q^{(m)},\\
+ \M[\Delta P_{\gamma g}^{(m,1)}]&=
+ E_2 G^{(m)}+E_1^2\frac{D_{33}}{N_A}D_g^{(m)} .
+ \label{eq:decomposition}
+\end{align}
+Here \(N_A=N_c^2-1\), \(D_{33}=(N_c^2-1)(N_c^2-4)/(16N_c)\),
+and \(T_F=1/2\) for fundamental \(SU(N_c)\) generators. The two \(D_{33}\)
+terms first occur at \(m=3\). Their separate charge factors allow for the
+currents to attach to different fermion lines.
+
+\section{Extraction from the upper integral}
+\label{sec:method}
+We use \(a=\alpha_s/(4\pi)\) and \(D=4-2\eps\) during the calculation.
+The massless limit of the dimensional polarized photon representation
+of Ref.~\cite{polarizedlux}, with the Born factor of \(g_1\) extracted,
+gives the helicity weight
+\begin{equation}
+ k(z,\eps)=2-z+\frac{2\eps(1-z)}{1-\eps}.
+ \label{eq:kernel}
+\end{equation}
+The upper part of the virtuality integral begins at
+\(Q^2=\mu^2/(1-z)\). The measure contributes \((Q^2/\mu^2)^{-\eps}\)
+and each bare QCD loop contributes another factor
+\((Q^2/\mu^2)^{-\eps}\). At loop order \(\ell\) the upper integral
+therefore gives \((1-z)^{(\ell+1)\eps}/[(\ell+1)\eps]\).
+After including the transverse phase-space factor
+\((1-z)^{-\eps}\), the moment of the numerator is
+\begin{equation}
+ K_\ell(N,\eps)=\int_0^1 dz\,z^{N-1}(1-z)^{\ell\eps}k(z,\eps).
+\end{equation}
+In particular \(K_\ell(N,0)=p_0(N)=2/N-1/(N+1)\), the
+charge-stripped tree-level quark-to-photon moment.
+
+Let \(C\) be the finite Larin DIS row at \(Q^2=\mu^2\) and \(Z\) the
+pure-QCD pole matrix with
+\begin{equation}
+ \big[-\eps a+\beta(a)\big]\,\partial_a Z=P Z,
+ \qquad
+ P=\sum_{r\ge0}a^{r+1}\M[\Delta P^{(r)}_{\mathrm{QCD}}].
+\end{equation}
+The Wilson coefficients are normalized so that the Born quark
+coefficient is one with its charge factored out. The row \(C Z\),
+re-expanded in \(a Z_a\), defines the bare coefficient rows \(W_\ell\)
+at the reference virtuality. \(Z_a\) is the QCD coupling counterterm in
+the same \(\overline{\mathrm{MS}}\) normalization.
+Writing \(F_{\rm up}\) for the partonic upper integral with
+\(\alpha/(2\pi)\) factored out, the product used for pole extraction is
+\begin{equation}
+ F_{\rm up}=
+ \frac{e^{\gamma_E\eps}}{\Gamma(1-\eps)}
+ \left(\sum_{\ell=0}^{3}
+ \frac{(aZ_a)^\ell K_\ell(N,\eps)}
+      {(\ell+1)\eps}W_\ell(N,\eps)\right)Z^{-1}(N,a,\eps)
+ +O(a^4).
+ \label{eq:upper}
+\end{equation}
+The \(Z^{-1}\) on the right acts after the loop-dependent integration.
+The coefficient in Eq.~\eqref{eq:normalization} follows from the simple
+pole as \(2^{-m}(m+1)\Res_{\eps=0}[a^m]F_{\rm up}\).
+Through \(m=3\) the calculation uses the one-loop positive-\(\eps\)
+coefficients through \(\eps^2\), the two-loop coefficients through
+\(\eps^1\), and the finite three-loop coefficients.
+The evanescent term of Eq.~\eqref{eq:kernel} contributes when
+multiplied by collinear poles. For the disconnected charge structures
+the first contribution comes from the finite three-loop DIS coefficient
+times \(p_0(N)/8\).
+
+For a second extraction, let \(B_{\rm up}=[F_{\rm up}]_{\eps^0}\),
+and let \(C(N,L,a)=\sum_k C_k(N,a)L^k\) with
+\(L=\ln(Q^2/\mu^2)\). The lower integral contributes the boundary term
+at \(Q^2=\mu^2/(1-z)\). In four dimensions the coefficient of the
+photon evolution row before converting \(a\) to \(\alpha_s/(2\pi)\) is
+\begin{equation}
+ \sum_{k\ge0} C_k(N,a)
+     \int_0^1 dz\,z^{N-1}(2-z)[-\ln(1-z)]^k
+     +\beta(a)\,\partial_a B_{\rm up}+B_{\rm up} P .
+ \label{eq:deriv}
+\end{equation}
+The sum is truncated to the required QCD order. The derivative
+of the upper finite part uses both QCD coupling running and the
+evolution of the QCD parton densities.
+Equations~\eqref{eq:upper} and \eqref{eq:deriv} agree symbolically.
+The higher poles satisfy the photon-row collinear recursion, and the
+DIS logarithms reconstructed from \(P\) agree with those in
+Ref.~\cite{dis}. These tests share the DIS input and QCD counterterms.
+
+\section{Finite quark transformation}
+\label{sec:scheme}
+The DIS input is in the Larin scheme and the collinear subtraction
+uses the QCD splitting matrix in that scheme. We obtain the latter by
+inverting the published transformation of the M-scheme matrix
+\cite{mvv,dis}. Write \(S=\operatorname{diag}(S_q,1,1)\)
+for the finite transformation in quark, gluon and photon space,
+with the two gauge operators kept at unit finite renormalization.
+Then \(P_{\rm M}=(S P_{\rm L}+\dot S)S^{-1}\).
+The gluon source of the photon row is invariant.
+The quark source transforms by right multiplication with \(S_q^{-1}\).
+The \(e_j E_1\) term starts at \(m=3\) and takes the same coefficient
+in both schemes at this order.
+
+For \(m=2\) the non-singlet and pure-singlet terms of \(S_q\) are
+available. For \(m=3\) we use the three-loop non-singlet term from
+the DIS coefficient functions. If \(z_{\rm ps}^{(3)}(N)\) denotes the
+coefficient of \(a^3\) in the singlet minus non-singlet transformation,
+the remaining correction is
+\begin{equation}
+ B^{(3)}_{\rm M}(N) =
+ B^{(3)}_{\rm known}(N) -
+ \frac{p_0(N)}{8}\frac{z_{\rm ps}^{(3)}(N)}{n_f}.
+ \label{eq:missing}
+\end{equation}
+The \(1/n_f\) arises from projecting the flavour row onto the quark
+singlet, and \(1/8\) from Eq.~\eqref{eq:normalization}.
+The general-\(N\) conversion in Eq.~\eqref{eq:missing} is a separate
+input. The pure-singlet quark kernel is supplied completely in Larin.
+
+At \(N=1\) the local singlet and non-singlet axial-current finite
+renormalizations \(Z_{5,s}\) and \(Z_{5,{\rm ns}}\) fix this input.
+We extract their ratio from the difference of the finite anomalous
+dimensions using \(\beta(a)\partial_a\ln(Z_{5,s}/Z_{5,{\rm ns}})\).
+The ratio through \(a^3\) agrees with the ancillary expression of
+Ref.~\cite{axial}. Multiplying by \(Z_{5,{\rm ns}}\) to obtain the
+difference gives
+\begin{equation}
+ \frac{z_{\rm ps}^{(3)}(1)}{n_f}
+  =C_F^2 T_F(23-48\zeta_3)
+   +C_F C_A T_F\left(52\zeta_3-\frac{326}{27}\right)
+   +\frac{352}{27}C_F T_F^2 n_f .
+ \label{eq:axial}
+\end{equation}
+The corresponding additive shift is
+\(-3z_{\rm ps}^{(3)}(1)/(16n_f)\).
+This determines the spin-one value of the finite conversion term.
+
+\section{Analytic results}
+\subsection{Order \texorpdfstring{\(\alpha\alpha_s^2\)}{alpha alpha-s squared}}
+The off-diagonal row consists of six structures.
+The corresponding regular \(x\)-space functions and all odd Mellin
+moments are supplied as ancillary expressions. Integration of the
+harmonic polylogarithms gives the moments in
+Table~\ref{tab:spinone}. The \(C_F^2\) quark moment agrees with the
+axial-anomaly constraint on the three-loop \(C_F^3\) QCD kernel after
+the Abelian colour and coupling conversion \cite{mvv}. At order
+\(\alpha\alpha_s\) we recover the published polarized quark kernel
+in Eq.~(27) of Ref.~\cite{mixed}. For the gluon source we obtain
+\begin{equation}
+ \Delta P_{\gamma g}^{(1,1)}(x) =
+ -T_F E_2\left[10(1-x)+2(5-x)\ln x+2(1+x)\ln^2 x\right].
+ \label{eq:mixedgluon}
+\end{equation}
+The sign agrees with the colour replacement of the reverse channel
+in Eq.~(21) of Ref.~\cite{mixed}. Their Eq.~(24) has the opposite sign
+after converting the \(4\pi\) coupling convention to Eq.~\eqref{eq:normalization}.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}lll@{}}
+  \toprule
+  Source coefficient & Colour factor & First moment after colour stripping\\
+  \midrule
+  \(A^{(2)}\) & \(C_F^2\)           & \(63/16\)\\
+                & \(C_F C_A\)        & \(-111/32\)\\
+                & \(C_F T_F n_f\)    & \(9/8\)\\
+  \(B^{(2)}\) & \(C_F T_F\)         & \(6\zeta_3-13/2\)\\
+  \(G^{(2)}\) & \(C_F T_F\)         & \(0\)\\
+                & \(C_A T_F\)        & \(0\)\\
+  \bottomrule
+ \end{tabular}
+ \caption{Spin-one moments of the charge-stripped off-diagonal
+ photon coefficients in the M scheme at order \(\alpha\alpha_s^2\).
+ The factors in Eq.~\eqref{eq:decomposition} restore the charges.}
+ \label{tab:spinone}
+\end{table}
+
+\subsection{Order \texorpdfstring{\(\alpha\alpha_s^3\)}{alpha alpha-s cubed}}
+There are sixteen off-diagonal sectors in Larin. In particular,
+\(G^{(3)}\) has five colour factors,
+\[
+ C_F^2T_F,\qquad C_F C_A T_F,\qquad C_A^2 T_F,\qquad
+ C_F T_F^2 n_f,\qquad C_A T_F^2 n_f .
+\]
+These all multiply \(E_2\), while the disconnected gluon coefficient
+multiplies \(E_1^2D_{33}/N_A\). A low moment of the latter is
+\begin{equation}
+ D_g^{(3)}(3)=\frac{85}{18}-\frac{28}{9}\zeta_3-\frac{20}{9}\zeta_5.
+\end{equation}
+It drops out for active \(u,d,s\), for which \(E_1=0\).
+Table~\ref{tab:benchmark} benchmarks the three orders at fixed spin
+for \(SU(3)\) with physical active charges. For example, at \(n_f=4\)
+and \(\alpha_s=0.20\), the individual contributions to
+\(\M[\Delta P_{\gamma g}](3)/(\alpha/2\pi)\) are
+\(-1.0234\times10^{-3}\), \(-1.6492\times10^{-4}\) and
+\(+2.2260\times10^{-4}\) in order of increasing QCD power.
+These numbers multiply the same \(\Delta g(3)\) in the photon scale
+derivative and isolate the gluon source at fixed input.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}rrrrr@{}}
+  \toprule
+  \(n_f\) & \((1,1)\) & \((2,1)\) & \((3,1)\) total & \((3,1)\) disconnected\\
+  \midrule
+  3 & \(-0.019290123\) & \(-0.097663825\) & \(3.747483724\) & \(0\)\\
+  4 & \(-0.032150206\) & \(-0.162773041\) & \(6.902022928\) & \(-0.061194179\)\\
+  5 & \(-0.035365226\) & \(-0.179050345\) & \(8.433392262\) & \(-0.015298545\)\\
+  \bottomrule
+ \end{tabular}
+ \caption{Spin-three moments of the gluon-to-photon kernel with the
+ coupling prefactors removed as in Eq.~\eqref{eq:normalization}.
+ The final column gives the term proportional to \(E_1^2\) within the
+ four-loop total.}
+ \label{tab:benchmark}
+\end{table}
+
+The all-\(N\) calculation reproduces the six lower-order coefficients
+when truncated at \(m=2\). Its highest-\(C_F\) four-loop quark and gluon
+sectors agree with separate Abelian projections of the same
+dimensionally regulated DIS input. The gluon comparison strips the
+virtual term before applying the colour replacement.
+The ancillary files give all six gluon sectors as regular functions
+in \(x\) space. Their forward transforms agree for general odd \(N\),
+including the endpoint distribution checks. Integration of the harmonic
+polylogarithms at spin one gives zero separately for each colour and
+charge sector.
+An independent direct four-loop calculation of the row remains open.
+
+\subsection{First moment of the four-loop quark source}
+The general-\(N\) coefficients contain rational prefactors with
+apparent poles of up to second order at \(N=1\).
+We obtain the finite limit by expanding the prefactors and the
+odd-branch harmonic sums together. For each required harmonic sum,
+the \(j\)th Taylor coefficient with \(j\geq 1\) is obtained by
+integrating its inverse Mellin kernel against
+\(\ln^j(x)/j!\). The weight vanishes at the upper endpoint, so the
+virtual term and the plus subtraction give zero in these derivatives.
+The pole terms cancel separately for each colour and charge factor.
+
+Table~\ref{tab:quark-first} gives the M-scheme quark first moment
+after applying Eq.~\eqref{eq:axial} in Eq.~\eqref{eq:missing}.
+The Larin moments are included in the ancillary data.
+The continuation reproduces the six directly integrated three-loop
+sectors and the six four-loop gluon integrals.
+The \(C_F^3\) quark coefficient is \(-9/32\), in agreement with the
+Abelian projection of the axial-anomaly result \cite{mvv,axial}.
+The disconnected quark term vanishes, as follows independently
+from the spin-one property of its DIS coefficient \cite{dis}.
+The difference between the two quark schemes agrees with the
+local axial-current finite transformation. For the non-singlet
+factor we impose the vanishing physical anomalous dimension of
+the local non-singlet current using the pole-scheme anomalous
+dimension in Ref.~\cite{axial}.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}lll@{}}
+  \toprule
+  Coefficient & Colour factor & First moment after colour stripping\\
+  \midrule
+  \(A^{(3)}\) & \(C_F^3\) & \(-9/32\)\\
+   & \(C_F^2 C_A\) & \(1517/288-11\zeta_3/6\)\\
+   & \(C_F C_A^2\) & \(-49271/5184-22\zeta_3+55\zeta_5/2\)\\
+   & \(C_F^2 T_F n_f\) & \(137/72-25\zeta_3/3\)\\
+   & \(C_F C_A T_F n_f\) & \(3197/1296+17\zeta_3-10\zeta_5\)\\
+   & \(C_F T_F^2 n_f^2\) & \(385/324\)\\
+  \(B^{(3)}\) & \(C_F^2 T_F\) & \(185/8+30\zeta_3-60\zeta_5\)\\
+   & \(C_F C_A T_F\) & \(3961/216-137\zeta_3/9-11\zeta_4+10\zeta_5\)\\
+   & \(C_F T_F^2 n_f\) & \(-869/54+4\zeta_3/9+4\zeta_4\)\\
+  \(D_q^{(3)}\) & \(D_{33}/N_c\) & \(0\)\\
+  \bottomrule
+ \end{tabular}
+ \caption{First Mellin moment of the quark source in the M scheme at
+ order \(\alpha\alpha_s^3\). Equation~\eqref{eq:decomposition}
+ specifies the charge factors.}
+ \label{tab:quark-first}
+\end{table}
+
+\subsection{Photon diagonal}
+At first order in \(\alpha\) the photon diagonal is virtual.
+The Ward identity makes its coefficient
+\(-\alpha^{-1}d\alpha/d\ln\mu^2\) multiplying \(\delta(1-x)\) and independent
+of helicity. We include its QCD corrections from the electromagnetic
+beta function \cite{emrunning}. For example,
+\begin{equation}
+ \Delta P_{\gamma\gamma}^{(2,1)}(x)=
+ N_c E_2 C_F
+ \left(\frac{C_F}{4}-\frac{133 C_A}{72}+\frac{11T_F n_f}{18}\right)
+ \delta(1-x).
+\end{equation}
+
+\section{Fixed-scale photon source}
+We evaluate the gluon contribution at \(Q^2=4\,\mathrm{GeV}^2\) for
+three light flavours. We take the central gluon input of
+Bl\"umlein and B\"ottcher \cite{bb10}, whose published analytic
+parametrization at this scale is
+\begin{equation}
+ x\Delta g(x)=
+ \frac{0.462}{\mathrm{B}(1.365,6.610)}
+ x^{1.365}(1-x)^{5.610},
+\end{equation}
+where \(\mathrm{B}\) is the Euler beta function. We hold this input
+fixed and choose \(\alpha_s=0.30\) for the kernel comparison.
+Figure~\ref{fig:benchmark} shows the individual contributions
+\begin{equation}
+ S_m(x)=x\left(\frac{\alpha_s}{2\pi}\right)^m
+     \int_x^1\frac{dz}{z}\,
+       \Delta P_{\gamma g}^{(m,1)}(z)\Delta g(x/z).
+ \label{eq:benchmark}
+\end{equation}
+The four-loop term has different signs at \(x=0.01\) and \(x=0.10\),
+where it is \(-2.29\times10^{-4}\) and \(+1.67\times10^{-4}\),
+respectively, with the common electromagnetic prefactor removed.
+The \(n_f=3\) charge assignment sets \(E_1=0\).
+
+We use the valence and symmetric sea inputs from the same fit to
+evaluate the quark source through order \(\alpha\alpha_s^2\).
+At this order \(A^{(2)}\) convolves with
+\(\sum_j e_j^2(\Delta q_j+\Delta\bar q_j)\), and \(E_2 B^{(2)}\)
+convolves with the quark singlet. Table~\ref{tab:bb10-quarks} gives
+the quark and gluon contributions at this order. At \(x=0.001\)
+the quark term partially cancels the gluon term. At \(x=0.1\)
+both contributions are negative and the quark term is larger in
+magnitude. The ancillary table includes the lower-order quark
+contributions. The four-loop curve in Fig.~\ref{fig:benchmark}
+shows the gluon contribution.
+
+\begin{table}[htb]
+ \centering
+ \begin{tabular}{@{}rrrr@{}}
+  \toprule
+  \(x\) & Quark & Gluon & Total\\
+  \midrule
+  \(0.001\) & \(-1.0325\) & \(4.9481\) & \(3.9156\)\\
+  \(0.01\)  & \(0.8615\)  & \(1.8080\) & \(2.6695\)\\
+  \(0.03\)  & \(1.4606\)  & \(-5.5070\) & \(-4.0464\)\\
+  \(0.1\)   & \(-8.5319\) & \(-4.9063\) & \(-13.4382\)\\
+  \(0.3\)   & \(-18.649\) & \(0.2164\) & \(-18.429\)\\
+  \bottomrule
+ \end{tabular}
+ \caption{Three-loop quark and gluon contributions to
+ \(10^4x\,d\Delta\gamma/d\ln\mu^2\) with \(\alpha/(2\pi)\) factored out.
+ The input is the BB10 central fit at \(Q^2=4\,\mathrm{GeV}^2\)
+ with \(n_f=3\) and fixed \(\alpha_s=0.30\).}
+ \label{tab:bb10-quarks}
+\end{table}
+
+For this convolution the harmonic polylogarithms are computed from
+their differential equations using Taylor panels. Numerical
+integration reproduces the \(N=1,3,5\) moments of the assembled
+three- and four-loop kernels to an absolute tolerance of
+\(2.0\times10^{-8}\) in both calculations used for the refinement.
+Refining the Taylor panels, the endpoint cut and the quadrature
+changes the values of \(S_m(x)\) by at most \(4\times10^{-13}\) on
+the plotted grid for the gluon kernels. The corresponding change
+in the combined three-loop source is below \(1.4\times10^{-11}\).
+The moment comparisons test the numerical evaluation of the
+analytic kernels.
+
+\begin{figure}[htb]
+ \centering
+ \includegraphics[width=0.91\linewidth]{figures/bb10-gluon.pdf}
+ \caption{Order-by-order gluon contribution in Eq.~\eqref{eq:benchmark}
+ for \(Q^2=4\,\mathrm{GeV}^2\), \(n_f=3\) and \(\alpha_s=0.30\).
+ Markers show the convolution points and lines connect the samples.}
+ \label{fig:benchmark}
+\end{figure}
+
+\FloatBarrier
+\section{Conclusions and ancillary expressions}
+The polarized structure-function representation gives the complete
+photon row at order \(\alpha\alpha_s^2\) in M and the complete row at
+order \(\alpha\alpha_s^3\) in Larin. At the latter order the gluon source,
+including the disconnected charge structure, and the quark terms
+specified in Section~\ref{sec:scheme} are also determined in M.
+Equation~\eqref{eq:missing} specifies the remaining scheme input
+to the M-scheme pure-singlet quark source.
+
+The ancillary FORM expressions use weakly nested signed harmonic sums
+for general odd \(N\ge3\). The available spin-one values are tabulated
+separately. The \(x\)-space files use harmonic
+polylogarithms in the FORM \texttt{harmpol} convention.
+The Larin and M files keep each colour coefficient and charge factor
+explicit so that different flavour intervals can be assembled from the
+same expressions.
+
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{3pt}
+\bibitem{polarizedlux}
+D.~de Florian, L.~Palma Conte and G.~F.~Volonnino,
+\emph{The polarized photon distribution function},
+Eur.\ Phys.\ J.\ C \textbf{84} (2024) 905,
+\href{https://doi.org/10.1140/epjc/s10052-024-13294-4}{doi:10.1140/epjc/s10052-024-13294-4}.
+\bibitem{lux}
+A.~V.~Manohar, P.~Nason, G.~P.~Salam and G.~Zanderighi,
+\emph{The photon content of the proton},
+JHEP \textbf{12} (2017) 046,
+\href{https://arxiv.org/abs/1708.01256}{arXiv:1708.01256}.
+\bibitem{dis}
+J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
+\emph{The massless three-loop Wilson coefficients for the deep-inelastic
+structure functions \(F_2\), \(F_L\), \(xF_3\) and \(g_1\)},
+\href{https://arxiv.org/abs/2208.14325}{arXiv:2208.14325}.
+\bibitem{mvv}
+S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
+\emph{The three-loop splitting functions in QCD: the helicity-dependent case},
+Nucl.\ Phys.\ B \textbf{889} (2014) 351,
+\href{https://arxiv.org/abs/1409.5131}{arXiv:1409.5131}.
+\bibitem{axial}
+L.~Chen and M.~Czakon,
+\emph{The \(\overline{\mathrm{MS}}\) renormalization constant of the
+singlet axial current operator at \(O(\alpha_s^5)\) in QCD},
+Phys.\ Lett.\ B \textbf{832} (2022) 137266,
+\href{https://arxiv.org/abs/2201.01797}{arXiv:2201.01797}.
+\bibitem{mixed}
+D.~de Florian and L.~Palma Conte,
+\emph{Analytical solution for QCD \(\otimes\) QED evolution},
+\href{https://arxiv.org/abs/2505.03520}{arXiv:2505.03520}.
+\bibitem{emrunning}
+P.~A.~Baikov, K.~G.~Chetyrkin, J.~H.~K\"uhn and J.~Rittinger,
+\emph{Vector correlator in massless QCD at order
+\(O(\alpha_s^4)\) and the QED beta-function at five loop},
+\href{https://arxiv.org/abs/1206.1284}{arXiv:1206.1284}.
+\bibitem{bb10}
+J.~Bl\"umlein and H.~B\"ottcher,
+\emph{QCD analysis of polarized deep inelastic scattering data},
+\href{https://arxiv.org/abs/1005.3113}{arXiv:1005.3113}.
+\end{thebibliography}
+\end{document}

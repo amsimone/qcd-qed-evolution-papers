@@ -1,0 +1,52 @@
+# Numerical mixed QCD–QED splitting matrix
+
+Run the release check from this directory with Python, NumPy, SciPy, SymPy
+and mpmath installed. The requirements file lists the dependency versions.
+
+    python3 check.py
+
+The check replays four even moments, the first valence moment, and the
+three convolution controls. The archive includes the inputs to the
+numerical evaluator. No network request, FORM run or integral reduction is
+needed to use it.
+
+To evaluate the coefficient of
+\((\alpha_s/(2\pi))^2(\alpha/(2\pi))\) for \(N_c=3\):
+
+    PYTHONPATH=src python3 - <<'PY'
+    from lux_xspace_input import LuxPhotonXEvaluator
+    from matrix_numeric_tools import LinearMatrixDistribution
+    from mixed_matrix_photon_exact_v1 import PhotonExactMixedPartonKernelEvaluator
+
+    charges = ('2/3', '-1/3', '-1/3', '2/3', '-1/3')
+    source = LuxPhotonXEvaluator().photon_row()
+    kernels = PhotonExactMixedPartonKernelEvaluator(charges, source)
+    distribution = LinearMatrixDistribution(kernels.full_expressions, kernels.registry)
+    print(distribution.regular(0.2))
+    print(distribution.plus)
+    print(distribution.delta)
+    PY
+
+The row is the observed parton. The full matrix orders species as the
+quarks in the input order, then the antiquarks, then the gluon and photon.
+The charge-even matrix uses the quark-plus-antiquark combinations followed
+by the gluon and photon. The distribution object exposes the regular
+function and both endpoint coefficients separately. Its moment uses the
+sign of the splitting function. To form a convolution, pass one PDF
+callable per input column to its convolve method.
+
+## Provenance and scope
+
+The numerical modules come from the companion mixed QCD–QED calculation.
+The published QCD input coefficients are attributed to Moch, Vermaseren
+and Vogt in the manuscript. The photon inputs are the exact exports used
+in the manuscript. The release retains the verified runtime subset of
+the upstream certificates. The file upstream-certificates.json records the
+original certificate digests and the size of the omitted upstream
+provenance lists. The ancillary manifest covers all shipped files.
+The original validation record is retained in results/. Its upstream
+provenance list refers to the calculation workspace.
+
+The evaluator supplies the mixed three-loop coefficient matrix.
+The external-charge and gluon complement terms retain the source
+qualifications in the manuscript.

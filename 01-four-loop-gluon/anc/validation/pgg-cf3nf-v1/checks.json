@@ -1,0 +1,141 @@
+{
+ "nspace_vs_FHMPV_N2_22": {
+  "pass": true,
+  "differences": {
+   "2": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "4": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "6": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "8": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "10": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "12": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "14": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "16": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "18": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "20": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "22": {
+    "rational": "0",
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   }
+  }
+ },
+ "large_x": {
+  "pass": {
+   "A4g": true,
+   "B4g": true,
+   "C4g": true,
+   "D4g": true
+  },
+  "published_nf_cf3": {
+   "A4g": "0",
+   "B4g": "23",
+   "C4g": "0",
+   "D4g": "0"
+  },
+  "ours": {
+   "A4g": "0",
+   "C4g": "0",
+   "D4g": "0",
+   "B4g": "23"
+  },
+  "our_leading_power_x_to_1": "0"
+ },
+ "small_x": {
+  "pass": true,
+  "x^0 ln^6 x": {
+   "ours_Npole": "-160",
+   "published_Npole": "-160",
+   "pass": true
+  },
+  "x^0 ln^5 x": {
+   "ours_Npole": "64/3",
+   "published_Npole": "64/3",
+   "pass": true
+  },
+  "x^0 ln^4 x": {
+   "ours_Npole": "1184*Z2/3 - 520",
+   "published_Npole": "1184*Z2/3 - 520",
+   "pass": true
+  },
+  "published_has_only_N^-7..N^-5": true,
+  "ours_1/x_terms": {
+   "ln^0 x": "-4192*Z2**2/15 + 1024*Z2*Z3/9 - 176*Z2 - 64*Z3/3 + 640*Z5/3 + 1760/3"
+  },
+  "ours_1/x_log_enhanced_terms_vanish": true,
+  "ours_x0_logs_ln^3..ln^0_not_compared": {
+   "ln^3 x": "72*Z2 + 1120*Z3/9 - 1322/9",
+   "ln^2 x": "1624*Z2**2/15 + 524*Z2/3 + 400*Z3 - 1463/3",
+   "ln^1 x": "536*Z2**2/5 + 64*Z2*Z3/3 + 52*Z2 + 7456*Z3/3 - 1856*Z5/3 - 4675/3",
+   "ln^0 x": "-49648*Z2**3/35 + 18396*Z2**2/5 - 768*Z2*Z3 - 2676*Z2 + 944*Z3**2/3 + 9496*Z3/3 - 2336*Z5/3 - 2207/2"
+  }
+ },
+ "negative_controls_all_fail": true,
+ "negative_controls": {
+  "factor_sign_flipped_largex_pass": false,
+  "factor_sign_flipped_smallx_pass": false,
+  "published_B4g_perturbed_pass": false,
+  "published_Pgg3R_perturbed_pass": false
+ },
+ "all_pass": true,
+ "inputs_sha256": {
+  "reports/lux-photon-row-31-alln-v1/alln-result.json": "6e03e44c2f9fae7cfe31808a96526021ba92ee894f74acd6b15f6d70ee47eb8f",
+  "reports/lux-photon-row-31-alln-v1/Pgamma31-x.frm": "f40c026ff2bc44707c500a0b9cccc378424a9ba289cea32e9b282be66c743a6c",
+  "reports/lux-photon-row-31-alln-v1/xspace-checks.json": "bfa13bf8bd03844328fecd9a0e06264a7faaed4955cde1fa17dd0fae5540cc21",
+  "reports/lux-photon-row-31-n2-v1/n2-result.json": "27b2a55906466b3ba07533c1deb281f87b00ef97db71fabd7ef2928ce3d5aba7",
+  "reports/lux-photon-row-31-numeric-v1/values.json": "f2b8519b61862a75343617f1590ee6ed44f14ae539de6c007eea73e89c3f1930",
+  "external/arxiv-2605.03889v2/anc/Pxto1cffs.h": "29d02e358280261b7f093e33aa71acd14fab07a9eb2e3f44f5d4fa843e218ac5",
+  "external/arxiv-2202.10362v1/anc/xto0-DIS-ancillary.h": "f8a6185f4e49723af11393d51a2c56cb4bcb3003dddd671a0848c2cf20601efd",
+  "scripts/pgg31_cf3nf_record.py": "6798fe146db8988caac8de8e8bc76d0b42fa0194a215c2da252444ef087035f3"
+ }
+}

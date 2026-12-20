@@ -1,0 +1,836 @@
+{
+  "normalization": "Bare inputs and gamma in 4*pi couplings, gamma=-M[P]; output P21 in project 2*pi couplings, Nc CF CA Qi^2 stripped; q-plus row",
+  "xspace_domain": "0<x<1",
+  "even_N_domain": "Even integer N>=2; signed sums use the weak nested MVV convention",
+  "P21_xspace_HPL": [
+    {
+      "word": [],
+      "coefficient": "8*Z2**2*x**2 - 38*Z2**2*x/5 + 11*Z2**2/5 - 202*Z2*x**2/9 + 454*Z2*x/9 - 188*Z2/9 + 148*Z3*x**2/3 - 70*Z3*x/3 + 29*Z3/3 + 355*x**2/12 - 13967*x/216 + 17269/432"
+    },
+    {
+      "word": [
+        -1
+      ],
+      "coefficient": "-8*Z2*x**2 - 16*Z2*x - 8*Z2"
+    },
+    {
+      "word": [
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "-16*x**2 - 32*x - 16"
+    },
+    {
+      "word": [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "-16*x**2 - 16*x - 8"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "coefficient": "10*x**2 + 46*x + 40"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "-8*x**2 - 8*x - 4"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "20*x**2 + 36*x + 16"
+    },
+    {
+      "word": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "4*x**2 + 4*x + 2"
+    },
+    {
+      "word": [
+        0
+      ],
+      "coefficient": "6*Z2*x**2 + 24*Z3*x**2 - 24*Z3*x + 6*Z3 - 256*x**2/27 - 1879*x/108 + 311/27"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "coefficient": "-4*Z2"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "-8"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "16*x**2 + 4*x + 22"
+    },
+    {
+      "word": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "16*x**2 + 8*x + 8"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "coefficient": "110*x**2/9 - 779*x/18 + 467/36"
+    },
+    {
+      "word": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "16*x**2 + 8"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-10*x**2/3 - 64*x/3 + 11/3"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-4*x"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "coefficient": "-6*x**2 + 4*x"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "coefficient": "8*Z2*x**2 - 4*Z2*x - 2*Z2 + 202*x**2/9 - 40*x/9 + 188/9"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "coefficient": "6*x**2 - 4*x"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-8*x**2 + 4*x + 2"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-8*x**2 + 4*x - 2"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-22*x**2/3 + 22*x/3 - 11/3"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "8*x**2 - 4*x + 2"
+    },
+    {
+      "word": [
+        1
+      ],
+      "coefficient": "-2*Z2*x**2 + 6*Z2*x - 4*Z2 + 24*Z3*x**2 - 24*Z3*x + 12*Z3 - 256*x**2/27 - 631*x/54 + 217/27"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "coefficient": "200*x**2/9 - 218*x/9 + 76/9"
+    },
+    {
+      "word": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "8*x**2 - 8*x + 4"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "coefficient": "50*x**2/3 - 62*x/3 + 34/3"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "4*x**2 - 4*x + 2"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-6*x**2 + 10*x - 4"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "coefficient": "8*Z2*x**2 - 8*Z2*x + 4*Z2 + 202*x**2/9 - 202*x/9 + 134/9"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "coefficient": "6*x**2 - 10*x + 4"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-8*x**2 + 8*x - 4"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-8*x**2 + 8*x - 4"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "coefficient": "-22*x**2/3 + 22*x/3 - 11/3"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "8*x**2 - 8*x + 4"
+    }
+  ],
+  "P21_even_N_harmonic_sums": [
+    {
+      "harmonic_indices": [],
+      "coefficient": "(3888*N**8*Z3 + 2115*N**8 + 15552*N**7*Z3 + 8460*N**7 + 12960*N**6*Z3 + 40012*N**6 - 15552*N**5*Z3 + 100050*N**5 - 22032*N**4*Z3 + 105437*N**4 + 57242*N**3 + 5184*N**2*Z3 + 15140*N**2 - 3048*N - 3168)/(432*N**9 + 2592*N**8 + 6048*N**7 + 6912*N**6 + 3888*N**5 + 864*N**4)"
+    },
+    {
+      "harmonic_indices": [
+        -4
+      ],
+      "coefficient": "(2*N**2 + 2*N + 4)/(N**3 + 3*N**2 + 2*N)"
+    },
+    {
+      "harmonic_indices": [
+        -3
+      ],
+      "coefficient": "(4*N**3 + 4*N**2 + 8*N + 16)/(N**5 + 4*N**4 + 5*N**3 + 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        -2
+      ],
+      "coefficient": "(4*N**5 + 8*N**4 - 2*N**3 + 2*N**2 - 4*N + 16)/(N**6 + 4*N**5 + 5*N**4 + 2*N**3)"
+    },
+    {
+      "harmonic_indices": [
+        -2,
+        -2
+      ],
+      "coefficient": "3*(-32*N**2 - 32*N - 64)/(8*(3*N**3 + 9*N**2 + 6*N))"
+    },
+    {
+      "harmonic_indices": [
+        1
+      ],
+      "coefficient": "(-709*N**6 - 3487*N**5 - 10091*N**4 - 17437*N**3 - 17368*N**2 - 9284*N - 2256)/(54*N**7 + 324*N**6 + 756*N**5 + 864*N**4 + 486*N**3 + 108*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        -3
+      ],
+      "coefficient": "(-8*N**2 - 8*N - 16)/(N**3 + 3*N**2 + 2*N)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        -2
+      ],
+      "coefficient": "(-8*N**2 + 8*N - 16)/(N**4 + 3*N**3 + 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        1
+      ],
+      "coefficient": "(134*N**3 + 167*N**2 + 367*N + 66)/(9*N**4 + 27*N**3 + 18*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        1,
+        1
+      ],
+      "coefficient": "(-11*N**2 - 11*N - 22)/(3*N**3 + 9*N**2 + 6*N)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        1,
+        2
+      ],
+      "coefficient": "3*(-32*N**2 - 32*N - 64)/(8*(3*N**3 + 9*N**2 + 6*N))"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        2
+      ],
+      "coefficient": "(2*N**2 + 2*N + 4)/(N**5 + 4*N**4 + 5*N**3 + 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        2,
+        1
+      ],
+      "coefficient": "3*(32*N**2 + 32*N + 64)/(8*(3*N**3 + 9*N**2 + 6*N))"
+    },
+    {
+      "harmonic_indices": [
+        1,
+        3
+      ],
+      "coefficient": "(-4*N**2 - 4*N - 8)/(N**3 + 3*N**2 + 2*N)"
+    },
+    {
+      "harmonic_indices": [
+        2
+      ],
+      "coefficient": "(-58*N**4 - 108*N**3 - 176*N**2 - 242*N - 152)/(9*N**5 + 45*N**4 + 81*N**3 + 63*N**2 + 18*N)"
+    },
+    {
+      "harmonic_indices": [
+        2,
+        -2
+      ],
+      "coefficient": "(-4*N**2 - 4*N - 8)/(N**3 + 3*N**2 + 2*N)"
+    },
+    {
+      "harmonic_indices": [
+        2,
+        1
+      ],
+      "coefficient": "(-2*N**2 - 2*N - 4)/(N**5 + 4*N**4 + 5*N**3 + 2*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        3
+      ],
+      "coefficient": "(22*N**4 + 32*N**3 + 72*N**2 + 38*N - 12)/(3*N**5 + 12*N**4 + 15*N**3 + 6*N**2)"
+    },
+    {
+      "harmonic_indices": [
+        4
+      ],
+      "coefficient": "(-2*N**2 - 2*N - 4)/(N**3 + 3*N**2 + 2*N)"
+    }
+  ],
+  "explicit_special_constants": [
+    "Z2",
+    "Z3"
+  ],
+  "all_N_RG_higher_pole_residuals": {
+    "-3": [],
+    "-2": []
+  },
+  "exact_Mellin_inverse_residual": [],
+  "six_published_moment_controls": [
+    {
+      "N": 2,
+      "P21_CFCA_Nc_Qi2_stripped": "4*Z3/3 + 1511/972",
+      "residual": "0"
+    },
+    {
+      "N": 4,
+      "P21_CFCA_Nc_Qi2_stripped": "261*Z3/200 + 101727401/77760000",
+      "residual": "0"
+    },
+    {
+      "N": 6,
+      "P21_CFCA_Nc_Qi2_stripped": "155*Z3/147 + 4774226099/3734035200",
+      "residual": "0"
+    },
+    {
+      "N": 8,
+      "P21_CFCA_Nc_Qi2_stripped": "749*Z3/864 + 16806083022067/13826598912000",
+      "residual": "0"
+    },
+    {
+      "N": 10,
+      "P21_CFCA_Nc_Qi2_stripped": "2214*Z3/3025 + 6245528269597/5477143795200",
+      "residual": "0"
+    },
+    {
+      "N": 12,
+      "P21_CFCA_Nc_Qi2_stripped": "2563*Z3/4056 + 816463582581304612861/766520249280065280000",
+      "residual": "0"
+    }
+  ],
+  "positive_letter_transform_controls": [
+    {
+      "positive_word": [],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "residual": "0"
+    },
+    {
+      "positive_word": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "residual": "0"
+    }
+  ],
+  "signed_transform_numerical_controls": [
+    {
+      "word": [
+        -1
+      ],
+      "N": 2,
+      "absolute_residual": "0.0"
+    },
+    {
+      "word": [
+        -1
+      ],
+      "N": 3,
+      "absolute_residual": "4.112508312325043942673826801365913223423e-39"
+    },
+    {
+      "word": [
+        -1
+      ],
+      "N": 4,
+      "absolute_residual": "3.331906594982118644413337694616765702997e-39"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "N": 2,
+      "absolute_residual": "4.741007489156296296787970604226440087296e-39"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "N": 3,
+      "absolute_residual": "1.196731309308822975641999843802921014771e-39"
+    },
+    {
+      "word": [
+        0,
+        -1
+      ],
+      "N": 4,
+      "absolute_residual": "9.671425689138449467418559888767011558225e-40"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "N": 2,
+      "absolute_residual": "0.0"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "N": 3,
+      "absolute_residual": "7.174648137343063403129495466444370592155e-40"
+    },
+    {
+      "word": [
+        -1,
+        0
+      ],
+      "N": 4,
+      "absolute_residual": "2.221271063321412429608891796411177135331e-39"
+    },
+    {
+      "word": [
+        -1,
+        1
+      ],
+      "N": 2,
+      "absolute_residual": "0.0"
+    },
+    {
+      "word": [
+        -1,
+        1
+      ],
+      "N": 3,
+      "absolute_residual": "4.237347189914813245888280022482045271727e-39"
+    },
+    {
+      "word": [
+        -1,
+        1
+      ],
+      "N": 4,
+      "absolute_residual": "4.448281845152699309940287189195509767136e-40"
+    }
+  ],
+  "bare_generating_function_rational_bound_checks": [
+    {
+      "epsilon": "-3",
+      "rational_poles_only_at_zero": true,
+      "every_rational_coefficient_vanishes_at_infinity": true
+    },
+    {
+      "epsilon": "-2",
+      "rational_poles_only_at_zero": true,
+      "every_rational_coefficient_vanishes_at_infinity": true
+    },
+    {
+      "epsilon": "-1",
+      "rational_poles_only_at_zero": true,
+      "every_rational_coefficient_vanishes_at_infinity": true
+    }
+  ],
+  "bare_stieltjes_reconstruction_certificate": "The input is analytic at zero, has only the two HPL cuts, logarithmic endpoint growth and decay at infinity. The reconstructed polynomial-HPL density is integrable with the x weight and has the same cut jump. Their difference has removable endpoint singularities and vanishes at infinity, hence is zero. This removes endpoint/polynomial ambiguities in the relevant Mellin domain.",
+  "published_target_moments_used_to_fit_coefficients": false,
+  "exact_even_N_harmonic_form_derived": true,
+  "xspace_derived": true,
+  "all_N_RG_higher_pole_functional_identity_proved": true,
+  "adjoint_qualification": "Retains the structurally supplied external-nf block with the independently computed Feynman-gauge one-loop polarization ratio. No independent native three-loop fermion-bubble integration is claimed.",
+  "target_P21_derived": true
+}

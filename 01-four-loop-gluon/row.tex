@@ -1,0 +1,115 @@
+\section{Photon evolution from structure functions}\label{sec:row}
+
+The useful feature of the photon PDF is that the integration over photon
+virtuality provides one of the integrations ordinarily performed in a
+splitting-function calculation. Differentiating its upper limit probes
+the structure functions at a perturbative scale. A second term comes
+from the finite conversion to the $\overline{\rm MS}$ photon density
+\cite{luxprl,lux}. Both terms are needed even if the final observable is only
+a scale derivative.
+
+Write $a=\alpha/(2\pi)$, $s=\alpha_s/(2\pi)=2\as$ and $t=\ln\mu^2$.
+We use QCD-first indices, $P_{\gamma i}=\sum_m a s^m P_{\gamma i}^{(m,1)}
++O(a^2)$. With $E_k=\sum_i e_i^k$, $N_A=N_c^2-1$ and
+$D_{33}=N_A(N_c^2-4)/(16N_c)$, the two source terms take the form
+\begin{align}
+ P_{\gamma q_j}^{(3,1)}&=e_j^2 A+E_2 B+e_j E_1 D_{33}D_q/N_c,\\
+ P_{\gamma g}^{(3,1)}&=E_2 H+E_1^2 D_{33}D_g/N_A .
+\end{align}
+The first line multiplies $q_j+\bar q_j$. The two currents can couple
+to different fermion lines, producing $D_q,D_g$. A three-flavour
+calculation with $u,d,s$ would be insensitive to both. The six terms
+of $A$, three of $B$, five of $H$ and two disconnected terms are
+listed at spin two in Table~\ref{tab:spin}. At order $(2,1)$ only
+three terms in $A$, one in $B$ and two in $H$ occur.
+
+\subsection{Finite conversion and scale derivative}
+Let $f$ denote the QCD parton column, $df/dt=\sum_{j\geq0}\as^{j+1}P_j f$
+in Mellin space. Write the finite conversion as
+$a\sum_{j\geq0}\as^j B_j f$. Here $B_j$ is a row vector, distinct from
+the charge coefficient $B$. Denote the derivative of the physical
+integral at order $a\as^j$ by $K_j f$. For the upper boundary
+$\mu^2/(1-z)$, the leading-twist massless boundary integrand for
+$x\gamma$ is
+\begin{equation}
+ \int_x^1 \frac{dz}{z}\left\{[1+(1-z)^2]F_2(x/z,\mu^2/(1-z))
+       -z^2 F_L(x/z,\mu^2/(1-z))\right\}.
+\end{equation}
+The common factor $a$ is suppressed. The DIS functions must be re-expanded
+at $\mu$ before taking coefficients. With
+$d\as/dt=-\sum_{j\geq0}\beta_j\as^{j+2}$, the product rule gives
+\begin{align}
+ 4P_{\gamma f}^{(2,1)} &=K_2+B_0P_1+B_1P_0-\beta_0 B_1,\\
+ 8P_{\gamma f}^{(3,1)} &=K_3+B_0P_2+B_1P_1+B_2P_0
+                  -\beta_1 B_1-2\beta_0 B_2.\label{eq:row3}
+\end{align}
+The conversion starts one order below the highest DIS coefficient in
+each line. In particular, $B_3$ would first contribute at the next
+order. The finite three-loop DIS functions \cite{dis2005,dis2022},
+the lower-order coefficients through $\epsilon^2$ at one loop and
+$\epsilon$ at two loops, and the three-loop QCD evolution matrix
+\cite{ns3,mvv} suffice. No four-loop QCD kernel enters.
+
+For the two-loop longitudinal gluon input at order $\epsilon$, the
+printed expression in Ref.~\cite{dis2022} lacks an operator between
+two terms. Requiring cancellation of the pole at $N=2$ selects a plus
+sign. In the $\CF n_f T_F$ term of $c_{F_L,g}^{(2,1)}$,
+the coefficient of $S_1$ at the line break in the source of
+Ref.~\cite{dis2022} consequently reads, in its notation,
+\[
+ \ldots-\frac{16(5+3N)S_2}{(1+N)(2+N)(3+N)}
+ +\frac{16P_{53}}{(N-2)N^2(1+N)^3(2+N)(3+N)}+\ldots .
+\]
+A minus sign would leave residue $48\CF n_f T_F/5$.
+A separate two-loop forward-Compton calculation at $N=2,4$
+confirms this choice. In the $(3,1)$ source the affected structures are $\CF^2T_F$ in $B$
+and $\CF\CA T_F,\CF T_F^2n_f$ in $H$. Neither QCD projection below
+uses them.
+
+\input{spin}
+\subsection{The even-spin limit and inverse transform}
+We multiply the rational functions of $N$ and reduce products of signed
+sums by the quasi-shuffle relations. The result for even $N\ge4$ has
+apparent simple poles at spin two. For each sum $S$ with coefficient
+$r_{-1}/(N-2)+r_0+\ldots$, the finite term is
+$r_0 S(2)+r_{-1} S'(2)$. We checked the vanishing of the sum of the
+residues separately for each colour structure and each zeta value.
+The potentially nontrivial derivatives simplify because
+\[
+ S_{-2,1}+S_{1,-2}-S_{-3}=S_{-2}S_1 .
+\]
+Using this relation before taking derivatives reproduces all sixteen
+limits obtained by continuing the depth-two sums directly. In particular,
+the alternating constants cancel.
+
+The inverse Mellin expressions use harmonic polylogarithms. Transforming
+the exported expressions back at every even spin from 4 to 80 gives
+exact agreement. A separate numerical integration at $N=2,4,6,10,22$
+agrees to relative precision better than $2.4\,10^{-18}$.
+The numerical test uses local series in the interval
+$10^{-8}\le x\le1-10^{-12}$ and leading-power expansions outside it.
+Where the leading power vanishes, the latter prescription gives zero
+in the upper tail and cannot be used to infer relative pointwise accuracy.
+
+\input{conversion}
+\section{The photon diagonal}\label{sec:pgammagamma}
+To first order in $\alpha$, the photon wave-function contribution
+is local. The Ward identity gives
+$P_{\gamma\gamma}=-(d\ln\alpha/dt)\delta(1-x)$ in the same coupling
+scheme. We use the known electromagnetic running \cite{bckr,erler}.
+Writing $P_{\gamma\gamma}^{(m,1)}=b_m^\gamma\delta(1-x)$, the quark
+contributions are
+\begin{align}
+ b_0^\gamma&=-2N_cE_2/3,\qquad b_1^\gamma=-N_cE_2\CF,\\
+ b_2^\gamma&=N_cE_2\CF(\CF/4-133\CA/72+11T_Fn_f/18),\\
+ b_3^\gamma&=N_cE_2\CF\bigg[\frac{23}{8}\CF^2
+ -\left(\frac{215}{54}-\frac{22}{9}\zeta_3\right)\CF\CA
+ -\left(\frac{5815}{3888}+\frac{22}{9}\zeta_3\right)\CA^2\notag\\
+ &\quad+\left(\frac{169}{54}-\frac{44}{9}\zeta_3\right)\CF T_Fn_f
+ +\left(\frac{769}{972}+\frac{44}{9}\zeta_3\right)\CA T_Fn_f
+ +\frac{77}{243}T_F^2n_f^2\bigg]\notag\\
+ &\quad-E_1^2D_{33}\left(\frac{44}{9}-\frac{32}{3}\zeta_3\right).
+\end{align}
+Active leptons add $-2\sum_\ell e_\ell^2/3$ to $b_0^\gamma$.
+The single-trace $\CF^3$ coefficient in $b_3^\gamma$ fixes the
+virtual term in the gluon projection.

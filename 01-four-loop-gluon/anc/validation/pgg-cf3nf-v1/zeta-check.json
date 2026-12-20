@@ -1,0 +1,183 @@
+{
+ "description": "Step 1 of the [C_F^3 n_f] gamma_gg^(3) gate: all-N comparison of its zeta3, zeta4, zeta5 parts.",
+ "factor": -8,
+ "sector": "G:CF^2*TF",
+ "result": {
+  "tex_zeta3_copies_agree": true,
+  "identity": {
+   "Z3": {
+    "pass": true,
+    "differences": {
+     "[]": "0",
+     "[-2]": "0",
+     "[1]": "0",
+     "[1, 1]": "0",
+     "[2]": "0"
+    },
+    "published_delta_N2": "-64/9",
+    "published_coefficients": {
+     "[]": "-8*(23*N**8 + 72*N**7 + 532*N**6 + 1554*N**5 + 805*N**4 - 938*N**3 - 504*N**2 - 216*N - 304)/(N**4*(N - 1)*(N + 1)**4*(N + 2))",
+     "[1]": "-64*(7*N**6 + 23*N**5 - 35*N**4 - 99*N**3 - 164*N**2 - 100*N - 112)/(N**3*(N - 1)*(N + 1)**3*(N + 2))",
+     "[2]": "-128*(N - 2)*(N + 3)*(N**2 + N + 2)/(N**2*(N - 1)*(N + 1)**2*(N + 2))",
+     "[-2]": "-128*(5*N**4 + 10*N**3 - 3*N**2 - 8*N + 60)/(N**2*(N - 1)*(N + 1)**2*(N + 2))",
+     "[1, 1]": "128*(N**2 + N - 14)*(N**2 + N + 2)/(N**2*(N - 1)*(N + 1)**2*(N + 2))"
+    }
+   },
+   "Z4": {
+    "pass": true,
+    "differences": {
+     "[]": "0",
+     "[-2]": "0",
+     "[1]": "0",
+     "[1, 1]": "0",
+     "[2]": "0"
+    },
+    "published_delta_N2": "0",
+    "published_coefficients": {
+     "[]": "24*(N**2 + N + 2)**2*(3*N**2 + 3*N + 2)/(N**3*(N - 1)*(N + 1)**3*(N + 2))",
+     "[1]": "-96*(N**2 + N + 2)**2/(N**2*(N - 1)*(N + 1)**2*(N + 2))",
+     "[2]": "0",
+     "[-2]": "0",
+     "[1, 1]": "0"
+    }
+   },
+   "Z5": {
+    "pass": true,
+    "differences": {
+     "[]": "0",
+     "[-2]": "0",
+     "[1]": "0",
+     "[1, 1]": "0",
+     "[2]": "0"
+    },
+    "published_delta_N2": "0",
+    "published_coefficients": {
+     "[]": "160*(N**4 + 2*N**3 + 33*N**2 + 32*N - 132)/(N**2*(N - 1)*(N + 1)**2*(N + 2))",
+     "[1]": "0",
+     "[2]": "0",
+     "[-2]": "0",
+     "[1, 1]": "0"
+    }
+   }
+  },
+  "fhmpv_transcription": {
+   "2": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "4": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "6": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "8": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "10": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "12": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "14": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "16": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "18": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "20": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   },
+   "22": {
+    "Z3": "0",
+    "Z4": "0",
+    "Z5": "0"
+   }
+  },
+  "n2": {
+   "Z3": {
+    "published_incl_delta": "-736/81",
+    "minus8_times_ours_N2": "-736/81",
+    "pass": true,
+    "ours_N2": "92/81",
+    "ours_allN_formula_naively_at_2": "20/81"
+   },
+   "Z4": {
+    "published_incl_delta": "-256/9",
+    "minus8_times_ours_N2": "-256/9",
+    "pass": true,
+    "ours_N2": "32/9",
+    "ours_allN_formula_naively_at_2": "32/9"
+   },
+   "Z5": {
+    "published_incl_delta": "320/3",
+    "minus8_times_ours_N2": "320/3",
+    "pass": true,
+    "ours_N2": "-40/3",
+    "ours_allN_formula_naively_at_2": "-40/3"
+   }
+  },
+  "all_pass": true,
+  "poles_N2_rational": {
+   "minus8_times_residues": {
+    "[]": "32/9",
+    "[-2]": "128/27"
+   },
+   "predicted_residues": {
+    "[-2]": "128/27",
+    "[]": "32/9"
+   }
+  }
+ },
+ "negative_control": {
+  "perturbation": "897/4 -> 899/4 in the eta coefficient of the zeta3 C_F^3 n_f term",
+  "all_pass": false,
+  "identity_pass": {
+   "Z3": false,
+   "Z4": true,
+   "Z5": true
+  },
+  "fhmpv_failures": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ]
+ },
+ "inputs_sha256": {
+  "external/arxiv-2604.25833v2/2604.25833v2.tex": "949989365e046201e9e3a9d30037d4961a5296d6ef82a8444165da6d92718941",
+  "reports/lux-photon-row-31-alln-v1/alln-result.json": "6e03e44c2f9fae7cfe31808a96526021ba92ee894f74acd6b15f6d70ee47eb8f",
+  "reports/lux-photon-row-31-n2-v1/n2-result.json": "27b2a55906466b3ba07533c1deb281f87b00ef97db71fabd7ef2928ce3d5aba7",
+  "scripts/pgg31_cf3nf_zeta_check.py": "e42f53318a3d4f273eb6de96ec3c899227b23eb763797a80f2446683d1c8ad1d"
+ }
+}

@@ -1,0 +1,428 @@
+{
+ "all_checks_pass": true,
+ "checks": {
+  "2": {
+   "LO": true,
+   "bare_c20_relation": true,
+   "dFSR_Pgammag_11": true,
+   "dFSR_Pgammaq_11": true,
+   "higher_poles_RG": true,
+   "nspace_logs": true,
+   "route_4D_vs_poles": true
+  },
+  "4": {
+   "LO": true,
+   "bare_c20_relation": true,
+   "dFSR_Pgammag_11": true,
+   "dFSR_Pgammaq_11": true,
+   "higher_poles_RG": true,
+   "nspace_logs": true,
+   "route_4D_vs_poles": true
+  },
+  "6": {
+   "LO": true,
+   "bare_c20_relation": true,
+   "dFSR_Pgammag_11": true,
+   "dFSR_Pgammaq_11": true,
+   "higher_poles_RG": true,
+   "nspace_logs": true,
+   "route_4D_vs_poles": true
+  },
+  "8": {
+   "LO": true,
+   "bare_c20_relation": true,
+   "dFSR_Pgammag_11": true,
+   "dFSR_Pgammaq_11": true,
+   "higher_poles_RG": true,
+   "nspace_logs": true,
+   "route_4D_vs_poles": true
+  }
+ },
+ "conventions": "P^(n,1) = coefficient of (alpha_s/2pi)^n (alpha/2pi); rows A: e_k^2, B: sum e^2 (quark column q_k = qbar_k), G: sum e^2 (gluon column); even-N Mellin moments int x^(N-1) P(x) dx; T_F explicit, NF = internal flavour loops",
+ "moments": {
+  "2": {
+   "(0,1)": {
+    "A": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "4/3"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(1,1)": {
+    "A": {
+     "other_monomials": {
+      "(1, 0, 0, 0)": "-28/27"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 1, 0)": "-10/27"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(2,1)": {
+    "A": {
+     "other_monomials": {},
+     "sectors": {
+      "CF CA": "7469/1944 - 8*Z3",
+      "CF TF NF": "-439/486",
+      "CF^2": "16*Z3/3 - 70/243"
+     }
+    },
+    "B": {
+     "other_monomials": {},
+     "sectors": {
+      "CF TF": "-179/243"
+     }
+    },
+    "G": {
+     "other_monomials": {},
+     "sectors": {
+      "CA TF": "1267/1944 - 4*Z3/3",
+      "CF TF": "8*Z3/3 - 1199/486",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "B0": [
+    "-1/3",
+    "0",
+    "0"
+   ],
+   "B1_4pi": [
+    "653*CF/162",
+    "0",
+    "-85*TF/162"
+   ]
+  },
+  "4": {
+   "(0,1)": {
+    "A": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "11/30"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(1,1)": {
+    "A": {
+     "other_monomials": {
+      "(1, 0, 0, 0)": "-42109/108000"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 1, 0)": "-2951/18000"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(2,1)": {
+    "A": {
+     "other_monomials": {},
+     "sectors": {
+      "CF CA": "233804477/77760000 - 2671*Z3/600",
+      "CF TF NF": "-5490191/9720000",
+      "CF^2": "236*Z3/75 - 110687611/48600000"
+     }
+    },
+    "B": {
+     "other_monomials": {},
+     "sectors": {
+      "CF TF": "-803201/48600000"
+     }
+    },
+    "G": {
+     "other_monomials": {},
+     "sectors": {
+      "CA TF": "110570927/194400000 - 33*Z3/100",
+      "CF TF": "33*Z3/50 - 5594651/12150000",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "B0": [
+    "-1/5",
+    "0",
+    "0"
+   ],
+   "B1_4pi": [
+    "19300163*CF/6480000",
+    "0",
+    "-84781*TF/360000"
+   ]
+  },
+  "6": {
+   "(0,1)": {
+    "A": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "22/105"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(1,1)": {
+    "A": {
+     "other_monomials": {
+      "(1, 0, 0, 0)": "-1191271/4630500"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 1, 0)": "-7709/92610"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(2,1)": {
+    "A": {
+     "other_monomials": {},
+     "sectors": {
+      "CF CA": "14591793581/5834430000 - 4166*Z3/1225",
+      "CF TF NF": "-24734267/54022500",
+      "CF^2": "9398*Z3/3675 - 1031558954593/408410100000"
+     }
+    },
+    "B": {
+     "other_monomials": {},
+     "sectors": {
+      "CF TF": "-22588747/40841010000"
+     }
+    },
+    "G": {
+     "other_monomials": {},
+     "sectors": {
+      "CA TF": "5864700091/16336404000 - 22*Z3/147",
+      "CF TF": "44*Z3/147 - 29816260849/163364040000",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "B0": [
+    "-1/7",
+    "0",
+    "0"
+   ],
+   "B1_4pi": [
+    "4863450839*CF/1944810000",
+    "0",
+    "-218849*TF/1944810"
+   ]
+  },
+  "8": {
+   "(0,1)": {
+    "A": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "37/252"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(1,1)": {
+    "A": {
+     "other_monomials": {
+      "(1, 0, 0, 0)": "-331619149/1600300800"
+     },
+     "sectors": {
+      "CF CA": "0",
+      "CF TF NF": "0",
+      "CF^2": "0"
+     }
+    },
+    "B": {
+     "other_monomials": {
+      "(0, 0, 0, 0)": "0"
+     },
+     "sectors": {
+      "CF TF": "0"
+     }
+    },
+    "G": {
+     "other_monomials": {
+      "(0, 0, 1, 0)": "-32699/653184"
+     },
+     "sectors": {
+      "CA TF": "0",
+      "CF TF": "0",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "(2,1)": {
+    "A": {
+     "other_monomials": {},
+     "sectors": {
+      "CF CA": "209515917756697/96786192384000 - 200089*Z3/70560",
+      "CF TF NF": "-1179734485681/3024568512000",
+      "CF^2": "58649*Z3/26460 - 12876352060509647/5081275100160000"
+     }
+    },
+    "B": {
+     "other_monomials": {},
+     "sectors": {
+      "CF TF": "17589611773/36294822144000"
+     }
+    },
+    "G": {
+     "other_monomials": {},
+     "sectors": {
+      "CA TF": "26191151193301/103699491840000 - 37*Z3/432",
+      "CF TF": "37*Z3/216 - 8625845880277/90737055360000",
+      "TF^2 NF": "0"
+     }
+    }
+   },
+   "B0": [
+    "-1/9",
+    "0",
+    "0"
+   ],
+   "B1_4pi": [
+    "8892273954511*CF/4032758016000",
+    "0",
+    "-15173857*TF/235146240"
+   ]
+  }
+ }
+}

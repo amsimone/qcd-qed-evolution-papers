@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""Verify the paper snapshots and optionally rebuild the LaTeX sources."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def verify(paper, provenance):
+    pdf = paper/'paper.pdf'
+    assert pdf.read_bytes().startswith(b'%PDF-') and digest(pdf) == provenance['pdf_sha256']
+    assert (paper/'paper.tex').is_file()
+    anc = paper/'anc'
+    manifest = anc/'MANIFEST.sha256'
+    for entry in manifest.read_text().splitlines():
+        expected, name = entry.split('  ', 1)
+        path = anc/name
+        assert path.resolve().is_relative_to(anc.resolve()), name
+        assert digest(path) == expected, path
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--build', action='store_true', help='rebuild papers with latexmk in a temporary directory')
+    args = parser.parse_args()
+    sources = json.loads((ROOT/'provenance.json').read_text())
+    for name, provenance in sources.items():
+        paper = ROOT/name
+        verify(paper, provenance)
+        if args.build:
+            with tempfile.TemporaryDirectory(prefix='evolution-paper-') as directory:
+                sandbox = Path(directory)/name
+                shutil.copytree(paper, sandbox)
+                subprocess.run(['latexmk', '-silent', '-pdf', '-halt-on-error', 'paper.tex'],
+                               cwd=sandbox, check=True, stdout=subprocess.DEVNULL)
+        print(f'{name} verified' + (' and rebuilt' if args.build else ''))
+
+
+if __name__ == '__main__':
+    main()

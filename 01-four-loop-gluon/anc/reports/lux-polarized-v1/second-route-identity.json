@@ -1,0 +1,11 @@
+{
+  "formal_all_input_residual": "0",
+  "finite_photon_conversions": [
+    "r0",
+    "Z2*p0*q0/4 + a1*p0/2 + c1*p1/2 + c1*r0/2 + p2*q0/4 - q0*r0/2 + q0*r1/2",
+    "Z2*c1*p0*q0/12 + Z2*p0*q1/6 + Z2*p1*q0**2/12 - Z2*q0**2*r0/12 - Z3*p0*q0**2/18 - a1*p1*q0/2 - a1*q0*r0/2 - b1*p0*q0/2 + 5*c1*p2*q0/12 - c1*q0*r0/6 + c1*q0*r1/6 + p0*t21/3 + 2*p1*t20/3 + p2*q1/3 + 5*p3*q0**2/36 + q0**2*r0/6 - q0**2*r1/6 + q0**2*r2/12 - q1*r0/3 + q1*r1/3 + r0*t20/3"
+  ],
+  "physical_boundary": "c3*p0 + p1*(c1*q1 + q0*(-a1*q0 + t20) + q2) + p2*(c1*q0**2/2 + q0*q1) + p3*q0**3/6",
+  "independent_organization": "Scale evolution of the finite physical photon PDF and its conversion, versus the renormalized UV residue.",
+  "description": "Two organizations of the same exact photon identity (second route)."
+}
