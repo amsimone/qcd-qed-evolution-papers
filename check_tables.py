@@ -270,6 +270,12 @@ def connected_ratio(anc, source):
 
 def polarized():
     anc = THREE/'anc'
+    subprocess.run([sys.executable, '-B', anc/'check_conversion.py'], check=True)
+    isovector = read(anc/'31/bb10-isovector.json')['values']
+    rows = table(THREE/'paper.tex','isovector')
+    assert len(rows) == 6
+    for x, *values in rows:
+        compare(values, [1e4*v for v in isovector[x]])
     source = THREE/'paper.tex'
     connected_ratio(anc, THREE/'connected-ratio.tex')
     gluon_benchmark(anc, source)

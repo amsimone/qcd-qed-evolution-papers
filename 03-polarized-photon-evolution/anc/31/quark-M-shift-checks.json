@@ -1,0 +1,181 @@
+{
+  "quantity": "Known part of M minus Larin for Delta P_gamma q at (3,1)",
+  "missing_in_B": "-(2-x) convolution zps3(x) / (8 NF)",
+  "spin_one": "M first moments include the separately specified axial correction",
+  "SHA256": {
+    "M-result.json": "de47e3380dc539704cf34f2a55ae1dbce5b3d42ca06723e973a648f75b9fd377",
+    "larin-result.json": "6782405f2ca01d63fcf052ef5553f020382669329abf168aab829271662dcd17",
+    "DPgamq31-larin-x.frm": "26c48c8b8d4597bd2dc90b91e18292f4f44fd89058dcd2a3fbe648ab53f5a279",
+    "spin-one.json": "3ec5278c75b03a7840a084aeba7ba9f4359619f51871eb6677ceb6bbdd12ff5a",
+    "quark-x-checks.json": "3cbced1c9af6bb1a1b06e61b56820d0bd67d924c3f248fe04cb4a3c5111a7825",
+    "axial-first-moment.json": "186791cf17b6df3d5d78b7a9022296040c568323969e76e41819d35c9873ee48",
+    "DPgamq31-M-known-x.frm": "d03941cd9aa2053c9492dd61ebf4917677f7dce9ff7cb164bae00109f8d21e54"
+  },
+  "sectors": {
+    "B:CF*TF^2*NF": {
+      "shift_first_moment": "0",
+      "axial_addition_at_one": "-22/9",
+      "M_first_moment": "4*Z3/9 + 4*Z4 - 869/54",
+      "identical_to_Larin_before_zps3": true
+    },
+    "A:CF*TF^2*NF^2": {
+      "shift_first_moment": "-13/27",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "385/324",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "-8*ell**3*t/81 - 16*ell**3/81 + 8*ell**2*t/81 - 104*ell**2/81 + 80*ell*t/81 - 32*ell/27 + 16*t/81 - 16/81",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "Dq:D33/NC": {
+      "shift_first_moment": "0",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "0",
+      "identical_to_Larin_before_zps3": true
+    },
+    "B:CF^2*TF": {
+      "shift_first_moment": "12*Z3 - 181/16",
+      "axial_addition_at_one": "9*Z3 - 69/16",
+      "M_first_moment": "30*Z3 - 60*Z5 + 185/8",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "-2*Z2**2*ell*t/5 + 8*Z2**2*ell/5 - 30*Z2**2*t - 336*Z2**2/5 + 4*Z2*Z3*t - 16*Z2*Z3 + 3*Z2*ell**2*t - 36*Z2*ell**2 - 18*Z2*ell*t - 128*Z2*ell + 12*Z2*t - 226*Z2 - 2*Z3*ell**2*t + 8*Z3*ell**2 - 30*Z3*ell*t - 72*Z3*ell + 142*Z3*t - 156*Z3 - 8*Z5*t + 32*Z5 + ell**5*t/4 + 3*ell**5/5 - 109*ell**4*t/24 + 49*ell**4/6 + 223*ell**3*t/6 + 149*ell**3/3 - 409*ell**2*t/2 + 559*ell**2/2 + 789*ell*t + 1089*ell - 1650*t + 2268",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "B:CF*CA*TF": {
+      "shift_first_moment": "0",
+      "axial_addition_at_one": "163/72 - 39*Z3/4",
+      "M_first_moment": "-137*Z3/9 - 11*Z4 + 10*Z5 + 3961/216",
+      "identical_to_Larin_before_zps3": true
+    },
+    "A:CF*CA*TF*NF": {
+      "shift_first_moment": "-4*Z3 - 89/54",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "17*Z3 - 10*Z5 + 3197/1296",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "28*Z2**2*t/45 + 152*Z2**2/15 - 4*Z2*ell**2*t/3 - 8*Z2*ell**2/9 + 64*Z2*ell*t/9 - 248*Z2*ell/27 - 68*Z2*t/9 - 32*Z2/9 + 16*Z3*ell*t/3 + 64*Z3*ell/3 - 16*Z3*t/3 + 64*Z3/3 + 8*ell**4/27 + 20*ell**3*t/81 + 368*ell**3/81 + 328*ell**2*t/81 + 2084*ell**2/81 + 2*ell*t/3 + 5512*ell/81 - 6118*t/81 + 3898/81",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "A:CF^2*TF*NF": {
+      "shift_first_moment": "4*Z3 + 121/36",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "137/72 - 25*Z3/3",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "-356*Z2**2*t/45 - 168*Z2**2/5 - 32*Z2*ell**2/9 - 316*Z2*ell*t/27 - 136*Z2*ell/27 - 80*Z2*t/9 - 860*Z2/27 - 8*Z3*ell*t/9 - 208*Z3*ell/9 + 856*Z3*t/27 + 1112*Z3/27 + ell**4*t/2 + 11*ell**4/27 - 178*ell**3*t/81 + 230*ell**3/81 - 95*ell**2*t/27 + 178*ell**2/27 - 151*ell*t/18 - 151*ell/27 + 3547*t/54 + 1277/54",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "A:CF*CA^2": {
+      "shift_first_moment": "2147/144 - 21*Z3/2",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "-22*Z3 + 55*Z5/2 - 49271/5184",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "-56*Z2**2*ell*t/15 - 272*Z2**2*ell/15 - 407*Z2**2*t/45 - 1366*Z2**2/15 - 24*Z2*Z3*t + 64*Z2*Z3 + 4*Z2*ell**3*t/3 - 8*Z2*ell**3/3 + 5*Z2*ell**2*t/3 - 146*Z2*ell**2/9 - 446*Z2*ell*t/9 - 1466*Z2*ell/27 + 868*Z2*t/9 - 1592*Z2/9 - 64*Z3*ell**2/3 + 12*Z3*ell*t - 296*Z3*ell/3 - 215*Z3*t/3 - 154*Z3 + 40*Z5*t/3 - 176*Z5/3 + 4*ell**5/45 + 2*ell**4/27 + 11*ell**3*t/162 - 65*ell**3/27 - 1147*ell**2*t/81 + 3269*ell**2/162 + 1381*ell*t/81 + 12931*ell/81 + 36997*t/324 + 83383/162",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "A:CF^2*CA": {
+      "shift_first_moment": "30*Z3 - 1949/36",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "1517/288 - 11*Z3/6",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "-133*Z2**2*ell*t/15 + 130*Z2**2*ell/3 + 2317*Z2**2*t/18 + 4036*Z2**2/15 + 28*Z2*Z3*t - 416*Z2*Z3/3 - 4*Z2*ell**3*t + 148*Z2*ell**3/9 + 4*Z2*ell**2*t/3 + 988*Z2*ell**2/9 + 4403*Z2*ell*t/27 + 8048*Z2*ell/27 - 1958*Z2*t/9 + 14509*Z2/27 - 17*Z3*ell**2*t + 178*Z3*ell**2/3 + 169*Z3*ell*t/9 + 1256*Z3*ell/9 - 857*Z3*t/27 - 3493*Z3/27 - 16*Z5*t - 236*Z5/3 - 32*ell**5/45 - 9*ell**4*t/8 - 949*ell**4/108 + 77*ell**3*t/81 - 11423*ell**3/162 + 5845*ell**2*t/108 - 10778*ell**2/27 - 3449*ell*t/24 - 110119*ell/108 + 53947*t/216 - 278263/216",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    },
+    "A:CF^3": {
+      "shift_first_moment": "347/8 - 18*Z3",
+      "axial_addition_at_one": "0",
+      "M_first_moment": "-9/32",
+      "all_N_forward_inverse_residual": "0",
+      "distribution_and_boundary_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "small_x": {
+        "expression": "448*Z2**2*ell*t/15 - 296*Z2**2*ell/15 - 2842*Z2**2*t/15 - 2024*Z2**2/15 - 80*Z2*Z3*t/3 - 112*Z2*Z3 + 80*Z2*ell**3*t/9 - 88*Z2*ell**3/9 - 94*Z2*ell**2*t/3 - 260*Z2*ell**2/3 - 274*Z2*ell*t/3 - 248*Z2*ell + 209*Z2*t - 620*Z2/3 + 40*Z3*ell**2*t - 64*Z3*ell**2/3 - 124*Z3*ell*t + 104*Z3*ell/3 + 123*Z3*t + 1262*Z3/3 + 212*Z5*t/3 + 576*Z5 - ell**5*t/6 + 11*ell**5/15 + 29*ell**4*t/12 + 94*ell**4/9 - 367*ell**3*t/36 + 481*ell**3/6 + 30*ell**2*t + 4541*ell**2/12 - 2921*ell*t/24 + 7865*ell/12 - 185*t/24 - 1773/8",
+        "through_power": 1,
+        "variable": "t=x, ell=ln(x)"
+      },
+      "large_x": {
+        "expression": "0",
+        "through_power": 1,
+        "variable": "t=1-x, ell=ln(1-x)"
+      }
+    }
+  }
+}

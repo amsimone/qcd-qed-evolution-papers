@@ -18,9 +18,9 @@
   },
   "03-polarized-photon-evolution": {
     "source_archive": "manuscripts/polarized.tar.gz",
-    "archive_sha256": "66c65931ac153f96f09c3f2b6caecebe7cc0bb51f4115b94423171fe16ca455b",
+    "archive_sha256": "df14aed5999a4dc8c7b6985f65a8451f654624734ac6180fa1576e13f32bf009",
     "paper_pdf": "manuscripts/polarized/paper.pdf",
-    "pdf_sha256": "e5d5db4c2182c8059ba95d4036b3b7e9f8e9e09f2acd1f7da389c33a6cdad5ca",
+    "pdf_sha256": "90a4514fa947a44ce6078b1b4b26d7362af81cbf07d7fd5c1e3ee8da2024b5b3",
     "additional_gluon_diagonal_material": "reports/lux-polarized-gluon-projection-v1"
   }
 }

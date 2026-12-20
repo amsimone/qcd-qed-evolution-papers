@@ -26,6 +26,27 @@ signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplie
   **31/quark-x-checks.json** records their forward transforms, integrals
   at spin one, endpoint expansions and distribution checks. Use the
   quark result with densities in the same scheme.
+- **31/DPgamq31-M-known-x.frm** adds the known finite shifts. Include it
+  directly after **31/DPgamq31-larin-x.frm** in the same FORM job.
+  `DPgamq31MAx` and `DPgamq31MDqx` are complete. The full quark coefficient
+  equals `DPgamq31MKnownx` plus the Mellin convolution of
+  `DPgamq31Zps3Kernelx` with \(z_{\rm ps}^{(3)}(x)\). This kernel already
+  includes \(-E_2/(8n_f)\). Use the full finite singlet minus non-singlet
+  factor in the \(\alpha_s/(4\pi)\) convention. Omitting the convolution
+  gives an incomplete M result. For a difference of incoming quark
+  flavours the entire \(B\) term cancels.
+  **31/quark-M-shift-checks.json** records the shift integrals and forward
+  transforms. The checks at spin one include the axial correction.
+  Run `python3 -B check_conversion.py` in this directory with SymPy to
+  check the lower-order identity, spin-one conversion and isovector moments.
+  From `31/`, run `form check-flavours.frm` with the HPL headers on the search
+  path. All three differences should vanish.
+- **31/bb10-isovector.json** gives the proton minus neutron source through
+  \((3,1)\) in M under charge symmetry with three active flavours, with the
+  same fixed BB10 input as the proton example. The four columns include the
+  powers of \(\alpha_s/(2\pi)\), with \(\alpha/(2\pi)\) removed.
+  The external photon density is excluded. The original calculation uses
+  `scripts/polarized_m_quark_x.py` and `scripts/polarized_isovector.py`.
 - **31/DPgamg31-x.frm** gives the six charge- and colour-stripped M-scheme
   gluon coefficients and the assembled `DPgamg31x` kernel. The sector JSON
   files give the matching Mellin input, the \(x\)-space expression, and the
@@ -54,7 +75,7 @@ signed harmonic sums on the odd branch for \(N\ge3\). The quark source multiplie
   including an export. `den(u)` denotes \(1/u\). `Q1` and `Q2` are
   \(e_j\) and \(e_j^2\). `E1` and `SQ2` are \(E_1\) and \(E_2\).
   Use \(D_{33}=(N_c^2-1)(N_c^2-4)/(16N_c)\) and \(N_A=N_c^2-1\).
-  Load each scheme in its own FORM job because the exports share expression names.
+  Use separate jobs for the two Mellin schemes, which share expression names.
 
 Use [evaluate_moments.py](evaluate_moments.py) to evaluate the shipped exact Mellin data.
 

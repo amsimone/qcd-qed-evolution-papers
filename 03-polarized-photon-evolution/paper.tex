@@ -24,19 +24,19 @@ the proton through order $\alpha\alpha_s^3$. The ultraviolet part
 of the photon distribution relates these four-loop kernels to the
 three-loop Wilson coefficients of the spin structure function $g_1$.
 We determine all colour and charge structures in the Larin scheme
-in Mellin and momentum-fraction space. We perform the finite transformation to the M scheme through
-$\alpha\alpha_s^2$. At four loops the gluon kernel is invariant under
-this transformation, while the quark kernel depends on a single
-pure-singlet renormalization. At spin one the local axial current
-fixes this term and we obtain the complete moments in both schemes.
-We also give a connected quark coefficient in which the finite
+in Mellin and momentum-fraction space. We perform the finite
+transformation to the M scheme through $\alpha\alpha_s^2$.
+At four loops we obtain the gluon kernel and all quark flavour
+differences in M. The individual quark kernels depend on one
+pure-singlet renormalization, fixed at spin one by the local axial
+current. We give a connected quark coefficient in which the finite
 pure-singlet term cancels against the DIS Wilson coefficient.
 All six gluon contributions integrate separately to zero. We also
 derive the finite matching of the polarized photon density at order
 $\alpha\alpha_s^2$. We check the pole extraction against the scale
-derivative of the structure-function integral and illustrate the
-different roles of matching and evolution with a polarized parton
-distribution at fixed scale.
+derivative of the structure-function integral. We illustrate the
+four-loop quark contribution in the difference between proton and
+neutron sources, for which charge symmetry removes the singlet input.
 \end{abstract}
 
 \section{Introduction}
@@ -211,8 +211,31 @@ the remaining correction is
 \end{equation}
 The \(1/n_f\) arises from projecting the flavour row onto the quark
 singlet, and \(1/8\) from Eq.~\eqref{eq:normalization}.
-The general-\(N\) conversion in Eq.~\eqref{eq:missing} is a separate
-input. The pure-singlet quark kernel is supplied completely in Larin.
+The three-loop pure-singlet Wilson coefficient of Ref.~\cite{dis}
+is given in Larin. Its M-scheme counterpart is available there
+through two loops. At general spin the missing term in
+Eq.~\eqref{eq:missing} therefore requires a separate finite input.
+
+One can isolate the known part without expanding the inverse
+transformation. Equating the pure-singlet terms in
+$\Delta P_{\gamma q,{\rm L}}=\Delta P_{\gamma q,{\rm M}}S_q$ gives
+\begin{equation}
+ 8\big(B^{(3)}_{\rm known}-B^{(3)}_{\rm L}\big)
+ =-4B^{(2)}_{\rm M}z_{\rm ns}^{(1)}
+  -2A^{(1)}_{\rm M}\frac{z_{\rm ps}^{(2)}}{n_f}.
+ \label{eq:known-ps}
+\end{equation}
+Both products carry $C_F^2 T_F$. The other two colour structures
+of $B^{(3)}$ can change only through $z_{\rm ps}^{(3)}$.
+We verified Eq.~\eqref{eq:known-ps} at general odd spin using
+the lower-order kernels and the finite factors of Ref.~\cite{mvv}.
+In momentum-fraction space the remaining term is a convolution,
+\begin{equation}
+ B^{(3)}_{\rm M}(x)=B^{(3)}_{\rm known}(x)
+ -\frac{1}{8n_f}\int_x^1\frac{dy}{y}
+       \left(2-\frac{x}{y}\right)z_{\rm ps}^{(3)}(y).
+ \label{eq:missing-x}
+\end{equation}
 
 At \(N=1\) the local singlet and non-singlet axial-current finite
 renormalizations \(Z_{5,s}\) and \(Z_{5,{\rm ns}}\) fix this input.
@@ -302,12 +325,13 @@ The virtual photon entry is discussed separately below.
  \midrule
  \((2,1)\) & Quark, gluon & M & M \\
  \((3,1)\) & Gluon & Larin and M & Larin and M \\
- \((3,1)\) & Quark & Larin, M with Eq.~\eqref{eq:missing} & Larin \\
+ \((3,1)\) & Quark & Larin, M via \eqref{eq:missing} & Larin, M via \eqref{eq:missing-x} \\
  \bottomrule
  \end{tabular}
  \caption{Representations supplied for the polarized quark and gluon
  sources. The general odd branch is given for \(N\ge3\). The first
- moments are supplied for all listed orders and schemes.}
+ moments are supplied for all listed orders and schemes.
+ Only the four-loop M quark singlet needs an additional input.}
  \label{tab:coverage}
 \end{table}
 
@@ -395,9 +419,11 @@ keeping the parity of each shifted harmonic sum. In the resulting
 harmonic polylogarithms the apparent endpoint distributions cancel.
 The forward Mellin transforms recover the ten input expressions.
 Their integrals at $N=1$ give a second evaluation of the limits
-discussed below. The coefficients in the M scheme require the
-finite change of quark distributions before a convolution with
-M-scheme PDFs.
+discussed below. For the conversion to M we invert the six shifts
+of $A^{(3)}$ and the single known shift of $B^{(3)}$ in
+Eq.~\eqref{eq:known-ps}. Each forward transform reproduces its
+Mellin input. Adding the axial correction of Eq.~\eqref{eq:axial}
+to the integrated result reproduces all ten M first moments.
 
 The all-\(N\) calculation reproduces the six lower-order coefficients
 when truncated at \(m=2\).
@@ -526,6 +552,7 @@ This term multiplies an existing photon density. The source
 benchmarks below isolate the quark and gluon contributions.
 
 \section{Fixed-scale photon source}
+\subsection{Proton}
 We evaluate the gluon contribution at \(Q^2=4\,\mathrm{GeV}^2\) for
 three light flavours. We take the central gluon input of
 Bl\"umlein and B\"ottcher \cite{bb10}, whose published analytic
@@ -602,6 +629,58 @@ analytic kernels.
  \label{fig:benchmark}
 \end{figure}
 
+\subsection{Proton minus neutron}
+A flavour difference isolates a quark source that can be evaluated
+through four loops in M. From Eq.~\eqref{eq:decomposition},
+\begin{equation}
+ \Delta P_{\gamma u}^{(3,1)}-\Delta P_{\gamma d}^{(3,1)}
+ =\tfrac13 A^{(3)}_{\rm M}
+  +E_1\frac{D_{33}}{N_c}D_q^{(3)} .
+ \label{eq:flavour-diff}
+\end{equation}
+The pure-singlet coefficient cancels for any $n_f$. For three light
+flavours the disconnected term vanishes as well. Assuming charge
+symmetry, we interchange the up and down densities to obtain the
+neutron and keep the strange and gluon densities fixed. The proton minus
+neutron source at order $m$ then reduces to
+\begin{equation}
+ S_m^{p-n}(x)=\frac{x}{3}\left(\frac{\alpha_s}{2\pi}\right)^m
+  \left[A^{(m)}_{\rm M}\otimes
+  (\Delta u^+_p-\Delta d^+_p)\right](x),\qquad
+  \Delta q^+=\Delta q+\Delta\bar q .
+ \label{eq:isovector}
+\end{equation}
+We remove $\alpha/(2\pi)$ as in Eq.~\eqref{eq:benchmark} and
+exclude evolution of any initial photon density.
+
+\begin{table}[htb]\centering
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+ $x$ & $m=0$ & $m=1$ & $m=2$ & $m=3$\\
+\midrule
+ $0.001$ & $292.5571$ & $8.6712$ & $-0.6355$ & $-1.0931$\\
+ $0.01$ & $717.5310$ & $-29.4204$ & $-2.9094$ & $-0.8268$\\
+ $0.03$ & $1103.2551$ & $-116.9137$ & $-4.4982$ & $-0.2893$\\
+ $0.05$ & $1273.4699$ & $-172.4479$ & $-7.1416$ & $0.1067$\\
+ $0.1$ & $1351.2028$ & $-231.9370$ & $-13.9725$ & $0.6417$\\
+ $0.3$ & $674.2786$ & $-156.2334$ & $-18.8803$ & $0.6909$\\
+\bottomrule
+\end{tabular}
+\caption{Individual contributions $10^4 S_m^{p-n}$ in the M scheme.
+ The BB10 input, scale and $\alpha_s$ are as in Table~\ref{tab:bb10-quarks}.}
+\label{tab:isovector}
+\end{table}
+
+For the flavour-symmetric sea of Ref.~\cite{bb10} only the valence
+difference enters Table~\ref{tab:isovector}. At $x=0.001$ the four-loop term exceeds the
+three-loop term in magnitude, but amounts to less than $0.4\%$
+of the leading contribution. It changes sign between $x=0.03$
+and $0.05$ for this input. Numerical integration of $A^{(3)}_{\rm M}$
+reproduces the $N=1,3,5$ moments to within $1.1\times10^{-12}$.
+Refining the integration changes the unscaled entries
+$S_m^{p-n}$ by less than $7\times10^{-13}$.
+These comparisons hold the parton distributions fixed.
+
 \FloatBarrier
 \subsection{Matching at the same scale}
 Table~\ref{tab:polmatch} gives the finite contribution of
@@ -644,6 +723,10 @@ helicity distributions. At the next order the gluon source is
 scheme invariant for the class of transformations considered here.
 Its disconnected contribution vanishes for three light flavours
 but survives in a four-flavour calculation.
+
+In M the quark flavour differences are also known in both
+representations. They determine the four-loop proton minus neutron
+source under charge symmetry.
 
 The local axial current determines the full first moment even though
 the finite singlet conversion at higher spin remains open. Determining
