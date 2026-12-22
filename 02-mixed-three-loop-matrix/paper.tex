@@ -23,7 +23,8 @@ scattering fixes the gluon diagonal, including its endpoint
 distributions. The incoming-photon kernels reproduce the six known
 even moments through $N=12$. We check the outgoing kernels against
 direct operator calculations at $N=2,4$ and verify momentum and
-valence conservation in the assembled matrix. For a five-flavour
+valence conservation in the assembled matrix, noting which of these
+sums hold by construction. For a five-flavour
 model evolved from 10 to 100 GeV, the mixed term reduces the photon
 momentum fraction by $0.33\%$ relative to leading-order QCD and QED
 evolution.
@@ -41,7 +42,13 @@ MSHT20 and NNPDF4.0 analyses with QED \cite{msht,nnpdf}, the photon
 input is obtained from deep-inelastic scattering (DIS) and the
 evolution includes corrections of orders $\alpha_s\alpha$ and
 $\alpha^2$ \cite{dfsr,qed2}. We consider the next QCD correction at
-first order in the electromagnetic coupling. Its flavour dependence
+first order in the electromagnetic coupling. With $\alpha$ counted as
+$\alpha_s^2$ it is of the same order as the four-loop QCD kernels, so
+that a fit combining approximate N$^3$LO QCD with QED evolution
+\cite{mshtqedn3lo} is formally incomplete without it. The release
+note of \textsc{Hoppet}~2 lists these three-loop mixed splitting
+functions among the ingredients that are needed at this accuracy and
+are not available \cite{hoppet}. Its flavour dependence
 is essential for evolving individual quark luminosities and testing
 the transfer of momentum among the three partonic sectors.
 
@@ -55,7 +62,8 @@ how much of the three-loop gluon kernel remains when one gauge
 interaction is electromagnetic.
 
 At order $\alpha_s\alpha$ one can obtain the evolution kernels by
-identifying photon assignments in two-loop QCD diagrams \cite{dfsr}.
+identifying photon assignments in two-loop QCD diagrams
+\cite{dfsr,dfsrproc}.
 At the next order two ambiguities arise. A fermion loop may carry the
 electromagnetic coupling instead of the external line. Also, replacing
 a gauge field at the parton operator changes the row of the evolution
@@ -125,7 +133,19 @@ The map acts on colour contractions before identifying the two
 couplings. For example, replacing every occurrence of $\CF$ in a
 polynomial would incorrectly preserve a $\CA^2$ term. With a closed
 matter trace the two possible charge weights are $n_f e_i^2$ and
-$\trq$. Define $F^\pm=[\CF^2\tf n_f]R_{\rm ns}^\pm$ and let $b$ be
+$\trq$. The QCD colour factor cannot distinguish them. For example,
+with the first trace on the external line,
+\[
+ {\rm Tr}(T^aT^bT^cT^c)\,{\rm Tr}(T^aT^b)/N_c
+ \quad\text{and}\quad
+ {\rm Tr}(T^aT^b)\,{\rm Tr}(T^aT^bT^cT^c)/N_c
+\]
+both equal $\CF^2\tf$. Replacing the exchange $c$ by a photon gives
+$\CF\tf$ in each case, with weight $n_f e_i^2$ in the first and
+$\trq$ in the second. For three gauge exchanges the external and
+closed lines carry $(4,2)$, $(3,3)$ or $(2,4)$ attachments. The first
+class gives the external charge and the last the internal one. In the
+$(3,3)$ class a photon would leave a single generator in one trace. Define $F^\pm=[\CF^2\tf n_f]R_{\rm ns}^\pm$ and let $b$ be
 the internal-charge kernel in our $2\pi$ normalization. We obtain
 \begin{align}
  V_i^\pm={}&\frac{e_i^2}{8}\left(3\CF^2[\CF^3]R_{\rm ns}^\pm
@@ -141,7 +161,14 @@ quark operator matrix element. Normalize the lightlike vector by
 $\Delta\cdot p=1$ and retain $(1-\Delta\cdot k)^{N-1}$ throughout
 the outer integration. With a shift $\eta$ of the propagator power,
 write the singular integral as $F/(\epsilon+\eta)$ in $4-2\epsilon$
-dimensions. The two combinations entering after pole subtraction are
+dimensions. In the $(2,4)$ class the two gluons leaving the external
+line meet a two-loop fermion polarization that contains the photon.
+After integration this subgraph is a transverse insertion proportional
+to $(-k^2)^{-2\epsilon}$, so an $r$-loop polarization sets
+$\eta=r\epsilon$ in the one-loop integral. We work off shell with
+Landau gauge for the outer gauge line and include the external field
+subtraction in $F$. The two combinations entering after pole
+subtraction are
 \begin{align}
  F_0&=4S_1(N)-3-\frac{2}{N(N+1)},\\
  D&=(\partial_\eta-\partial_\epsilon)F|_0
@@ -149,7 +176,27 @@ dimensions. The two combinations entering after pole subtraction are
 \end{align}
 Here $S_k(N)=\sum_{r=1}^N r^{-k}$. The polarization coefficients
 $-2$ and $16\zeta_3-55/3$ then give
-$\M[b]=D/2+(55/24-2\zeta_3)F_0$. Inverting,
+$\M[b]=D/2+(55/24-2\zeta_3)F_0$. In detail, let the $r$-loop
+insertion into the propagator be $p_{r0}/\epsilon+p_{r1}$ in $4\pi$
+couplings, with $(p_{10},p_{11})=(-4/3,-20/9)$ and
+$(p_{20},p_{21})=(-2,16\zeta_3-55/3)$. The subtracted integral is
+\[
+ \left(\frac{p_{r0}}{\epsilon}+p_{r1}\right)
+ \frac{F(r\epsilon,\epsilon)}{(r+1)\epsilon}
+ -\frac{p_{r0}}{\epsilon}\frac{F(0,\epsilon)}{\epsilon} ,
+\]
+and $r+1$ times its simple pole is $r\,p_{r0}D+p_{r1}F_0$. For $r=1$
+this is the $\CF\tf n_f$ part of the two-loop QCD non-singlet anomalous
+dimension. Eliminating $D$ between $r=1$ and $r=2$ gives the
+equivalent form
+\begin{equation}
+ 8b=3\,[\CF\tf n_f]R^{(1)}_{\rm ns}
+   +\left(16\zeta_3-\tfrac{35}{3}\right)[\CF]R^{(0)}_{\rm ns},
+\end{equation}
+where $R^{(0)}_{\rm ns}$ and $R^{(1)}_{\rm ns}$ are the one- and
+two-loop QCD kernels in the $4\pi$ convention with $\tf$ explicit.
+The input beyond the QCD colour substitution is the finite part of the
+two-loop polarization. Inverting,
 \begin{align}
  b(x)={}&(8\zeta_3-55/6)\pl
  +31/12-4\zeta_3+(79/12-4\zeta_3)x\notag\\
@@ -160,7 +207,17 @@ Both $F_0$ and $D$ vanish at $N=1$. The endpoint subtraction is
 therefore essential to the valence sum rule. The external-charge
 term in Eq.~\eqref{eq:val} follows by subtraction. We use the
 structural fermion-bubble relation with a separate one-loop
-polarization check in Feynman gauge.
+polarization check in Feynman gauge. A direct off-shell calculation of
+the internal-charge class reproduces $\M[b]$ for every positive
+integer $N$. It takes the two-loop polarization as input and uses no
+QCD splitting function. The same elimination applies to other local
+operators. For the quark mass operator, with one- and two-loop
+coefficients $3$ and $-10/3$, it gives
+$3(-10/3)+3(16\zeta_3-35/3)=48\zeta_3-45$. This equals the
+$\CF\tf\trq$ coefficient of the mixed three-loop Yukawa anomalous
+dimension in Eq.~(D.1) of Ref.~\cite{amr}. A separate fixed-spin three-loop calculation
+of the external-charge term gives $\M[F^+/8-b](2)=-524/243$, in
+agreement with the subtraction.
 
 \subsection{Quark operators on a second line}
 With $i$ the observed flavour, the complete quark blocks read
@@ -173,7 +230,9 @@ $R_{\rm ns}^{s}=n_f(d^{abc}d_{abc}/N_c) F_s$ in the normalization
 of Ref.~\cite{ns}. Reversing the three-connector trace in the odd
 channel leaves a term with a photon connecting the lines. There are
 three choices of connector. Including the trace normalization
-and the coupling conversion gives $48/8=6$.
+and the coupling conversion gives $48/8=6$. A direct three-loop
+calculation at $N=3$ gives $6\M[F_s](3)=-205/48$ and agrees with this
+assignment.
 
 For even spin, replacing one of the two connecting gluons by a photon
 would leave a trace of one generator. Instead the photon couples on the
@@ -208,13 +267,26 @@ where $W_{3,C}$ is the insertion, $W_2$ the bare two-loop
 pure-singlet amplitude and $\Omega_1$ the one-loop gluon operator
 between quarks. Here $Z_{qg,11}$ denotes the mixed two-loop
 counterterm for the quark operator between gluons. The explicit $\zeta_2$ contributions cancel.
+With $h=(N^2+N+2)/[N(N+1)(N+2)]$ the one-loop counterterm is
+$-4h/\epsilon$ and
+$Z_{qg,11}=-2hF_0/\epsilon^2+\gamma_{qg,11}/(2\epsilon)$, where
+$\gamma_{qg,11}$ is the $\CF\tf e_i^2$ coefficient at order
+$\alpha_s\alpha$ \cite{dfsr}. The double and triple poles of
+$Z_{21,C}$ satisfy the matrix renormalization-group recursion for
+symbolic $N$. We reconstruct $C(x)$ in a basis of 168 functions
+$x^rH_{\mathbf w}(x)$ with $-1\le r\le2$, letters $0,1$ and weight at
+most four, of which 78 occur. Moments for $2\le N\le241$ propose the
+coefficients. An exact Mellin transform at symbolic $N$ then proves
+the result.
 As a check, the momentum moments are
 \begin{equation}
  \M[C](2)=1394/243-16\zeta_3/3,\qquad
  \M[E](2)=-947/486 .
 \end{equation}
-Direct two-trace integrals check $C$ at $N=2,4$. The determination
-of $E$ shares the QCD input with the sum.
+Direct three-loop calculations with the complete two-trace
+numerators reproduce $\M[C]$ at $N=2,4$. They use neither the
+integrated two-loop subgraph nor a QCD splitting function. The
+determination of $E$ shares the QCD input with the sum.
 
 \section{The incoming photon}
 \subsection{Colour decomposition}
@@ -278,9 +350,12 @@ At three loops we reduce the weighted ultraviolet contribution.
 Cancellations within the weighted sum allow the pole coefficients
 to be determined without solving for every individual scalar integral
 at generic dimension. The gluon calculation covers 122103 weighted
-targets. Of the corresponding individual reductions, 5375 remain
-outside the generic scalar rule set. No value for these individual
-integrals is inferred. The operator checks include the three cubic
+targets, and all of them are determined. For 116728 targets each
+scalar integral is either reduced by integration-by-parts rules at
+generic dimension or shown to vanish. The remaining 5375 are fixed
+only in the weighted combinations that enter the amplitude, through
+exact reductions of their joint ultraviolet pole parts. Their scalar
+integrals are not reduced individually, and none is set to zero. The operator checks include the three cubic
 Ward tensor identities and the allowed photon placements in the
 50 gluon parent graphs.
 
@@ -388,8 +463,13 @@ examples, in the convention $\M[P]=-\gamma$,
 \end{align}
 The spin-four gluon check uses the cubic operator vertex and the
 finite lower-order quark-from-gluon subtraction. The direct calculations
-use different integrands from the DIS construction. Some target
-moments were already available when the comparisons were made.
+use different integrands from the DIS construction. At $N=2$ the
+simple poles of all six sectors were extracted with no input from the
+DIS construction, from three-loop QCD moments or from the momentum
+sum. The highest-$\CF$ quark value was known beforehand from QCD. At
+$N=4$ the DIS values already existed. They were compared only after
+the Ward identities and both higher poles of each direct calculation
+had passed, and no normalization was adjusted.
 
 The electromagnetic running \cite{beta} supplies
 \begin{equation}
@@ -487,7 +567,8 @@ $P_{q^+\gamma},P_{g\gamma}$ & Generating functions for $V_q,V_g$ and
 structural relations for $U,W$ & Six published moments, direct gluon
 checks at two spins\\[3pt]
 $P_{q^+g},P_{gq},P_{gg}$ & Colour sums, internal polarization and both
-photon directions & Shared inputs in the momentum sums\\[3pt]
+photon directions & Shared inputs; the incoming-gluon momentum sum is
+automatic\\[3pt]
 $P_{\gamma\gamma}$ & Running of $\alpha$ & Known virtual contribution\\
 \bottomrule
 \end{tabular}
@@ -501,6 +582,18 @@ $\sum_i\M[P_{ij}](2)=0$ for every input $j$. No entry in the
 numerical test is filled by imposing this equation. The equality
 of the $u,c$ and $d,s,b$ charge assignments makes the pattern of
 repeated entries visible in Table~\ref{tab:matrix}.
+
+The three kinds of column test different inputs. For an incoming
+quark the $\CF\CA$ terms cancel between $k_A$ and $h_A$, and $E$ drops
+out because it is defined through the QCD pure-singlet sum. Two
+conditions remain. The first is
+$\M[h_F](2)=\tfrac18[\CF^3]\M[R_{gq}](2)$, which compares the DIS
+construction with QCD. The second is $\M[b+C+k_b+h_b](2)=0$, which
+combines four separately determined functions. For an incoming photon
+the $\CF^2$ and $\CF n_f$ terms reduce to QCD sum rules, and the test
+is $\M[V_q+V_g](2)=133/72$. Given this relation, the incoming-gluon
+sum follows from the QCD sum rule, since $H_F$ and $H_A$ cancel
+between $P_{\gamma g}$ and $P_{gg}$. It carries no further information.
 \input{matrix}
 The maximum absolute deviation of a numerical column sum at $N=2$
 is $2.592\,10^{-8}$ before rounding. At $N=2,4,6,8$ we compare all
@@ -733,6 +826,10 @@ conclusions of this work.
 \bibitem{dfsr} D.~de Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
 \emph{QED corrections to the Altarelli--Parisi splitting functions},
 \href{https://arxiv.org/abs/1512.00612}{arXiv:1512.00612}.
+\bibitem{dfsrproc} G.~F.~R.~Sborlini, D.~de Florian and G.~Rodrigo,
+\emph{Mixed QCD-QED corrections to DGLAP equations},
+PoS (ICHEP2016) 793,
+\href{https://arxiv.org/abs/1611.04785}{arXiv:1611.04785}.
 \bibitem{ns} S.~Moch, J.~A.~M.~Vermaseren and A.~Vogt,
 \emph{The three-loop splitting functions in QCD. I. The non-singlet case},
 \href{https://arxiv.org/abs/hep-ph/0403192}{hep-ph/0403192}.
@@ -748,6 +845,9 @@ and photon evolution through $\alpha\alpha_s^3$}, companion manuscript.
 \emph{Vector correlator in massless QCD at order $O(\alpha_s^4)$ and
 the QED $\beta$-function at five loop},
 \href{https://arxiv.org/abs/1206.1284}{arXiv:1206.1284}.
+\bibitem{amr} A.~H.~Ajjath, P.~Mukherjee and V.~Ravindran,
+\emph{Infrared structure of $SU(N)\times U(1)$ gauge theory to three loops},
+\href{https://arxiv.org/abs/1912.13386}{arXiv:1912.13386}.
 \bibitem{kira} F.~Lange, J.~Usovitsch and Z.~Wu,
 \emph{Kira 3: integral reduction with efficient seeding and optimized equation selection},
 \href{https://arxiv.org/abs/2505.20197}{arXiv:2505.20197}.
@@ -759,6 +859,14 @@ the QED $\beta$-function at five loop},
 \bibitem{msht} T.~Cridge, L.~A.~Harland-Lang, A.~D.~Martin and R.~S.~Thorne,
 \emph{QED parton distribution functions in the MSHT20 fit},
 \href{https://arxiv.org/abs/2111.05357}{arXiv:2111.05357}.
+\bibitem{mshtqedn3lo} T.~Cridge, L.~A.~Harland-Lang and R.~S.~Thorne,
+\emph{Combining QED and approximate N$^3$LO QCD corrections in a global
+PDF fit: MSHT20qed\_an3lo PDFs},
+SciPost Phys.\ \textbf{17} (2024) 026,
+\href{https://arxiv.org/abs/2312.07665}{arXiv:2312.07665}.
+\bibitem{hoppet} A.~Karlberg, P.~Nason, G.~Salam, G.~Zanderighi and
+F.~Dreyer, \emph{HOPPET v2 release note},
+\href{https://arxiv.org/abs/2510.09310}{arXiv:2510.09310}.
 \bibitem{nnpdf} R.~D.~Ball et al.\ (NNPDF Collaboration),
 \emph{Photons in the proton: implications for the LHC},
 \href{https://arxiv.org/abs/2401.08749}{arXiv:2401.08749}.

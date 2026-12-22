@@ -222,6 +222,16 @@ Compare `moments` with `build/lux-polarized-numeric-b-v1/evaluation.json`.
 
 ## Spin-three operator calculation
 
+Direct four-loop operator calculations test four colour terms of the quark source of
+Pgamma31. Three are tested at N=2 and N=4: C_F T_F² n_f² and C_F² T_F n_f of source A and
+C_F T_F² n_f of source B. The fourth, C_F C_A T_F n_f of source A, is tested at N=2 in
+[photon-cfcanf-spin-two](photon-cfcanf-spin-two/README.md). The spin-two calculations are in [photon-nf2-spin-two](photon-nf2-spin-two/README.md),
+[photon-cf2nf-spin-two](photon-cf2nf-spin-two/README.md) and
+[photon-closed-loop-spin-two](photon-closed-loop-spin-two/README.md). The spin-four
+calculations are in [photon-spin-four](photon-spin-four/README.md); they are compared with
+Pgamma31-N.frm evaluated at N=4. Run `python3 -B <directory>/audit.py` here to repeat each
+renormalization from the FORM logs.
+
 [The direct calculation](spin-three/README.md) provides the independent four-loop
 check in Appendix B. Run `python3 -B spin-three/audit.py` here to reproduce the
 subtraction from FORM logs. The archive includes the graph generator, the

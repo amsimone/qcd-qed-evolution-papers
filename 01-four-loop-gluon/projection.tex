@@ -148,14 +148,16 @@ $m$ & relation & compared with & extent\\
 1 & \eqref{eq:ab-gq}, \eqref{eq:ab-gg}, \eqref{eq:ab-beta} & $P^{(1)}$ \cite{mvv}, $\beta_1$ & $N=2,4,6,8$\\
 2 & \eqref{eq:ab-gq}, \eqref{eq:ab-gg}, \eqref{eq:ab-beta} & $P^{(2)}$ \cite{mvv}, $\beta_2$ & identity in $N$; also exact in $x$\\
 3 & \eqref{eq:ab-gq} & $\gamma_{gq}^{(3)}$ \cite{gq2024,gq2025} & 11 moments\\
-3 & \eqref{eq:ab-gg} & $\gamma_{gg}^{(3)}$ \cite{gg2024,gq2025} & 11 moments, 44 equations, no free parameter\\
+3 & \eqref{eq:ab-gg} & $\gamma_{gg}^{(3)}$ \cite{gg2024,gq2025} & 11 moments, 44 equations; regression\\
 3 & \eqref{eq:ab-gg}, $\zeta$ parts & $\gamma_{gg}^{(3)}\big|_{\zeta_3,\zeta_4,\zeta_5}$ \cite{gg2026} & identity in $N$\\
 3 & \eqref{eq:ab-beta} & $\beta_3$ \cite{vrvl}, $B_4^g$ \cite{mv2026} & exact\\
 \bottomrule
 \end{tabular}
 \caption{Tests of the Abelian-projection relations. ``Identity in $N$'' means exact equality of the all-$N$
 expressions after reduction to a basis of harmonic sums. The $\zeta_3$ reference of Ref.~\cite{gg2026} is itself a
-reconstruction from moments.}
+reconstruction from moments. The eleven $gg$ moments first suggested
+Eq.~\eqref{eq:ab-gg} at $m=3$, so their agreement is a regression test
+of the implementation and no independent confirmation.}
 \label{tab:abelian}
 \end{table}
 
@@ -178,4 +180,6 @@ the rational part, which none of the other tests reaches for $N>22$. The test as
 it cannot detect reciprocity-respecting additions.
 
 The derivation above is what makes Eq.~\eqref{eq:cf3nf} hold for every $N$. The moments and the reciprocity test
-check its implementation and its inputs; they do not replace it.
+check its implementation and its inputs; they do not replace it. The $m=2$ entry of Table~\ref{tab:abelian} is the
+strongest test of the derivation itself. There both relations hold as identities in $N$ and in $x$, with the virtual
+term included, so Steps~1--4 are tested together without fixed-spin input.

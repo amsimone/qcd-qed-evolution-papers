@@ -37,8 +37,13 @@ to deep-inelastic scattering through three loops. We obtain the full
 quark and gluon contributions to photon evolution through
 $\alpha\alpha_s^3$ and the finite conversion to the
 $\overline{\rm MS}$ photon density through $\alpha\alpha_s^2$.
-Both QCD coefficients reproduce all eleven published even moments
-through $N=22$ and the known general-$N$ zeta terms.
+The quark-to-gluon coefficient reproduces all eleven published even
+moments through $N=22$, none of which enters its construction. The
+gluon-gluon relation was first identified from these moments and is
+derived here independently of them. Both coefficients reproduce the
+known general-$N$ zeta terms. Of the sixteen sectors of the four-loop
+photon source, only these two have such an external comparison;
+direct four-loop calculations at fixed spin confirm four more.
 For the helicity-dependent quark-to-gluon kernel we also derive
 the $C_F^4$ coefficient in the M scheme and recover the first moment
 implied by the axial anomaly. A direct four-loop calculation of the
@@ -63,6 +68,8 @@ entries, existing general-$N$ results include the highest powers of
 $n_f$. Approximations to the complete functions use fixed moments
 together with endpoint information
 \cite{lowmom2021,lowmom2023,gq2024,gq2025,status2026}.
+They enter current N$^3$LO evolution codes and estimates of the
+remaining perturbative uncertainty \cite{ctn3lo,hmz}.
 For the quark-to-gluon entry, even moments are known up to $N=22$
 \cite{gq2024,gq2025}. Its $\zeta_5$ and $\zeta_4$ parts are known for
 general $N$ \cite{gq2024,nopi}. The outstanding $\zeta_3$
@@ -81,8 +88,10 @@ independently of their values at fixed spin. The photon row itself
 retains the non-Abelian colour structures discarded in these projections.
 
 The photon density provides a second application. In the MSHT20 and
-NNPDF4.0 QED analyses \cite{msht,nnpdf}, the structure-function
-representation \cite{luxprl,lux} fixes the photon input. The finite
+NNPDF4.0 QED analyses \cite{msht,mshtqedn3lo,nnpdf}, the
+structure-function representation \cite{luxprl,lux} fixes the photon
+input. Reference~\cite{lux} gives the photon row and the conversion
+through orders $\alpha\alpha_s$ and $\alpha^2$. The finite
 conversion at the input scale and the photon source in subsequent
 evolution enter at different powers of $\alpha_s$. We derive both
 from the same upper-virtuality integral and illustrate their distinct
@@ -453,15 +462,16 @@ resummation of off-diagonal splitting functions \cite{llx}.
 \section{The helicity-dependent case}\label{sec:polarized}
 \paragraph{Identity and inputs.}
 Reference~\cite{lux} also expresses the polarized photon PDF
-$f_{\Delta\gamma}$ through the structure function $g_1$, Eqs.~(6.13b)
-and (6.113b) there, with the $\epsilon$-tensor of the photon operator
-taken in four dimensions ('t~Hooft--Veltman). With $g_1$ normalized to
+$f_{\Delta\gamma}$ through the structure function $g_1$, Eqs.~(5.10)
+and (6.2) there (arXiv v2 numbering), with the $\epsilon$-tensor of the
+photon operator taken in four dimensions ('t~Hooft--Veltman). With $g_1$ normalized to
 $e_q^2\Delta q/2$ at Born level, the kernel that multiplies the
 $D$-dimensional $g_1$ per polarized quark density is
 \begin{equation}\label{eq:polkernel}
  \Delta K(z,e)=2-z+\frac{e}{1-e}\,2(1-z),
 \end{equation}
-exact in $e$. Equation~\eqref{eq:master} then applies with the single
+exact in $e$. It agrees with the dimensional representation in Eq.~(5)
+of Ref.~\cite{polarizedlux}. Equation~\eqref{eq:master} then applies with the single
 channel $g_1$ ($B=1$), with $p_I+e\,r_I$ replaced by $\Delta K$, with the
 bare $g_1$ coefficient functions of Ref.~\cite{dis2022} for $T_j$, and
 with $q_r$ the $\CF^{r+1}$ parts of the polarized quark anomalous
@@ -698,7 +708,11 @@ reference singlet and gluon distributions of Eq.~(18) of
 Ref.~\cite{gg2024}. The two \(gg\) fits give different shifts because
 their fitting bases differ. The combined shift of their mean is at
 most \(6.3\%\) of the original A/B half-width on the eleven tested
-points. The half-width can increase or decrease. The test probes the
+points, reached at \(x=3\cdot10^{-4}\). Table~\ref{tab:gg-refit} shows
+six of these points. There the original half-widths are \(26028\),
+\(4238\), \(2046\), \(384.1\), \(8.910\) and \(0.7861\) in the units of
+the table. The file \texttt{refit-shifts.csv} lists all eleven.
+The half-width can increase or decrease. The test probes the
 response to these colour coefficients within the two chosen bases.
 
 \begin{table}[htb]
@@ -742,7 +756,15 @@ charges ceases to be unique. Additional operator information is then
 needed to disentangle the QCD coefficients.
 
 The comparison with fixed moments and endpoint logarithms tests the
-analytic expressions in complementary kinematic regions. For the
+analytic expressions in complementary kinematic regions. These
+comparisons cover the $\CF^3$ quark and $\CF^2T_F$ gluon sectors of the
+four-loop photon source. Direct operator calculations reproduce
+four further sectors of the quark source: three without $C_A$ at $N=2$
+and $N=4$, and the $\CF C_AT_Fn_f$ term at $N=2$. The other ten
+sectors rest on the
+agreement of the pole and derivative constructions, which share the DIS
+inputs, and on the order-$\alpha\alpha_s^2$ controls. Direct
+fixed-spin operator calculations would test them. For the
 reference PDFs the largest absolute effect of the replacement in
 Fig.~\ref{fig:slope} occurs at the smallest $x$ shown, where the two
 diagonal fits respond quite differently. The common shift of the
@@ -763,7 +785,9 @@ photon-initiated processes.
 Quantity & Determining input & Scope of comparison\\ \midrule
 Photon source & Dimensionally continued DIS coefficients and QCD evolution
 & Pole and derivative methods share the DIS inputs. The longitudinal
-sign is checked by a separate Compton calculation.\\[4pt]
+sign is checked by a separate Compton calculation. Direct operator
+calculations test four colour terms at spin two and three of them at
+spin four.\\[4pt]
 Finite conversion & Finite part of the upper integral &
 Moving the boundary tests the separation. Fixed-spin evaluations
 use the same Wilson coefficients.\\[4pt]
@@ -787,6 +811,8 @@ The photon rows are supplied as \texttt{Pgamma21} and \texttt{Pgamma31}
 FORM files, with separate spin-two data for the latter. The gluon
 diagonal is given in \texttt{Pgg3-cf3nf-x.frm} and its Mellin counterpart.
 The $N=2$ photon data are in \texttt{n2-result.json}.
+The direct calculations of Sec.~\ref{sec:row} are in the five
+directories \texttt{anc/photon-*}.
 The gluon replacement fit and fixed-input slope benchmark are supplied
 in \texttt{gg-refit.json}.
 The additional polarized moments at $N=23,25,27$ are collected
@@ -870,9 +896,10 @@ companion manuscript.
 \bibitem{dfsr1} D.~de~Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
 \emph{QED corrections to the Altarelli--Parisi splitting functions},
 \href{https://arxiv.org/abs/1512.00612}{arXiv:1512.00612}.
-\bibitem{dfsr2} D.~de~Florian, G.~F.~R.~Sborlini and G.~Rodrigo,
-\emph{Two-loop QED corrections to the Altarelli--Parisi splitting functions},
-\href{https://arxiv.org/abs/1606.02887}{arXiv:1606.02887}.
+\bibitem{polarizedlux} D.~de~Florian, L.~Palma~Conte and G.~F.~Volonnino,
+\emph{The polarized photon distribution function},
+Eur.\ Phys.\ J.\ C \textbf{84} (2024) 905,
+\href{https://arxiv.org/abs/2406.03414}{arXiv:2406.03414}.
 \bibitem{dis2022} J.~Bl\"umlein, P.~Marquard, C.~Schneider and K.~Sch\"onwald,
 \emph{The massless three-loop Wilson coefficients for the deep-inelastic structure functions $F_2,F_L,xF_3$ and $g_1$},
 \href{https://arxiv.org/abs/2208.14325}{arXiv:2208.14325}.
@@ -903,6 +930,15 @@ companion manuscript.
 \bibitem{status2026} S.~Moch and A.~Vogt,
 \emph{On the status of the 4-loop splitting functions in QCD},
 \href{https://arxiv.org/abs/2609.34837}{arXiv:2609.34837}.
+\bibitem{ctn3lo} M.~Guzzi, Y.~Fu, C.~Hampson, P.~Nadolsky,
+M.~Ponce-Chavez, T.~Sharma, K.~Xie and C.-P.~Yuan,
+\emph{Toward N$^3$LO CT global PDF analyses: the SACOT-$\chi$ scheme in
+DIS and DGLAP evolution at partial N$^3$LO},
+\href{https://arxiv.org/abs/2610.07233}{arXiv:2610.07233}.
+\bibitem{hmz} F.~Hautmann, S.~Moch and O.~Zenaiev,
+\emph{High-precision DGLAP evolution and perturbative systematic
+uncertainties using resummation-scale techniques},
+\href{https://arxiv.org/abs/2612.24866}{arXiv:2612.24866}.
 \bibitem{gg2026} B.~A.~Kniehl, S.~Moch, V.~N.~Velizhanin and A.~Vogt,
 \emph{Four-loop gluon anomalous dimension of general Lorentz spin: transcendental part},
 \href{https://arxiv.org/abs/2604.25833}{arXiv:2604.25833}.
@@ -991,6 +1027,11 @@ general gauge group: transcendental part},
 \bibitem{msht} T.~Cridge, L.~A.~Harland-Lang, A.~D.~Martin and R.~S.~Thorne,
 \emph{QED parton distribution functions in the MSHT20 fit},
 \href{https://arxiv.org/abs/2111.05357}{arXiv:2111.05357}.
+\bibitem{mshtqedn3lo} T.~Cridge, L.~A.~Harland-Lang and R.~S.~Thorne,
+\emph{Combining QED and approximate N$^3$LO QCD corrections in a global
+PDF fit: MSHT20qed\_an3lo PDFs},
+SciPost Phys.\ \textbf{17} (2024) 026,
+\href{https://arxiv.org/abs/2312.07665}{arXiv:2312.07665}.
 \bibitem{nnpdf} R.~D.~Ball et al.\ (NNPDF Collaboration),
 \emph{Photons in the proton: implications for the LHC},
 \href{https://arxiv.org/abs/2401.08749}{arXiv:2401.08749}.

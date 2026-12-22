@@ -3,7 +3,7 @@
     "source_archive": "manuscripts/gluon-b2.tar.gz",
     "archive_sha256": "40d5e1af22fffeab308df597185cbaf0d04e89e6ca27705745c829c55396ca0c",
     "paper_pdf": "manuscripts/gluon-b2/paper.pdf",
-    "pdf_sha256": "dc0967a203a26a3930dba2e5f6d3181eeb534d930888fc55535aeb71aaf295c1",
+    "pdf_sha256": "5b7c88cd5413d435471aecfa81d28c2b0b8c304bf05545d7036eb5a32474acaa",
     "additional_validation_reports": [
       "reports/pgg-cf3nf-v1",
       "reports/pgg-cf3nf-reciprocity-v1",
@@ -14,13 +14,13 @@
     "source_archive": "manuscripts/today/mixed.tar.gz",
     "archive_sha256": "681748d01e9b50661cdbd09519d6069b8bf8fbae642212621c688e8e9b38aca9",
     "paper_pdf": "manuscripts/today/mixed/paper.pdf",
-    "pdf_sha256": "d9ec86dc3d038f69b3a4e1f921f671f202ffe094cc96349346c2969a5ea7f5f4"
+    "pdf_sha256": "e801db60ded063e43aff38c51c59df8105314304a4e3ed364e99a0cbd69e226a"
   },
   "03-polarized-photon-evolution": {
     "source_archive": "manuscripts/polarized.tar.gz",
     "archive_sha256": "42e9cec6d3439b00232c683376535708361490b3a759dc2a3eccc7774c5b98bb",
     "paper_pdf": "manuscripts/polarized/paper.pdf",
-    "pdf_sha256": "e56ab190e03a869ea85ba7af2f17fd713e2b4626d066e581652dfb35f9366684",
+    "pdf_sha256": "5efe272da7f845502fdbd752b50ad4a6d58550bcbc648ec7514a417c74d34c45",
     "additional_gluon_diagonal_material": "reports/lux-polarized-gluon-projection-v1"
   }
 }

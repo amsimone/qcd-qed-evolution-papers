@@ -50,10 +50,15 @@ convert the structure-function integral to a factorized photon density.
 Changing the scale then probes the splitting functions that generate
 this density from polarized quarks and gluons.
 
-The structure-function calculation of Ref.~\cite{polarizedlux} includes
-the leading finite conversion. The mixed two-loop kernels enter the
-coupled QCD and QED evolution studied in Ref.~\cite{mixed}. We extend
-the photon source by two QCD orders. This also probes the treatment
+The polarized kernels of order $\alpha$ were given in
+Ref.~\cite{polqed}. Reference~\cite{lux} notes that polarized
+splitting functions involving the photon follow from its formula for
+the polarized photon density, but does not list them. The
+structure-function calculation of Ref.~\cite{polarizedlux} includes
+the finite conversion through order $\alpha\alpha_s$. The mixed
+two-loop kernels enter the coupled QCD and QED evolution studied in
+Ref.~\cite{mixed}. We extend the photon source by two QCD orders and
+the conversion by one. This also probes the treatment
 of $\gamma_5$ in singlet evolution. At four loops the distinction
 between the scheme of the DIS calculation and the scheme used for
 helicity PDFs affects which quark combinations can be predicted.
@@ -372,10 +377,18 @@ gluon kernel~\cite{mvv} fixes the sign. Keeping $T_F$ explicit, we find
 The factor four converts to the QCD expansion in $\alpha_s/(4\pi)$
 and the subtraction restores the virtual gluon term. The same
 conversion relates the two Mellin transforms for all odd $N\ge3$.
+Reference~\cite{mixed} expands in $\alpha_s/(4\pi)$ and
+$\alpha/(4\pi)$, which gives a relative factor of four.
 With the normalization of
 Eq.~\eqref{eq:normalization}, the sign agrees with the colour
 replacement in the reverse channel of Ref.~\cite{mixed}, Eq.~(21),
 and is opposite to that in Eq.~(24) of the same reference.
+In the two-loop QCD kernel~\cite{vogelsang} this function and the
+virtual term $\delta(1-x)$ share one bracket in the $C_F T_F n_f$
+part of $\Delta P_{gg}^{(1)}$, with a common negative sign.
+Equation~(25) of Ref.~\cite{mixed} has the negative virtual term,
+so the positive sign in its Eq.~(24) does not follow from the
+colour replacement used there.
 
 \begin{table}[htb]
  \centering
@@ -416,6 +429,10 @@ and \(\alpha_s=0.20\), the individual contributions to
 \(\M[\Delta P_{\gamma g}](3)/(\alpha/2\pi)\) are
 \(-1.0234\times10^{-3}\), \(-1.6492\times10^{-4}\) and
 \(+2.2260\times10^{-4}\) in order of increasing QCD power.
+The four-loop term is larger than the three-loop one at this spin
+and has the opposite sign. For $N\ge3$ the non-Abelian colour
+factors of $G^{(3)}$ have no check beyond the agreement of the two
+extractions, which share the DIS input.
 These numbers multiply the same \(\Delta g(3)\) in the photon scale
 derivative and isolate the gluon source at fixed input.
 
@@ -751,9 +768,10 @@ In M the quark flavour differences are also known in both
 representations. They determine the four-loop proton minus neutron
 source under charge symmetry.
 
-The local axial current determines the full first moment even though
-the finite singlet conversion at higher spin remains open. Determining
-that conversion would allow the quark contribution to be combined
+The local axial current determines the full first moment. At higher
+spin the finite singlet conversion is not fixed by the inputs used
+here, and the three-loop evolution cannot select it. Specifying it,
+by an operator calculation or by convention, would allow the quark contribution to be combined
 with the four-loop gluon curve in Fig.~\ref{fig:benchmark} using a
 common M-scheme input. For the highest-$C_F$ quark term a direct
 four-loop calculation in Ref.~\cite{comp} confirms the spin-three
@@ -834,7 +852,10 @@ $27$ & $20.846909$ & $-22.594754$\\
 \end{tabular}
 \caption{Odd moments in the anomalous-dimension convention
 $\Delta\gamma=-\M[\Delta P]$, including the diagonal virtual term.
-The expansion parameter is $\alpha_s/(4\pi)$.}
+The expansion parameter is $\alpha_s/(4\pi)$. The $gq$ column is
+confirmed at $N=3$ by the direct calculation of Ref.~\cite{comp}.
+The $gg$ column is a prediction of Eq.~\eqref{eq:gg-projection}
+without an independent four-loop check.}
 \label{tab:oddmom}
 \end{table}
 The two columns of Table~\ref{tab:oddmom} were evaluated both from the
@@ -952,6 +973,12 @@ L.~Chen and M.~Czakon,
 singlet axial current operator at \(O(\alpha_s^5)\) in QCD},
 Phys.\ Lett.\ B \textbf{832} (2022) 137266,
 \href{https://arxiv.org/abs/2201.01797}{arXiv:2201.01797}.
+\bibitem{polqed}
+D.~de Florian and L.~Palma Conte,
+\emph{QED corrections to parton distributions and Altarelli--Parisi
+splitting functions in the polarized case},
+Eur.\ Phys.\ J.\ C \textbf{83} (2023) 695,
+\href{https://arxiv.org/abs/2305.14144}{arXiv:2305.14144}.
 \bibitem{mixed}
 D.~de Florian and L.~Palma Conte,
 \emph{Analytical solution for QCD \(\otimes\) QED evolution},
@@ -962,6 +989,12 @@ P.~A.~Baikov, K.~G.~Chetyrkin, J.~H.~K\"uhn and J.~Rittinger,
 \emph{Vector correlator in massless QCD at order
 \(O(\alpha_s^4)\) and the QED beta-function at five loop},
 \href{https://arxiv.org/abs/1206.1284}{arXiv:1206.1284}.
+\bibitem{vogelsang}
+W.~Vogelsang,
+\emph{A rederivation of the spin-dependent next-to-leading order
+splitting functions},
+Phys.\ Rev.\ D \textbf{54} (1996) 2023,
+\href{https://arxiv.org/abs/hep-ph/9512218}{hep-ph/9512218}.
 \bibitem{bb10}
 J.~Bl\"umlein and H.~B\"ottcher,
 \emph{QCD analysis of polarized deep inelastic scattering data},

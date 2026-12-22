@@ -23,6 +23,72 @@ of $A$, three of $B$, five of $H$ and two disconnected terms are
 listed at spin two in Table~\ref{tab:spin}. At order $(2,1)$ only
 three terms in $A$, one in $B$ and two in $H$ occur.
 
+Four of the sixteen terms at $(3,1)$ have a direct test that uses no
+structure function. Three involve no gauge self-interaction: the two
+terms of $A$ with fermion loops and no $C_A$, and the $\CF T_F^2n_f$
+term of $B$. We calculated them at $N=2$ and $N=4$ from the matrix element of the photon operator
+between off-shell quark states, with the integrals reduced by
+\textsc{Forcer}~\cite{forcer}. For $A$ the photon operator sits on an
+exchange of the external quark line. The $\CF T_F^2n_f^2$ term has four
+four-loop graphs, in which one gluon carries two fermion loops. The
+$\CF^2T_Fn_f$ term has 72. In 60 a second gluon attaches to the
+external line and one of the two carries a fermion loop. In 12 the
+single gluon carries a two-loop polarization. For $B$ the photon
+operator sits on a closed quark loop joined to the external line by
+two gluons, one of which carries a second fermion loop. This gives six
+graphs. Here the subtraction also involves the gluon operator and the
+pure-singlet quark operator between quark states, and two lower-order
+counterterms with gluon states: the one-loop quark-from-gluon and the
+order-$\alpha\alpha_s$ photon-from-gluon ones. After subtraction of
+the operator mixing and of the coupling and field counterterms, the
+simple poles give the moments in Table~\ref{tab:directrow}.
+\begin{table}[tbp]\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+Term & $N$ & $\displaystyle\int_0^1dx\,x^{N-1}P(x)$\\\midrule
+$A$, $\CF T_F^2n_f^2$ & 2 & $-\frac{2035}{2187}+\frac{128}{81}\zeta_3$\\[2pt]
+ & 4 & $-\frac{473024657}{874800000}+\frac{1727}{2025}\zeta_3$\\[2pt]
+$A$, $\CF^2T_Fn_f$ & 2 & $-\frac{18025}{2916}-\frac{560}{81}\zeta_3+\frac{64}{9}\zeta_4$\\[2pt]
+ & 4 & $-\frac{74878361461}{34992000000}-\frac{53473}{16200}\zeta_3+\frac{241}{60}\zeta_4$\\[2pt]
+$B$, $\CF T_F^2n_f$ & 2 & $-\frac{11503}{6561}+\frac{32}{27}\zeta_3$\\[2pt]
+ & 4 & $-\frac{53173}{324000}+\frac{44}{2025}\zeta_3$\\[2pt]
+$A$, $\CF C_AT_Fn_f$ & 2 & $\frac{8375}{8748}+\frac{1024}{81}\zeta_3-\frac{80}{9}\zeta_4$\\
+\bottomrule\end{tabular}
+\caption{Moments of four colour terms of the photon source at
+$(3,1)$ from direct four-loop operator calculations.}\label{tab:directrow}
+\end{table}
+The values at $N=2$ agree with Table~\ref{tab:spin}. Those at $N=4$
+agree with the general-$N$ expressions of the ancillary file
+\texttt{Pgamma31-N.frm}, which hold for even $N\geq4$. Controls
+precede each comparison. The same graphs with the quark operator
+reproduce published three-loop QCD anomalous dimensions at the same
+$N$ \cite{ns3,mvv}: the non-singlet one in the corresponding colour
+factor for $A$, and the pure-singlet $\CF T_F^2n_f^2$ one for $B$. All
+higher poles of the four-loop counterterms take the values fixed by
+the lower orders. $\zeta_2$ cancels in every simple pole, while
+$\zeta_4$ remains where the table shows it. 
+
+The fourth term is $\CF C_AT_Fn_f$ of $A$, calculated at $N=2$ in
+Landau gauge. Besides the 60 graphs with two gluons on the external
+line, which now enter with the colour weight of the crossed
+attachments, it needs 24 graphs with a three-gluon vertex and a
+fermion loop on one of its legs, 16 with a fermion triangle joined to
+the line by three gluons, the gluon with one fermion loop and one
+gauge or ghost loop, and the $C_AT_F$ part of the two-loop
+polarization. The two orientations of a triangle give opposite
+integrals, so only the antisymmetric colour structure survives. The
+result is the last line of Table~\ref{tab:directrow} and agrees with
+Table~\ref{tab:spin}. The controls are those above, here with the
+published $\CF C_AT_Fn_f$ non-singlet moment, and in addition the
+transversality of the two-loop polarization in both colour factors.
+
+The results of the structure-function route were known before these
+calculations, and nothing was adjusted to them. The ten remaining
+sectors have neither a direct test nor a published comparison: the
+$\CF^2C_A$ and $\CF C_A^2$ terms of $A$, the $\CF^2T_F$ and
+$\CF C_AT_F$ terms of $B$, four of the five terms of $H$, and $D_q$
+and $D_g$. The files are in the five directories
+\texttt{anc/photon-*}.
+
 \subsection{Finite conversion and scale derivative}
 Let $f$ denote the QCD parton column, $df/dt=\sum_{j\geq0}\as^{j+1}P_j f$
 in Mellin space. Write the finite conversion as
