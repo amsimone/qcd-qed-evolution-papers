@@ -1,6 +1,6 @@
 # QCD–QED evolution papers
 
-Manuscripts and ancillary results by Simone Amoroso, Technology Innovation Institute, Abu Dhabi, United Arab Emirates.
+Manuscripts and ancillary results by Simone Amoroso, Technology Innovation Institute and InnoviumAI, Abu Dhabi, United Arab Emirates.
 
 | Paper | PDF | Source and ancillary material |
 | --- | --- | --- |
