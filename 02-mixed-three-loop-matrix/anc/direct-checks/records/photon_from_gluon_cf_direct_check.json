@@ -1,0 +1,344 @@
+{
+  "status": "fresh_CF_photon_from_gluon_N2_computed",
+  "full_matrix_complete": false,
+  "full_photon_from_gluon_N2_complete": false,
+  "N": 2,
+  "sector": "CF TF sum_i Qi^2 P_gamma,g^(2,1)",
+  "couplings": "alpha_s/(2*pi), alpha/(2*pi)",
+  "P_moment_2pi": "-1199/486 + 8*zeta(3)/3",
+  "bare_CF": "-16*pi**4/27 - 12832*zeta(3)/405 - 16*pi**2/81 + 162172/1215 - 320*zeta(3)/(9*ep) + 32*pi**2/(81*ep) + 9268/(729*ep) + 64/(81*ep**2) - 128/(81*ep**3)",
+  "unsubtracted_partial_CA": "-372911/2430 + 98*pi**2/81 + 16*pi**4/45 + 20048*zeta(3)/405 - 21119/(729*ep) + 8*pi**2/(81*ep) + 64*zeta(3)/(3*ep) - 392/(81*ep**2) - 32/(81*ep**3)",
+  "Z21": "-64*zeta(3)/(9*ep) + 4796/(729*ep) + 16/(27*ep**2) + 128/(81*ep**3)",
+  "higher_pole_residuals": [
+    "0",
+    "0"
+  ],
+  "higher_pole_predictions": {
+    "double": "16/27",
+    "triple": "128/81"
+  },
+  "lower_order_gamma_4pi": {
+    "qg1_TF": "-4/3",
+    "qg2_CF_TF": "-148/27",
+    "photon_quark_one_loop": "-8/3",
+    "photon_quark_two_loop": "112/27"
+  },
+  "contribution_count": 30,
+  "colour_rows": [
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-00.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-01.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-02.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-03.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-04.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-05.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-06.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-07.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-08.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-09.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-10.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-11.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-12.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-13.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-14.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-15.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-16.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-17.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-18.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-19.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-20.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-21.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "-1/2"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-22.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-23.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-24.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-25.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-26.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-27.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-28.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    },
+    {
+      "checkpoint": "runs/photon-from-gluon-N2-v1/exchange-29.json",
+      "colour_weights": {
+        "CF": "1",
+        "CA": "0"
+      }
+    }
+  ],
+  "scope": "The CF sector has no adjoint vertices. The stored CA exchange sum is incomplete: cubic and dressed adjoint graphs plus lower-order CA operator counterterms are still needed.",
+  "input_sha256": {
+    "scripts/run_photon_from_gluon_cf.py": "4bf99c752f2f9ff457e2d06de364ceccd9327154bbe82b3391d25ea571dec12d",
+    "src/photon_from_gluon.py": "c0c1ac972aa062fe8dd21a9a6cec9bcb7a920ba58c485d639615c4a8e5bc8797",
+    "src/photon_matter_moments.py": "98273f8b84da094e13dbb6f4e3270b3897dead5ead82b1e26f40b36e8cd06c0d",
+    "src/closed_quark_operator.py": "e2ac5735544625e27e1e5bb6743896fd9da5c3c7563ab45e8e9529cfc9969467",
+    "src/marked_photon_operator.py": "3a8af1cda4a8edb465303c013ca1e86aefaf97592e8d8deaa63409f39c035cd3",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/extended_colour.py": "61f1b282e40d2c4b9f71f43444ef6253fe95e5e546fec8e10f6ec8ba09e13f15",
+    "src/colour_audit.py": "49d0f5e00ce3fc1609af13c84c09c30ba4282b0bf079fa3152a4782772b908ba",
+    "results/closed_quark_seed_check.json": "880f1aa1f9740ce652868eb525079cd8b35159ad8ff7b9faf05f4ed885c5219f",
+    "results/marked_photon_direct_check.json": "e951df0dfc952833edb718af9e5ee63d07232d3fdd2d33600dcb24238454e894",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed",
+    "runs/photon-from-gluon-N2-v1/exchange-00.json": "623ee1636b2d4d45971c73053e3b9b243a60e25ca8592dfdf8d207c29ac482fe",
+    "runs/photon-from-gluon-N2-v1/exchange-01.json": "55c052f31ad913f09744c5f6261d8b8a45b2336fdaf85ddd77f0afb6c63b8778",
+    "runs/photon-from-gluon-N2-v1/exchange-02.json": "4d88f5b74ba118a7de61c92f43d820727161e1921099a351667f537c4275b65c",
+    "runs/photon-from-gluon-N2-v1/exchange-03.json": "2c8dca202e919e68cdfb3a255287d29ec0aac0594ca710b84b0ffdeac926199f",
+    "runs/photon-from-gluon-N2-v1/exchange-04.json": "ba7397ae7f202fd400bf04d977bb79e1157460f2391de09328db51cdb170a161",
+    "runs/photon-from-gluon-N2-v1/exchange-05.json": "c655855cf333878e9f1ffc4c881377a2a4063c4766207591319dbb9ca390b36c",
+    "runs/photon-from-gluon-N2-v1/exchange-06.json": "764fc35b09550977146d714fc7a8cf923b24c4c0295421aa6823776621bb1443",
+    "runs/photon-from-gluon-N2-v1/exchange-07.json": "460ef429a7da192e9b7fb6f2341734dcbfc4ddece0717e99c3672226e0af6519",
+    "runs/photon-from-gluon-N2-v1/exchange-08.json": "6c67f3c5a2338c32862613bc05c6d1ef400a7f4f426597565d0edce06bbf247b",
+    "runs/photon-from-gluon-N2-v1/exchange-09.json": "152f788f2eaa4239cd843435204de75bdf6841c25d951b9e2b2259476781ff9b",
+    "runs/photon-from-gluon-N2-v1/exchange-10.json": "b6698b354954163593730abbdbaecd48141dfd9beec0cf578f6f58a700021835",
+    "runs/photon-from-gluon-N2-v1/exchange-11.json": "439e81fbf896ad732fc433fe9255b3224fd1bcefe36104304986207a77f5d97d",
+    "runs/photon-from-gluon-N2-v1/exchange-12.json": "6c7f738bb1688b63d54517ccd51c4a1a123de28c197a57bfd55102c187091387",
+    "runs/photon-from-gluon-N2-v1/exchange-13.json": "8f8d7a057c5778c7605bdce955a79781d39a5a3512162590566bfb6bc04c7dbe",
+    "runs/photon-from-gluon-N2-v1/exchange-14.json": "c89fcd93e74504b4753b02c7be7b43905223ce29b597f3bc385481f930190fb6",
+    "runs/photon-from-gluon-N2-v1/exchange-15.json": "3039fad071323dca31d44cbecc8457e7d87f4bdc9998dc710ff5630d7692b1f0",
+    "runs/photon-from-gluon-N2-v1/exchange-16.json": "7c43b93618c2c255511caf90bf16bf7f78b719fd4f5bb62af7a6bd2366528b2d",
+    "runs/photon-from-gluon-N2-v1/exchange-17.json": "90674519da6735ca5f0b4bdb2f3dfcf17eeab81b1a8283c1fd19514916d8e9bb",
+    "runs/photon-from-gluon-N2-v1/exchange-18.json": "16cbb29748f136ae6e229bf4cbd7ecd3f1fc599bc56c8e2c2be8bfbf555795ec",
+    "runs/photon-from-gluon-N2-v1/exchange-19.json": "f12f2078e8dfb88cca7968c25ad67919ae3cd128f2d3b3a4d4ea3af0a5d5171a",
+    "runs/photon-from-gluon-N2-v1/exchange-20.json": "2c2be39c7db47c18839c3050322a1af4800918ab8813b2a9b7fec104459748b0",
+    "runs/photon-from-gluon-N2-v1/exchange-21.json": "b269b9a283d50bf631702e1929ca26827d03074b6e685a56238f8ee2152d5659",
+    "runs/photon-from-gluon-N2-v1/exchange-22.json": "895d5700f6ab0160d8624b845fb503ea059ceb0c9ebbe570db5991f2593662c4",
+    "runs/photon-from-gluon-N2-v1/exchange-23.json": "6cc4a9ea129f9eb846ca24eac88f98ec38c9c0086b45d97d47b6d26d69477e44",
+    "runs/photon-from-gluon-N2-v1/exchange-24.json": "c3d75ebde5e2cbd1a7158043a7f9c90c041517f21dfac0cbae3dac8958bd20c1",
+    "runs/photon-from-gluon-N2-v1/exchange-25.json": "05428074eb6faee21ae08f0af204e73f3912f0fbd64d3f3e40a50046647eb394",
+    "runs/photon-from-gluon-N2-v1/exchange-26.json": "54fbf92d22b26182cf1b8b370392f1f8b1056ee96cd8eb3a94aeed64ef68a40e",
+    "runs/photon-from-gluon-N2-v1/exchange-27.json": "505e7f36f7bfe338b756482b4bf0bd302aabcdb0b2de0eacf7e9909e67cd1b99",
+    "runs/photon-from-gluon-N2-v1/exchange-28.json": "86e74b2eb23fde19c95694a5f2216a2bacc54600b01eca1ef81eb7bf76b42866",
+    "runs/photon-from-gluon-N2-v1/exchange-29.json": "5a1d309cf211464aca24b68278b01297afd2c570609ee846cba80f9bbedd7af9",
+    "runs/photon-from-gluon-N2-v1/exchange-00-reduce.frm": "38aa868e2d37e32fd4f87a62b2640ea986a048aff5dc9ebab7625aaedd25541d",
+    "runs/photon-from-gluon-N2-v1/exchange-01-reduce.frm": "53a5decd43f3212f920f5222fbca3e810b3070115a1aa671ae17cdd2e43a5195",
+    "runs/photon-from-gluon-N2-v1/exchange-02-reduce.frm": "8042e4e9f39c63af191d1af6e5c0ca57bf061fd1232ba2a4b8df3e35835593b9",
+    "runs/photon-from-gluon-N2-v1/exchange-03-reduce.frm": "829ceab886563acfd079e269cd230aa1029ab92fcab82e7ae6d8099c49eca4a0",
+    "runs/photon-from-gluon-N2-v1/exchange-04-reduce.frm": "65d684a22ae83834f36eb5d9913b4d9ebff609a1997d8d9c99c42e13cb9d2d33",
+    "runs/photon-from-gluon-N2-v1/exchange-05-reduce.frm": "09641e68058bc8df127f5a721c0bc4df4a975cf2f807d7da6c9ba2c86017d92e",
+    "runs/photon-from-gluon-N2-v1/exchange-06-reduce.frm": "b9b3ebcee79e5174e5869077607efd126965721cb0e8b7639445b96119ac3e45",
+    "runs/photon-from-gluon-N2-v1/exchange-07-reduce.frm": "95cc281a4bac7814a8724034656fd3d415d3670018cbdfcd89c5f343f9ee6105",
+    "runs/photon-from-gluon-N2-v1/exchange-08-reduce.frm": "fa0fe3d23c84b514d8e6490aad063780cb5e5114cdc2cb556eda7ecbfe533a3d",
+    "runs/photon-from-gluon-N2-v1/exchange-09-reduce.frm": "1d1d8fb3dc97825a8c26c364730a14afdf35f5dda19c59772dcf4406849ed495",
+    "runs/photon-from-gluon-N2-v1/exchange-10-reduce.frm": "0d77fb294694303bb26f9460bb39556c8921433e0fa5d2db0af3a67bd43b78c8",
+    "runs/photon-from-gluon-N2-v1/exchange-11-reduce.frm": "74618ae5941bc71cc20e4bb8db6bbabf104dafd3f7684a1a08e2faf1b26f1861",
+    "runs/photon-from-gluon-N2-v1/exchange-12-reduce.frm": "ffdeebd6878059fd4e9e5d960263529015b2600c58ee0edb024ae498399e10ce",
+    "runs/photon-from-gluon-N2-v1/exchange-13-reduce.frm": "8a7cb8fb11547cc95b720d6f7a62931947a897ae6f52a1ecf3ea286cb59d6c94",
+    "runs/photon-from-gluon-N2-v1/exchange-14-reduce.frm": "f9f4f4cea3af2c8afa4f834536911bf8304d6a1bbc73e679a25254a3dce6f507",
+    "runs/photon-from-gluon-N2-v1/exchange-15-reduce.frm": "46cb6a1b331b25f6484ca5c5d676d43470e90168f1edbb2c743571677a6ffd06",
+    "runs/photon-from-gluon-N2-v1/exchange-16-reduce.frm": "fd79e0c486ebc53d399ceca71a4b0f4598c9431649fa22cf3fd487931fc3c014",
+    "runs/photon-from-gluon-N2-v1/exchange-17-reduce.frm": "53c722e5fa3e986f1cced40e6c56b43d9ae224f70221bbdbaafdeb9c86fac751",
+    "runs/photon-from-gluon-N2-v1/exchange-18-reduce.frm": "d1eb15674ef81d88df81bd56129e722886b05d8f73854370a971f71a9d3dae3c",
+    "runs/photon-from-gluon-N2-v1/exchange-19-reduce.frm": "1a8abc675aea6b839200f3fdb48fd1818e66cf28305d25f58152c962c77e205a",
+    "runs/photon-from-gluon-N2-v1/exchange-20-reduce.frm": "acdd9df1a5fed2c2c3f528aa1ceda635f4c91c4e41f8b27adef60146f1534ab7",
+    "runs/photon-from-gluon-N2-v1/exchange-21-reduce.frm": "f361390054d4bfc80ecd31c89e9978981d56008422a6b89ecbb99ba5c1f592e6",
+    "runs/photon-from-gluon-N2-v1/exchange-22-reduce.frm": "dec53832fdd33d3a9a23f47c7419e4f0e2792a78bb9facfc5b746f2dd10f921b",
+    "runs/photon-from-gluon-N2-v1/exchange-23-reduce.frm": "7120bb4814d1eb7e3151774f746347ed993ec6fa23433afba654a37f1e166577",
+    "runs/photon-from-gluon-N2-v1/exchange-24-reduce.frm": "8bd5f418644ffb8abcf931434d499ea3ef1a34419d82425b460cbd0caf31042b",
+    "runs/photon-from-gluon-N2-v1/exchange-25-reduce.frm": "b84a3a5c7cff01b0ba7f80b27ec9bb932da5def0390b42d1fb9579b1a76e84f0",
+    "runs/photon-from-gluon-N2-v1/exchange-26-reduce.frm": "751d6d3c9ba10e52a917df607c35b141a3d8ef51cd45dc3a1d85769b970a4667",
+    "runs/photon-from-gluon-N2-v1/exchange-27-reduce.frm": "f9aff647b50c89c41e58f3aaaed7b06c1370cc28cf0dac160d0b142920e75377",
+    "runs/photon-from-gluon-N2-v1/exchange-28-reduce.frm": "dbd8ac3a2742fc563740b52257ac011724b6a9d375252a2e5368fba346052a5b",
+    "runs/photon-from-gluon-N2-v1/exchange-29-reduce.frm": "ea2d75921b5e1fd4db61887f7f52f3116a0e0a9782d421ad2b73945d52ec03fc",
+    "runs/photon-from-gluon-N2-v1/exchange-00-reduce.log": "3cc7e74572235ee238f143d67d98e2377646e318bf94ad86f7e03a06deebf206",
+    "runs/photon-from-gluon-N2-v1/exchange-01-reduce.log": "165c0036a56f10c4712de79b3c933d534a6cbc8ba4073b2865c07783e81d9abf",
+    "runs/photon-from-gluon-N2-v1/exchange-02-reduce.log": "3caed85f1dccb08543813e9a08355b1a304e1f8213233e2d7a9137409247dd53",
+    "runs/photon-from-gluon-N2-v1/exchange-03-reduce.log": "8e1ce23f437b3a219035aaeba6e61cdc19fdeb560d1ae13bf5adc465beee7819",
+    "runs/photon-from-gluon-N2-v1/exchange-04-reduce.log": "077bfb2d914dc8225edc6cf1d7132ff3e2abc5d3b8bc71d79ecf41233c8d01bd",
+    "runs/photon-from-gluon-N2-v1/exchange-05-reduce.log": "f82c5c5df6058c95ee138407521dd0ec7f323614ab0fba198cd4b9b16dd973f8",
+    "runs/photon-from-gluon-N2-v1/exchange-06-reduce.log": "6e00e1fbeaffc9f3fd6e7900969f3090adcf6fb81d0a6eba574ec6df00ad8ad2",
+    "runs/photon-from-gluon-N2-v1/exchange-07-reduce.log": "1580a381b8383249f84a093dff5569f6f3370bf9eadb90d601a9f18aeb42aba0",
+    "runs/photon-from-gluon-N2-v1/exchange-08-reduce.log": "359bf04c5af9cf7a620beb5810345476b6a959acb621a8c36dd0d12ee8097d6c",
+    "runs/photon-from-gluon-N2-v1/exchange-09-reduce.log": "a059f6b4e0e2c3e1effba6c32253993e0c96105e1f68232d595fe7ae152f20e3",
+    "runs/photon-from-gluon-N2-v1/exchange-10-reduce.log": "52f1ef5af0d504fa97dfd19471d7c69632d22a616e550ca5e632dc32f47f6994",
+    "runs/photon-from-gluon-N2-v1/exchange-11-reduce.log": "2fd7fe1b7531d35d4295802911ac66ef37963534918a35647e1305cc4752c28d",
+    "runs/photon-from-gluon-N2-v1/exchange-12-reduce.log": "b10da9479d57fce693ffd92c3e97f1e22b2f683bf9aefc4bf2d9b37ef1bfd094",
+    "runs/photon-from-gluon-N2-v1/exchange-13-reduce.log": "f0ab960035e4af6325495f3ff28ce2c56803e88dec60cbccd3c1dec150a32b2e",
+    "runs/photon-from-gluon-N2-v1/exchange-14-reduce.log": "5409acfc5f7dd6bc25f92b3714274b93dafccfc25f950e3178668d86291c9845",
+    "runs/photon-from-gluon-N2-v1/exchange-15-reduce.log": "d785f6776588f0607cd856047b3900ca641f64c6cee86857f968cdbd46043384",
+    "runs/photon-from-gluon-N2-v1/exchange-16-reduce.log": "6442e41d2f398921800298f947c6342370d216229b2422a2c569130bea843ab8",
+    "runs/photon-from-gluon-N2-v1/exchange-17-reduce.log": "f36251637b5e822ed8db15a56606bf7774e896ab421836371f144e95859bad85",
+    "runs/photon-from-gluon-N2-v1/exchange-18-reduce.log": "642dcd61ec5913032425c40210de8218e19b3da13178fd9da6692ee3db271c4b",
+    "runs/photon-from-gluon-N2-v1/exchange-19-reduce.log": "d88ed7cc5ff86febb78c5f9feae2b82f3f44dbdd4618ded5a613522a44123211",
+    "runs/photon-from-gluon-N2-v1/exchange-20-reduce.log": "af93b6d1a6edadae6ad0e29c763c16df81bc7f8124ef7ebed7e217841c92efcf",
+    "runs/photon-from-gluon-N2-v1/exchange-21-reduce.log": "a62467cdb12c2a7db38a6fd98639d3156f4d304e1f7849b2617c3bb59e526153",
+    "runs/photon-from-gluon-N2-v1/exchange-22-reduce.log": "3610725c0f79f885fbf0dc64763aa8762fc8cd47aee228c003b6d4b1446cdcdd",
+    "runs/photon-from-gluon-N2-v1/exchange-23-reduce.log": "2822238d4507e2956472ea8373618656e71c2737cb3c4306c19d40c92b5bd061",
+    "runs/photon-from-gluon-N2-v1/exchange-24-reduce.log": "cf7df6f5c934ff2a95f322250e60cd2a732195c496383175064cc3bb61b7af53",
+    "runs/photon-from-gluon-N2-v1/exchange-25-reduce.log": "ef8072513f9182f4e75c5be4733833f3d11fb8fecdb582b4fc20216ea0ab0a8e",
+    "runs/photon-from-gluon-N2-v1/exchange-26-reduce.log": "d6212a3b0e36cf456c64baac3fbb650c31bb6f35462c2fb93f360477557cd841",
+    "runs/photon-from-gluon-N2-v1/exchange-27-reduce.log": "134f2069a61cbb961fedab512d097c1c8b605e4d0cef7b8125a4bd8aa373710d",
+    "runs/photon-from-gluon-N2-v1/exchange-28-reduce.log": "ff343238b1721023403d422c0a7c10bb0a31392c544f6225a6137f4f6478a6d5",
+    "runs/photon-from-gluon-N2-v1/exchange-29-reduce.log": "08dc13519d8045bf0d02c585c6fc44076c6776ecaaa96e730de92432dac65743"
+  }
+}

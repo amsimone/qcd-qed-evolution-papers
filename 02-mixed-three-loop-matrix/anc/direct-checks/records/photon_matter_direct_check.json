@@ -1,0 +1,52 @@
+{
+  "status": "fresh_N2_photon_matter_moments_computed",
+  "full_matrix_complete": false,
+  "direct_three_loop_integrands": true,
+  "couplings": "alpha_s/(2*pi), alpha/(2*pi)",
+  "photon_from_gluon_control_Z11": "20/(27*ep) + 16/(9*ep**2)",
+  "external_nf": {
+    "sector": "CF TF nf Qj^2 P_gamma,qj^(2,1)",
+    "bare": "-10112*zeta(3)/81 - 950*pi**2/243 - 16*pi**4/45 + 765223/2187 - 64*zeta(3)/(3*ep) - 64*pi**2/(81*ep) + 59102/(729*ep) + 3800/(243*ep**2) + 256/(81*ep**3)",
+    "Z21": "1756/(729*ep) + 736/(243*ep**2) - 256/(81*ep**3)",
+    "P_moment_2pi": "-439/486",
+    "higher_pole_residuals": [
+      "0",
+      "0"
+    ],
+    "graph_count": 4
+  },
+  "internal_charge_trace": {
+    "sector": "CF TF sum_i Qi^2 P_gamma,qj^(2,1)",
+    "bare": "-3136*zeta(3)/81 - 128*pi**2/81 + 37774/243 - 32*pi**2/(81*ep) + 27632/(729*ep) + 512/(81*ep**2) + 128/(81*ep**3)",
+    "Z21": "1432/(729*ep) - 128/(81*ep**3)",
+    "P_moment_2pi": "-179/243",
+    "higher_pole_residuals": [
+      "0",
+      "0"
+    ],
+    "graph_count": 3
+  },
+  "scope": "N=2 two matter-charge sectors, including a fresh lower-order gauge-operator control. The quenched CF CA sector and general-N radiation functions are separate.",
+  "input_sha256": {
+    "scripts/run_photon_matter_moments.py": "1a450cf274d972dcd531b82776ffdc38becd5a13b0b840dc4b801ef3d1b34cd5",
+    "src/photon_matter_moments.py": "98273f8b84da094e13dbb6f4e3270b3897dead5ead82b1e26f40b36e8cd06c0d",
+    "src/marked_photon_operator.py": "3a8af1cda4a8edb465303c013ca1e86aefaf97592e8d8deaa63409f39c035cd3",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/closed_quark_operator.py": "e2ac5735544625e27e1e5bb6743896fd9da5c3c7563ab45e8e9529cfc9969467",
+    "src/pure_singlet_insertion.py": "92f1e58c781378ae467d01f6dc155c161efc3367e1efc6ee3f834862844061cf",
+    "results/closed_quark_seed_check.json": "880f1aa1f9740ce652868eb525079cd8b35159ad8ff7b9faf05f4ed885c5219f",
+    "runs/external-photon-N2-direct-v1/E1-B0-sum.json": "0871207e052f51559431e7b27c8105d58cdf791f27b6e4a79819cde56511420f",
+    "runs/external-photon-N2-direct-v1/E1-B1-sum.json": "e577f2dae4105e83c1e9d664572fbbaf30b4790048f198143d65d206585e4b6e",
+    "runs/marked-photon-N2-v2/L1-00.json": "244b43697bf8a96400072ac2c6cd9f296e976180efea94542aea4e030cf2416f",
+    "runs/marked-photon-N2-v2/L2-00.json": "a062124720051c874bec0334cdb7ba673b26442a37ef6416fa168dbd058589b8",
+    "runs/marked-photon-N2-v2/L2-01.json": "7290cd720d9681f6266b45c9ef1c8c1c72bb8b5ae018bd160bdfa335f7c91e90",
+    "runs/marked-photon-N2-v2/L2-02.json": "7e3b00e647532a987e8d4c091d020cdbf47cbe4f54b596fc91b7c6d5e0918b12",
+    "runs/marked-photon-N2-v2/L2-03.json": "fff52fbcef6f65bfbd451f4bbdb9114900eca3c04a74066cb785a75d0e99617a",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed"
+  },
+  "native_packages": {
+    "FORM": "site-packages/pySecDecContrib/bin/form",
+    "FORCER": "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24"
+  }
+}

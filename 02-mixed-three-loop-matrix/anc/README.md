@@ -9,8 +9,11 @@ The coefficient multiplies (αₛ/2π)²(α/2π). All kernel moments are Mellin[
 * The validation JSON contains the unrounded numerical checks of the five-flavour matrix. The flavour order in the even sector is u,d,s,c,b,g,photon.
 * Running python3 coefficients.py from this directory with SymPy installed regenerates the analytic appendix as coefficients.tex. The exact expressions are checked before output.
 * The [numerical evaluator](evaluator/README.md) computes the full matrix with the documented structural inputs. It includes the verified runtime data, a usage example, and a check of four Mellin moments, valence, momentum and three convolution cases.
+* [direct-checks](direct-checks/README.md) holds the result files of the direct fixed-spin operator calculations quoted in the paper. Run `python3 -B direct-checks/audit.py` to compare their 27 moments with the kernels of the evaluator. It needs the same Python packages as the evaluator.
 
-These data supplement the relations in the paper. A general PDF evolution solver and the individual integral reductions are outside this release.
+These data supplement the relations in the paper. A general PDF evolution solver is outside this release. So are the integral reductions themselves: the direct calculations are represented by their result files, without FORM inputs or logs.
+
+The paper also states that the photon source reproduces the finite conversion of Eq. (7.14) of arXiv:1708.01256 and the kernel of Eq. (30) of arXiv:1512.00612 at N = 2, 4 and 6. Both statements are checked by `scripts/input_checks.py` in the [ancillary files of the companion paper](../../01-four-loop-gluon/anc/README.md) on the four-loop gluon splitting functions, which hold the published inputs they need.
 
 ## Coupled evolution
 

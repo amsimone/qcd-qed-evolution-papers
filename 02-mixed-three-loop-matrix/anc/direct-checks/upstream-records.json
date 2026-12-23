@@ -1,0 +1,62 @@
+{
+  "records/alln_operator_check.json": {
+    "absolute_path_prefixes_rewritten": 0,
+    "original_sha256": "2fee44a186d222f7bc0af50c8cb78c80700655c021f4497de8b0020687aa3708"
+  },
+  "records/even_sea_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "73e3ab142d7a57f8b1d83b3eae30b40b0399a5a1a5d60155ab652910e9477331"
+  },
+  "records/external_photon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 10,
+    "original_sha256": "7699067e65e1d1df0137edb4f1a668ba286f92193bd5b99a3d32468a5557cb01"
+  },
+  "records/marked_photon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 4,
+    "original_sha256": "e951df0dfc952833edb718af9e5ee63d07232d3fdd2d33600dcb24238454e894"
+  },
+  "records/nonabelian_photon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 4,
+    "original_sha256": "86e1ce432f824782ffd04f0d3762dcd36d1a815b34055015f3c7acad1b0a14b2"
+  },
+  "records/nonabelian_photon_gluon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "f548627f3507348bcc4f034f9bb098dbb9af57dc11d35ef38719f523eb515f46"
+  },
+  "records/odd_sea_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "c2bc6a8e93c4567d7aa5215b6785f4f4c358f7a8c3aa225555670ad0c6b12726"
+  },
+  "records/photon_from_gluon_cf_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "858e5150abba61cefc0e5874282789e24e15bbdcd091aee3ac2a28b243fe0972"
+  },
+  "records/photon_matter_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 4,
+    "original_sha256": "9cbcf14ab77348ce4d045ff8cc770e708f145271cdd41e83a34a065ac88b1dfa"
+  },
+  "records/spin4_even_sea_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "95188c92fab153cfa95a08a47a6d4433c5cc90271cc455dafc3e5b960a8049b5"
+  },
+  "records/spin4_external_photon_matter_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "8a8bc8a2b71a6c10d7d33214ddd25e9788c030a2fe259f10fa459cab0fe1a0bf"
+  },
+  "records/spin4_highest_cf_photon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "6bc6da5f0f9aa8e68779db1ad859e2e0025cc3f9c8a8bd8a59af0c716998edf0"
+  },
+  "records/spin4_nonabelian_photon_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "2c59d027d2313af1f5d8f3e911a1255c65f90b96277fe1330a4ff70efae5ec22"
+  },
+  "records/spin4_photon_gluon_block_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "ca7f3e3277a811ca1d8f4f7ce18bc0c3957ccf6f9ed694bde7b8c0d9a58bb479"
+  },
+  "records/spin4_photon_matter_direct_check.json": {
+    "absolute_path_prefixes_rewritten": 2,
+    "original_sha256": "b8ff328680fa436c2bb24c9f4fd79392139f32a0ba00cb667354c7d43ee4d5ae"
+  }
+}

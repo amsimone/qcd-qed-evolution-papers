@@ -5,7 +5,11 @@ and mpmath installed. The requirements file lists the dependency versions.
 
     python3 check.py
 
-The check replays four even moments, the first valence moment, and the
+The check first repeats the exact reduction of the internal-charge term
+and compares its analogue for the quark mass operator with the published
+coefficient of \(C_F T_F \sum_q e_q^2\) in Eq. (D.1) of arXiv:1912.13386v4.
+The arXiv HTML tags that equation (53), the label used in the source file.
+It then replays four even moments, the first valence moment, and the
 three convolution controls. The archive includes the inputs to the
 numerical evaluator. No network request, FORM run or integral reduction is
 needed to use it.

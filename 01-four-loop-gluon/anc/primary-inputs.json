@@ -21,6 +21,13 @@
     }
   },
   {
+    "url": "https://arxiv.org/src/hep-ph/0404111v1",
+    "destination_prefix": "external/arxiv-hep-ph-0404111v1",
+    "files": {
+      "external/arxiv-hep-ph-0404111v1/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe"
+    }
+  },
+  {
     "url": "https://arxiv.org/src/hep-ph/0504242v1",
     "destination_prefix": "external/arxiv-hep-ph-0504242v1",
     "files": {

@@ -1,0 +1,59 @@
+{
+  "status": "fresh_photon_from_quark_highest_CF_N2_agrees",
+  "direct_mixed_gauge_operator_integration": true,
+  "full_matrix_complete": false,
+  "sector": "CF^2 Qi^2 P_gamma_q^(2,1), spin N=2",
+  "bare_OME": {
+    "one_loop": "-47*pi**4*ep**3/540 - 154*ep**3*zeta(3)/27 - 67*pi**2*ep**3/162 + 4856*ep**3/243 - 56*ep**2*zeta(3)/9 - 11*pi**2*ep**2/54 + 808*ep**2/81 - 2*pi**2*ep/9 + 134*ep/27 + 22/9 + 8/(3*ep)",
+    "two_loop": "-54677*ep/486 + 152*pi**2*ep/81 + 4*pi**4*ep/15 + 1096*ep*zeta(3)/27 - 3119/81 + 16*pi**2/27 + 16*zeta(3) - 304/(27*ep) - 32/(9*ep**2)",
+    "three_loop": "-320*zeta(5)/3 - 71*pi**2/18 - 16*pi**4/135 + 844*zeta(3)/81 + 540851/2916 - 64*zeta(3)/(9*ep) - 64*pi**2/(81*ep) + 91889/(1458*ep) + 142/(9*ep**2) + 256/(81*ep**3)"
+  },
+  "operator_counterterms": {
+    "Z1": "-8/(3*ep)",
+    "Z11": "56/(27*ep) - 32/(9*ep**2)",
+    "Z21": "-128*zeta(3)/(9*ep) + 560/(729*ep) + 448/(81*ep**2) - 256/(81*ep**3)"
+  },
+  "lower_order_gamma_4pi": {
+    "quark_one_loop": "8/3",
+    "quark_two_loop": "-112/27",
+    "photon_one_loop": "-8/3",
+    "photon_two_loop": "112/27"
+  },
+  "higher_pole_predictions": {
+    "two_loop_double": "-32/9",
+    "three_loop_double": "448/81",
+    "three_loop_triple": "-256/81"
+  },
+  "higher_pole_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "gamma_4pi": "560/243 - 128*zeta(3)/3",
+  "P_moment_2pi": "-70/243 + 16*zeta(3)/3",
+  "candidate_residual": "0",
+  "graph_counts": [
+    1,
+    4,
+    30
+  ],
+  "scope": "Highest-CF free-exchange sector only; no f vertices or extra matter trace.",
+  "input_sha256": {
+    "scripts/run_marked_photon_moment.py": "43a884613beacaf0ab0ead011cd42492b6c96b0d76eaaa45efc49fb028d1efc9",
+    "src/marked_photon_operator.py": "3a8af1cda4a8edb465303c013ca1e86aefaf97592e8d8deaa63409f39c035cd3",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/singlet_input.py": "4a6f2ebcb14ec1f1841e0fb503e305631afa80e16bc56520343a70b1ec5de6ec",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "src/colour_audit.py": "49d0f5e00ce3fc1609af13c84c09c30ba4282b0bf079fa3152a4782772b908ba",
+    "runs/external-photon-N2-direct-v1/E1-B0-sum.json": "0871207e052f51559431e7b27c8105d58cdf791f27b6e4a79819cde56511420f",
+    "runs/external-photon-N2-direct-v1/E2-B0-sum.json": "1398fd299b2a507826ac9312e2282d31a9d20754dbc37f45306551f31b54c86e",
+    "external/mvv2004/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed"
+  },
+  "native_packages": {
+    "FORM": "site-packages/pySecDecContrib/bin/form",
+    "FORCER": "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24",
+    "FORCER_tree_sha256": "337c5f10f544d3a0047e81a947a17559730ede4df3fa0cbabd3ea7ae278fe376"
+  }
+}

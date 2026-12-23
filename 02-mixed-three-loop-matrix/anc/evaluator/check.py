@@ -14,9 +14,28 @@ from lux_xspace_input import LuxPhotonXEvaluator
 from matrix_numeric_tools import LinearMatrixDistribution
 from mixed_matrix_kernels import symbol
 from mixed_matrix_photon_exact_v1 import PhotonExactMixedPartonKernelEvaluator
+from vacuum_polarization import pole_reduction_audit
+
+
+def polarization_insertion():
+    """Exact reduction of the internal-charge term and its Yukawa cross-check.
+
+    The published coefficient is that of C_F T_F sum_q e_q^2 in gamma_b^(2,1),
+    Eq. (D.1) of arXiv:1912.13386v4. The arXiv HTML tags the same equation (53),
+    which is the label used inside vacuum_polarization.py.
+    """
+    audit = pole_reduction_audit()
+    assert audit['generic_residual'] == '0'
+    assert audit['coefficient_of_lower_order_nf_kernel'] == '3'
+    assert audit['coefficient_of_LO_kernel'] == str(-sp.Rational(35, 3)+16*sp.zeta(3))
+    yukawa = audit['Yukawa_cross_check']
+    assert yukawa['prediction_CF_TF_sum_Qj2'] == str(-45+48*sp.zeta(3))
+    assert yukawa['published_mixed_residual'] == '0'
+    print('Internal-charge reduction and Yukawa cross-check: exact')
 
 
 def main():
+    polarization_insertion()
     reference = json.loads((ROOT/'results/mixed_matrix_photon_exact_validation_v1.json').read_text())
     charges = reference['charges']
     matrix = PhotonExactMixedPartonKernelEvaluator(charges, LuxPhotonXEvaluator().photon_row())

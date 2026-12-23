@@ -10,6 +10,11 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
+GLUON = ROOT/'01-four-loop-gluon'/'anc'
+AUDITS = [GLUON/name/'audit.py' for name in (
+    'spin-three', 'photon-nf2-spin-two', 'photon-cf2nf-spin-two', 'photon-closed-loop-spin-two',
+    'photon-cfcanf-spin-two', 'photon-spin-four')]
+AUDITS.append(ROOT/'02-mixed-three-loop-matrix'/'anc'/'direct-checks'/'audit.py')
 
 
 def digest(path):
@@ -33,6 +38,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--build', action='store_true', help='rebuild papers with latexmk in a temporary directory')
     parser.add_argument('--tables', action='store_true', help='verify numerical and analytic tables')
+    parser.add_argument('--audits', action='store_true',
+                        help='replay the direct operator calculations (about three minutes)')
+    parser.add_argument('--inputs', action='store_true',
+                        help='run the checks of published inputs; fetch the inputs first')
     args = parser.parse_args()
     sources = json.loads((ROOT/'provenance.json').read_text())
     for name, provenance in sources.items():
@@ -54,6 +63,17 @@ def main():
 
     if args.tables:
         subprocess.run([sys.executable, '-B', ROOT/'check_tables.py'], check=True)
+
+    if args.audits:
+        for script in AUDITS:
+            subprocess.run([sys.executable, '-B', script.name], cwd=script.parent, check=True,
+                           stdout=subprocess.DEVNULL)
+            print(f'{script.parent.relative_to(ROOT)} audit passed')
+
+    if args.inputs:
+        if not (GLUON/'external').is_dir():
+            sys.exit('Run python3 01-four-loop-gluon/anc/scripts/fetch_inputs.py first.')
+        subprocess.run([sys.executable, '-B', GLUON/'scripts'/'input_checks.py'], cwd=GLUON, check=True)
 
 
 if __name__ == '__main__':

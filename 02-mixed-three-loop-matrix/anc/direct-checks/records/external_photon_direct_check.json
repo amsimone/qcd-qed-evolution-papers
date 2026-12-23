@@ -1,0 +1,33 @@
+{
+  "status": "fresh_external_photon_N2_moment_agrees",
+  "external_photon_three_loop_verified": true,
+  "one_loop_ZO": "8/(3*ep)",
+  "two_loop_nf_ZO": "-64/(27*ep) + 16/(9*ep**2)",
+  "two_loop_Abelian_ZO": "-56/(27*ep) + 32/(9*ep**2)",
+  "two_loop_Abelian_gamma": "-112/27",
+  "control_residual": "0",
+  "external_photon_ZO3": "4192/(729*ep) - 1984/(243*ep**2) + 128/(27*ep**3)",
+  "gamma_external_4pi": "4192/243",
+  "P_external_2pi": "-524/243",
+  "higher_pole_residuals": [
+    "0",
+    "0"
+  ],
+  "candidate_residual": "0",
+  "input_sha256": {
+    "scripts/run_external_photon_moment.py": "58a89320db6217260cbc4ab9ec68975b454a3debf16b9eb70858b8b78c941538",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/colour_audit.py": "49d0f5e00ce3fc1609af13c84c09c30ba4282b0bf079fa3152a4782772b908ba",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "src/vacuum_polarization.py": "678b23346e5fa284a822dfc22985bd8a2a98907fa688ca87f6a51fadbc20ab0e",
+    "external/mvv2004/hepres.h": "1b648afa3661fdef408590f215b2af823b71763edea8f9e7a7e103fea2fc49df"
+  },
+  "scope": "N=2 external-photon CF TF nf Qi^2, explicit bubble integrand; Landau gauge; excludes other three-loop charge sectors.",
+  "native_packages": {
+    "FORM": "site-packages/pySecDecContrib/bin/form",
+    "FORCER": "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24",
+    "FORCER_tree_sha256": "337c5f10f544d3a0047e81a947a17559730ede4df3fa0cbabd3ea7ae278fe376"
+  }
+}

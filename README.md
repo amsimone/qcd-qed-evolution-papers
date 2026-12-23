@@ -25,6 +25,18 @@ in its directory. To check the entire collection from the repository root, run:
     python3 verify_release.py --build
 
 The second command compiles each paper in a clean temporary directory. Add `--tables` to run the table checks below.
+Two further options repeat the checks that the papers cite:
+
+    python3 verify_release.py --audits
+    python3 01-four-loop-gluon/anc/scripts/fetch_inputs.py
+    python3 verify_release.py --inputs
+
+`--audits` replays the direct four-loop calculations of Paper 1 from their FORM logs and compares the
+[direct three-loop results](02-mixed-three-loop-matrix/anc/direct-checks/README.md) of Paper 2 with its kernels.
+The Paper 1 audits need only SymPy. The Paper 2 comparison also needs NumPy, SciPy and mpmath. Together they take about three minutes. `--inputs` runs the
+[checks of published inputs](01-four-loop-gluon/anc/README.md#checks-of-published-inputs): sign and normalization
+choices that all three papers rely on. The command before it downloads the published files, which are not
+redistributed here.
 The quick numerical checks below need the Python dependencies documented
 in the corresponding ancillary guides:
 

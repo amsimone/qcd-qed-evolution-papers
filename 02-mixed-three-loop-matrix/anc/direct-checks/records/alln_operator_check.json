@@ -1,0 +1,199 @@
+{
+  "status": "direct_all_integer_N_internal_photon_derivation_passed",
+  "domain": "Positive integer N; even/odd branches share this internal-photon contribution.",
+  "complete_mixed_kernel_validated": false,
+  "independence": "Outer operator numerator from the direct calculation; an alternative scalar integration in v and exact finite-sum identities give all N. Published two-loop polarization remains shared input. No QCD splitting function fixes the result.",
+  "derived": {
+    "vertex_jet": [
+      "-(N - 1)*(N + 2)/(N*(N + 1))",
+      "2*(3*N**2 + N - 1)/(N**2*(N + 1)**2)"
+    ],
+    "sail_summand_jet": [
+      "4/(j + 2)",
+      "4*(j + 1)/(j + 2)**2"
+    ],
+    "external_field_jet": [
+      "0",
+      "-3/2"
+    ],
+    "sail_sum_jet": [
+      "4*H_N - 4",
+      "4*H_N - 4*H_N_2"
+    ],
+    "F0": "(4*H_N*N**2 + 4*H_N*N - 3*N**2 - 3*N - 2)/(N*(N + 1))",
+    "F_eta_minus_F_epsilon": "-(8*H_N_2*N**4 + 16*H_N_2*N**3 + 8*H_N_2*N**2 - 9*N**4 - 18*N**3 - N**2 - 4)/(2*N**2*(N + 1)**2)",
+    "gamma_internal_4pi": "-220*H_N*N**2/(3*N**2 + 3*N) + 64*H_N*N**2*zeta(3)/(N**2 + N) - 220*H_N*N/(3*N**2 + 3*N) + 64*H_N*N*zeta(3)/(N**2 + N) + 16*H_N_2*N**4/(N**4 + 2*N**3 + N**2) + 32*H_N_2*N**3/(N**4 + 2*N**3 + N**2) + 16*H_N_2*N**2/(N**4 + 2*N**3 + N**2) - 18*N**4/(N**4 + 2*N**3 + N**2) - 36*N**3/(N**4 + 2*N**3 + N**2) - 2*N**2/(N**4 + 2*N**3 + N**2) - 48*N**2*zeta(3)/(N**2 + N) + 55*N**2/(N**2 + N) - 48*N*zeta(3)/(N**2 + N) + 55*N/(N**2 + N) - 8/(N**4 + 2*N**3 + N**2) + 110/(3*N**2 + 3*N) - 32*zeta(3)/(N**2 + N)",
+    "P_internal_2pi": "55*H_N*N**2/(6*N**2 + 6*N) - 8*H_N*N**2*zeta(3)/(N**2 + N) + 55*H_N*N/(6*N**2 + 6*N) - 8*H_N*N*zeta(3)/(N**2 + N) - 2*H_N_2*N**4/(N**4 + 2*N**3 + N**2) - 4*H_N_2*N**3/(N**4 + 2*N**3 + N**2) - 2*H_N_2*N**2/(N**4 + 2*N**3 + N**2) + 9*N**4/(4*N**4 + 8*N**3 + 4*N**2) + 9*N**3/(2*N**4 + 4*N**3 + 2*N**2) + N**2/(4*N**4 + 8*N**3 + 4*N**2) - 55*N**2/(8*N**2 + 8*N) + 6*N**2*zeta(3)/(N**2 + N) - 55*N/(8*N**2 + 8*N) + 6*N*zeta(3)/(N**2 + N) + 1/(N**4 + 2*N**3 + N**2) - 55/(12*N**2 + 12*N) + 4*zeta(3)/(N**2 + N)"
+  },
+  "compact_F0": "4*H_N - 3 - 2/(N*(N + 1))",
+  "compact_F_eta_minus_F_epsilon": "-4*H_N_2 + 9/2 - (4*N**2 - 2)/(N**2*(N + 1)**2)",
+  "all_N_xspace_Mellin_residual": "0",
+  "all_N_longitudinal_UV_residuals": {
+    "sail_summand_residuals": [
+      "0",
+      "0"
+    ],
+    "vertex_plus_external_field_residuals": [
+      "0",
+      "0"
+    ]
+  },
+  "sail_sum_proofs": [
+    {
+      "jet_component": 0,
+      "base_N1": "0",
+      "recurrence_residual": "0"
+    },
+    {
+      "jet_component": 1,
+      "base_N1": "0",
+      "recurrence_residual": "0"
+    }
+  ],
+  "scalar_representation_checks": [
+    {
+      "a_shift": 0,
+      "b": 1,
+      "m": 1,
+      "jet_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a_shift": 0,
+      "b": 2,
+      "m": 2,
+      "jet_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a_shift": 1,
+      "b": 1,
+      "m": 2,
+      "jet_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a_shift": -1,
+      "b": 2,
+      "m": 3,
+      "jet_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a_shift": 1,
+      "b": 2,
+      "m": 2,
+      "jet_residuals": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "previous_direct_controls": [
+    {
+      "N": 1,
+      "residuals": {
+        "F0": "0",
+        "F_eta_minus_F_epsilon": "0",
+        "P_moment": "0"
+      }
+    },
+    {
+      "N": 2,
+      "residuals": {
+        "F0": "0",
+        "F_eta_minus_F_epsilon": "0",
+        "P_moment": "0"
+      }
+    },
+    {
+      "N": 3,
+      "residuals": {
+        "F0": "0",
+        "F_eta_minus_F_epsilon": "0",
+        "P_moment": "0"
+      }
+    },
+    {
+      "N": 4,
+      "residuals": {
+        "F0": "0",
+        "F_eta_minus_F_epsilon": "0",
+        "P_moment": "0"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "N": 1,
+      "P_internal_2pi": "0",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 2,
+      "P_internal_2pi": "17/3 - 16*zeta(3)/3",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 3,
+      "P_internal_2pi": "215/24 - 25*zeta(3)/3",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 4,
+      "P_internal_2pi": "6791/600 - 157*zeta(3)/15",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 5,
+      "P_internal_2pi": "5927/450 - 182*zeta(3)/15",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 6,
+      "P_internal_2pi": "324161/22050 - 1418*zeta(3)/105",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 8,
+      "P_internal_2pi": "108881993/6350400 - 9883*zeta(3)/630",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 10,
+      "P_internal_2pi": "7325229257/384199200 - 12055*zeta(3)/693",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 12,
+      "P_internal_2pi": "268159139509/12985932960 - 846848*zeta(3)/45045",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 20,
+      "P_internal_2pi": "681374603738176807/27096187995676800 - 220885157*zeta(3)/9699690",
+      "candidate_residual": "0"
+    },
+    {
+      "N": 50,
+      "P_internal_2pi": "160219454677859329678291102753500546448037447/4802038419648657749001278815379823900480000 - 2323669308650882231419*zeta(3)/77476112606149917660",
+      "candidate_residual": "0"
+    }
+  ],
+  "scope": "CF TF sum_j Qj^2, operator on external line; no independent re-evaluation of the polarization and no other-sector mixed integral.",
+  "input_sha256": {
+    "src/alln_operator.py": "181e8b07046c5032cb2a12f25b297ee69231e5550aabfa639ebca4c99c1c0b89",
+    "src/direct_operator.py": "a009e7eabf1ce5cb0cadefa55d0f38868a10af996df452cb5d70a7bb39cbf76a",
+    "src/vacuum_polarization.py": "678b23346e5fa284a822dfc22985bd8a2a98907fa688ca87f6a51fadbc20ab0e",
+    "scripts/run_alln_operator_check.py": "7f58660ff9cf53713f22e613526f329954a7af7809bd82db2d472d9591d57b0b",
+    "results/direct_operator_check.json": "819d5b8e2182fa13c8821ec925c1c7cce89ca2ec6a9b197e13b9a2f8c4fc8923"
+  }
+}

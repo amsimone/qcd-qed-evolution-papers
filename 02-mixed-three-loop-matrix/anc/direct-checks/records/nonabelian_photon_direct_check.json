@@ -1,0 +1,473 @@
+{
+  "status": "fresh_nonabelian_photon_from_quark_N2_computed",
+  "full_matrix_complete": false,
+  "polarization": {
+    "gauge_transverse": "(-14*ep**2 + 37*ep - 25)/(8*ep - 12)",
+    "gauge_longitudinal": "-1/4",
+    "ghost_transverse": "-1/(8*ep - 12)",
+    "ghost_longitudinal": "1/4",
+    "fermion_transverse": "(4 - 4*ep)/(2*ep - 3)",
+    "fermion_longitudinal": "0"
+  },
+  "adjoint_to_fermion_ratio": "(14*ep**2 - 37*ep + 26)/(16*ep - 16)",
+  "quark_control": {
+    "bare_vertex": "-1367045*ep**5/31104 + 19*pi**4*ep**5/360 + 3605*pi**2*ep**5/5184 + 322*ep**5*zeta(3)/27 - 1792307*ep**4/31104 + 19*pi**4*ep**4/360 + 4571*pi**2*ep**4/5184 + 418*ep**4*zeta(3)/27 - 3254*ep**3*zeta(3)/81 - 35893*pi**2*ep**3/15552 - 209*pi**4*ep**3/1080 + 13372369*ep**3/93312 - 7839739*ep**2/23328 + 247*pi**4*ep**2/540 + 1312*pi**2*ep**2/243 + 7316*ep**2*zeta(3)/81 - 658231*ep/3888 + 2*pi**4*ep/15 + 3557*pi**2*ep/1296 + 1282*ep*zeta(3)/27 - 17759/324 + 22*pi**2/27 + 8*zeta(3) - 3557/(216*ep) - 44/(9*ep**2)",
+    "bare_field": "-1053*ep**5/128 + 7*pi**2*ep**5/64 + 2*ep**5*zeta(3) - 1371*ep**4/128 + 9*pi**2*ep**4/64 + 2*ep**4*zeta(3) - 22*ep**3*zeta(3)/3 - 71*pi**2*ep**3/192 + 3459*ep**3/128 - 2017*ep**2/32 + 5*pi**2*ep**2/6 + 52*ep**2*zeta(3)/3 - 571*ep/16 + 3*ep*zeta(3) + pi**4*ep/20 + 25*pi**2*ep/48 - 41/4 + 3*zeta(3) - 25/(8*ep)",
+    "Zq2": "-25/(8*ep)",
+    "Zqq2": "188/(27*ep) - 44/(9*ep**2)",
+    "gamma_4pi": "376/27",
+    "residual": "0"
+  },
+  "free_exchange_colour_rows": [
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-00-vertex.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-01-vertex.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-02-vertex.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-03-sail.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-04-sail.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-05-sail.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-06-sail.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-07-field.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-08-vertex.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-09-vertex.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-10-vertex.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-11-sail.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-12-sail.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-13-sail.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-14-sail.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/external-photon-N2-direct-v1/E2-B0-15-field.json",
+      "CF_CA_weight": "0"
+    }
+  ],
+  "cubic_quark_graph_count": 6,
+  "lower_order_source": "https://arxiv.org/html/2302.00022v1 Appendix D, beta0 and Landau Zq2; MVV2004 gqq1p at N=2",
+  "quark_field_control_residual": "0",
+  "polarization_longitudinal_residual": "0",
+  "star_normalization": "F=i f colour contraction -1/2 and relative cubic-vertex phase -1; combined +1/2. Independently checked by the quark field residue, operator double pole and anomalous dimension.",
+  "bare_photon_OME": "-765223*ep**3/11664 + pi**4*ep**3/15 + 475*pi**2*ep**3/648 + 632*ep**3*zeta(3)/27 - 942529*ep**2/11664 + pi**4*ep**2/15 + 571*pi**2*ep**2/648 + 740*ep**2*zeta(3)/27 - 6628*ep*zeta(3)/81 - 4937*pi**2*ep/1944 - 11*pi**4*ep/45 + 7782935*ep/34992 - 6979025/8748 - 200*zeta(5)/3 + 44*pi**4/45 + 10399*pi**2/972 + 26899*zeta(3)/81 - 587245/(2916*ep) + 176*pi**2/(81*ep) + 176*zeta(3)/(3*ep) - 10399/(243*ep**2) - 704/(81*ep**3)",
+  "photon_Z21": "-7469/(729*ep) + 64*zeta(3)/(3*ep) - 2120/(243*ep**2) + 704/(81*ep**3)",
+  "P_moment_2pi": "7469/1944 - 8*zeta(3)",
+  "cubic_photon_graph_count": 8,
+  "photon_free_colour_rows": [
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-00.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-01.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-02.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-03.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-04.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-05.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-06.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-07.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-08.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-09.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-10.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-11.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-12.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-13.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-14.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-15.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-16.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-17.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-18.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-19.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-20.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-21.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-22.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-23.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-24.json",
+      "CF_CA_weight": "-1/2"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-25.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-26.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-27.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-28.json",
+      "CF_CA_weight": "0"
+    },
+    {
+      "checkpoint": "runs/marked-photon-N2-v2/L3-29.json",
+      "CF_CA_weight": "0"
+    }
+  ],
+  "higher_pole_predictions": {
+    "double": "-2120/243",
+    "triple": "704/81"
+  },
+  "higher_pole_residuals": [
+    "0",
+    "0"
+  ],
+  "spin": 2,
+  "couplings": "alpha_s/(2*pi), alpha/(2*pi)",
+  "sector": "CF CA Qj^2 P_gamma,qj^(2,1)",
+  "photon_contribution_counts": {
+    "free_exchange": 30,
+    "cubic": 8,
+    "adjoint_polarization": 4
+  },
+  "scope": "Fresh N=2 non-Abelian photon-from-quark moment; no three-loop QCD radiation or momentum sum rule used to determine its simple pole. The gauge/ghost subloop is integrated analytically. Remaining all-N functions and photon-from-gluon moment are separate.",
+  "native_packages": {
+    "FORM": "site-packages/pySecDecContrib/bin/form",
+    "FORCER": "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24",
+    "FORCER_tree_sha256": "337c5f10f544d3a0047e81a947a17559730ede4df3fa0cbabd3ea7ae278fe376"
+  },
+  "input_sha256": {
+    "scripts/run_nonabelian_photon_moment.py": "79ce9628cb783e60f7e254c51f09ca31ffe597ebce55be0c1a2fb97019d1f439",
+    "src/nonabelian_photon.py": "7828968d964b912da8c02d002c839fa43d6705ee9a77a5b64d0ff320474db0d6",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/marked_photon_operator.py": "3a8af1cda4a8edb465303c013ca1e86aefaf97592e8d8deaa63409f39c035cd3",
+    "src/colour_audit.py": "49d0f5e00ce3fc1609af13c84c09c30ba4282b0bf079fa3152a4782772b908ba",
+    "src/extended_colour.py": "61f1b282e40d2c4b9f71f43444ef6253fe95e5e546fec8e10f6ec8ba09e13f15",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "external/mvv2004/hepres.h": "1b648afa3661fdef408590f215b2af823b71763edea8f9e7a7e103fea2fc49df",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed",
+    "runs/external-photon-N2-direct-v1/E1-B0-sum.json": "0871207e052f51559431e7b27c8105d58cdf791f27b6e4a79819cde56511420f",
+    "runs/external-photon-N2-direct-v1/E1-B1-sum.json": "e577f2dae4105e83c1e9d664572fbbaf30b4790048f198143d65d206585e4b6e",
+    "runs/external-photon-N2-direct-v1/E2-B0-00-vertex-reduce.frm": "8bc2ca54d6f7c55b68507963e24aa7a2db02662be6df44d541292e3c3a15399e",
+    "runs/external-photon-N2-direct-v1/E2-B0-00-vertex-reduce.log": "fd4dc96a102ae39943f63a98e274be323b652cd434d59ee3b1a0a67d294e1397",
+    "runs/external-photon-N2-direct-v1/E2-B0-00-vertex.json": "d2caf5c8e02707cfc774cf5a881cc8df9247027516deaa3cdbb4db22c7dbe4cb",
+    "runs/external-photon-N2-direct-v1/E2-B0-01-vertex-reduce.frm": "6c81782f5d0985dc09653c7d92bfe426bf37c54366a26dc8274ad497a72aad20",
+    "runs/external-photon-N2-direct-v1/E2-B0-01-vertex-reduce.log": "3c8e837531aec359878d8587ad781a84e3620d6ac7805135c5aa68f44485d240",
+    "runs/external-photon-N2-direct-v1/E2-B0-01-vertex.json": "07fb2ee9d750404b753ced447582607c0b5533db700b1c33d706b81e0873ae4c",
+    "runs/external-photon-N2-direct-v1/E2-B0-02-vertex-reduce.frm": "7990cf28582834a256c0da99a4a5bfc95564196d1e869369636de66403fbf20a",
+    "runs/external-photon-N2-direct-v1/E2-B0-02-vertex-reduce.log": "3a0260b620b7a58b189a88868828d97132531fd733c50e4d9a12b9518ade0ce1",
+    "runs/external-photon-N2-direct-v1/E2-B0-02-vertex.json": "038687281b3271ddc4e2b23db7f1a2fcd3716605621287498292d66b4eba103e",
+    "runs/external-photon-N2-direct-v1/E2-B0-03-sail-reduce.frm": "00ecb5b8e0236155bf761fde3aabb0b722c51c84ee2620d60ef598fda432ea47",
+    "runs/external-photon-N2-direct-v1/E2-B0-03-sail-reduce.log": "3a6ef9cf9df015c37014014cbde43acc5da988172f93e37d740d9eaae1720e1e",
+    "runs/external-photon-N2-direct-v1/E2-B0-03-sail.json": "97b9b1527c7dfef7481112492bfcf841935fb631dfb70c72030ece1e1bb663fb",
+    "runs/external-photon-N2-direct-v1/E2-B0-04-sail-reduce.frm": "6754671fd0b40da39ade98ed89d2c61421a275ffcac559dd9f10099a04b4b391",
+    "runs/external-photon-N2-direct-v1/E2-B0-04-sail-reduce.log": "778ba77f8ea74d2f471d94018861cd6d21ad76f8e5dc167d288cc411bb843495",
+    "runs/external-photon-N2-direct-v1/E2-B0-04-sail.json": "e04281a91ef5ec8435c2dbf59bf9d78c73f8f82bc692fa1a582c2b9c9842cc12",
+    "runs/external-photon-N2-direct-v1/E2-B0-05-sail-reduce.frm": "9c6063a74a74cd463e2a6ab6881342bdf62af2a44ada0d8daa6704eb4f16b0a5",
+    "runs/external-photon-N2-direct-v1/E2-B0-05-sail-reduce.log": "a77ba723a43812072a40cace1ca4e1bd9bc3a067a9f00205561652cca9ea028c",
+    "runs/external-photon-N2-direct-v1/E2-B0-05-sail.json": "57a2656a01aaa02045b03068728921e1250aeea0bf6bc04c53928dd9acef48d4",
+    "runs/external-photon-N2-direct-v1/E2-B0-06-sail-reduce.frm": "058aa61774b23ae998a7e3f7a02c2032333359465793f233e7d5a4eb15cb401f",
+    "runs/external-photon-N2-direct-v1/E2-B0-06-sail-reduce.log": "cc712708a55be9aafba44d15662b79920ce4bd66a8e0da63aabf7a9c8edc8f88",
+    "runs/external-photon-N2-direct-v1/E2-B0-06-sail.json": "ffcad9fa906ec1a29c8afe013877cbf7d51e93af2273993d807dd8b826cb098a",
+    "runs/external-photon-N2-direct-v1/E2-B0-07-field-reduce.frm": "8eed7b24353b94289ceec911e2afd5578bbb9ea71f65f06a6b4428d9cda80af9",
+    "runs/external-photon-N2-direct-v1/E2-B0-07-field-reduce.log": "7f475e0ffdd9b557ad620419f3b38241ca298590cc6797c89436c281f99e1cc7",
+    "runs/external-photon-N2-direct-v1/E2-B0-07-field.json": "dbc58c9d2cd1db474afdab0942718b8db56fc553dbed421b654e19ce65dd40a0",
+    "runs/external-photon-N2-direct-v1/E2-B0-08-vertex-reduce.frm": "8c54d849eb40d8619d47aa489323a643b7d0e6b897ec4f2cb2b4b14f89c573d0",
+    "runs/external-photon-N2-direct-v1/E2-B0-08-vertex-reduce.log": "0a9755ba9d46512db848b7412bfa4ed63afb500ffdb7ae82342e08804fb142cd",
+    "runs/external-photon-N2-direct-v1/E2-B0-08-vertex.json": "ae240fd50405b9e95497ed3ff4f0a3d4dd45e0af4aec8d6c66bcf2f71b76fabb",
+    "runs/external-photon-N2-direct-v1/E2-B0-09-vertex-reduce.frm": "5016bba868d0b1b11ee15296e63076733c2589e2cac51d09806535c01cc3ad72",
+    "runs/external-photon-N2-direct-v1/E2-B0-09-vertex-reduce.log": "092d74cfd2499c8a5aaf5168ac0591480c7b6c8889f9ec2d7621a33561f45240",
+    "runs/external-photon-N2-direct-v1/E2-B0-09-vertex.json": "07bb468a1033d52ec3ba99c8fccea13d957cc47213d50b16bdd34e4152ee5fe1",
+    "runs/external-photon-N2-direct-v1/E2-B0-10-vertex-reduce.frm": "3199b47f55edd826f50b5303baa9fea93d8e901d752236afd184bc74efcb927d",
+    "runs/external-photon-N2-direct-v1/E2-B0-10-vertex-reduce.log": "f660ee9a1d9841294bbcabbb1358d9e5f6a575bf8aaa9b2dca33d40f2d3729b8",
+    "runs/external-photon-N2-direct-v1/E2-B0-10-vertex.json": "eb4f8b53bd06b6b74e799cf75b8382763692b7fecd785eb34f7c9537f1961f3a",
+    "runs/external-photon-N2-direct-v1/E2-B0-11-sail-reduce.frm": "b0a437efb7879b16694a77a2eb53b0dda76f7253fafa6322a693bdcedd77ab26",
+    "runs/external-photon-N2-direct-v1/E2-B0-11-sail-reduce.log": "f660ee9a1d9841294bbcabbb1358d9e5f6a575bf8aaa9b2dca33d40f2d3729b8",
+    "runs/external-photon-N2-direct-v1/E2-B0-11-sail.json": "0420238463902c92fe7d6b06d7dfb80a5523ff7ca2fcf04e335106361c7d7a39",
+    "runs/external-photon-N2-direct-v1/E2-B0-12-sail-reduce.frm": "5675a278227108ec5de169f2d58fb832f06724d95956137e1cc7c7f95a3e5649",
+    "runs/external-photon-N2-direct-v1/E2-B0-12-sail-reduce.log": "3225cd8fc336d1ed69f88cae053656c8a57fd8cffdfa8d7bdf09f8f084b7a400",
+    "runs/external-photon-N2-direct-v1/E2-B0-12-sail.json": "085dd7afe60a3e8305ba1159d4780963e8280c90c2245f8e1402536b4389607f",
+    "runs/external-photon-N2-direct-v1/E2-B0-13-sail-reduce.frm": "0e2f3e78e09fea6253a1795045ef65442137c9429bc8664b81fab42d4a808e03",
+    "runs/external-photon-N2-direct-v1/E2-B0-13-sail-reduce.log": "4e4275951b30a9ba419eaa61a9ed9aa3cbf23a4275d431bd407b336217921c1c",
+    "runs/external-photon-N2-direct-v1/E2-B0-13-sail.json": "90d8c1a1c551d588eb1091ed81e147aa1af658c788dd3dea7e17eabec258a710",
+    "runs/external-photon-N2-direct-v1/E2-B0-14-sail-reduce.frm": "b0a437efb7879b16694a77a2eb53b0dda76f7253fafa6322a693bdcedd77ab26",
+    "runs/external-photon-N2-direct-v1/E2-B0-14-sail-reduce.log": "112fb7df949d4ae88241905fe66b935a88b14e3fa2186f8bc994d48e994cd6f2",
+    "runs/external-photon-N2-direct-v1/E2-B0-14-sail.json": "1ae6443edca1b261595f07c7aa00f18bdfd3a2cc734e99f85bed08e6611e2508",
+    "runs/external-photon-N2-direct-v1/E2-B0-15-field-reduce.frm": "75630cba614ca7723e7250350e63e9f1038cd8025a309a0fe325862e93677435",
+    "runs/external-photon-N2-direct-v1/E2-B0-15-field-reduce.log": "4f8fab720b9bec81a05d30a2fa3da91db5c75dc0db3927a059b92db99cd5e529",
+    "runs/external-photon-N2-direct-v1/E2-B0-15-field.json": "f05762710ab4a97f0066f27f8b266a5e3cf8141cec79a4c9e6debb3a815248ff",
+    "runs/marked-photon-N2-v2/L1-00-reduce.frm": "367229c344b746dcdbe31ceda3932b38e0de00227ce70663247576fc4f311660",
+    "runs/marked-photon-N2-v2/L1-00-reduce.log": "116d75d7528dfcb973dadbcbb506ea035412962cb3b102b3f9df23586928d167",
+    "runs/marked-photon-N2-v2/L1-00.json": "244b43697bf8a96400072ac2c6cd9f296e976180efea94542aea4e030cf2416f",
+    "runs/marked-photon-N2-v2/L2-00-reduce.frm": "5885d8a22e1006190d7009efa3c47d676d696d96f0a109644ab8960179be78b6",
+    "runs/marked-photon-N2-v2/L2-00-reduce.log": "12e43225399e9c88a702843f6ac5381a9b83e91474ac8e28ded64e2440fd62ca",
+    "runs/marked-photon-N2-v2/L2-00.json": "a062124720051c874bec0334cdb7ba673b26442a37ef6416fa168dbd058589b8",
+    "runs/marked-photon-N2-v2/L2-01-reduce.frm": "1f5940e1fbe570f837fa00d94ba0080f41ec16d3d3bf014047a012d73131bf81",
+    "runs/marked-photon-N2-v2/L2-01-reduce.log": "1cba48e8c520827724c23fd961e60b6f9a7fc3f47da15264313c93e8932c5ec4",
+    "runs/marked-photon-N2-v2/L2-01.json": "7290cd720d9681f6266b45c9ef1c8c1c72bb8b5ae018bd160bdfa335f7c91e90",
+    "runs/marked-photon-N2-v2/L2-02-reduce.frm": "9e1dc4fbaee798e5355ee8cb89b2a82743a36f9bbea8dfca0f17c8ee42e4d1ed",
+    "runs/marked-photon-N2-v2/L2-02-reduce.log": "9887bde8a620b536f388b3abcd13238f415709ca20ddfafae0584c6afd37ae28",
+    "runs/marked-photon-N2-v2/L2-02.json": "7e3b00e647532a987e8d4c091d020cdbf47cbe4f54b596fc91b7c6d5e0918b12",
+    "runs/marked-photon-N2-v2/L2-03-reduce.frm": "b7a5bd65ee6d304fa6f12cf808a79667d2db17435509aa6b9b9c7e398bf6c4cd",
+    "runs/marked-photon-N2-v2/L2-03-reduce.log": "87d7b8747c3445ed7b95434605e69c66a4a39bca25134d76451ea862a6a2f1e2",
+    "runs/marked-photon-N2-v2/L2-03.json": "fff52fbcef6f65bfbd451f4bbdb9114900eca3c04a74066cb785a75d0e99617a",
+    "runs/marked-photon-N2-v2/L3-00-reduce.frm": "4ab69ac6e279de398b5a68e69542931c96b93366b8127d5417b94ece27630de4",
+    "runs/marked-photon-N2-v2/L3-00-reduce.log": "e0e9cc570332737da5c98ece62423dcda0d811665f23b6741dc76744a4678ee9",
+    "runs/marked-photon-N2-v2/L3-00.json": "8bab0c758d9b5f4b381f26dc8faae4c6cc2d67490e83545243283c2762cda4f0",
+    "runs/marked-photon-N2-v2/L3-01-reduce.frm": "afc4992dfc280f53b3be6bfbc39712417cb8e8e7f965355ad27438c94da27710",
+    "runs/marked-photon-N2-v2/L3-01-reduce.log": "08e127dcd82e6753d78b2ec045d12adc975258de38cc127ca1c3fb93451220ba",
+    "runs/marked-photon-N2-v2/L3-01.json": "a0fb47f82029ddceaeabddbf10c7498b725aac5e6d238fa42d250a37870b1cc7",
+    "runs/marked-photon-N2-v2/L3-02-reduce.frm": "149e0e818a8409e0ecbd3478a0e4192c1c9b46a5fdf23eafe61e1e366a65f9c6",
+    "runs/marked-photon-N2-v2/L3-02-reduce.log": "2037baf71b1e3d1fa6c58cfa09bf1e255eff65dbea8a4cfc6593bca47481091d",
+    "runs/marked-photon-N2-v2/L3-02.json": "2f8084a908e72572b3f5086b1fe2dd6b22050bfb1f27797815737277dd03b066",
+    "runs/marked-photon-N2-v2/L3-03-reduce.frm": "5cbf12521f66f294efae882e44a813fad22c35941da3f474fd59c400adb1b61a",
+    "runs/marked-photon-N2-v2/L3-03-reduce.log": "8d9904f1708d361550d62136ea87417b50b31878585e072a3de26f1387236954",
+    "runs/marked-photon-N2-v2/L3-03.json": "9fcc8de7badef09bb6d02a9005b36acd5d3660b87d759ae0fe79570a9ce5af2d",
+    "runs/marked-photon-N2-v2/L3-04-reduce.frm": "e9b21591c67d464dba2afa06282e01f370914e9f392d11a0905f386c4a19b38e",
+    "runs/marked-photon-N2-v2/L3-04-reduce.log": "05f3956c0d0c7d4172aa06382f4940ce76413838b1d556f09408fc1b65f7297f",
+    "runs/marked-photon-N2-v2/L3-04.json": "c8c57426ae69ddc1f3e34fb3b990fef7dd34a2a82f159808f6c5c7409f3138cd",
+    "runs/marked-photon-N2-v2/L3-05-reduce.frm": "6fea720b33e61a01c782bf6a749bf10cdad4a7d15483978acaf46fcbacd072b4",
+    "runs/marked-photon-N2-v2/L3-05-reduce.log": "138c23928977f25fe2ac0cf51d3732df2e4ec8451d0e3e167a65aa98872d16dd",
+    "runs/marked-photon-N2-v2/L3-05.json": "d3ab39fb41f9bd9f1b1cd280aae5febbc17d8cdf6a4746671dc3bd79f6b33e69",
+    "runs/marked-photon-N2-v2/L3-06-reduce.frm": "cf5a5826f0776d0daabf3172c013e3acbbdc70c55c2d9abf39d24f92bdc98fac",
+    "runs/marked-photon-N2-v2/L3-06-reduce.log": "174451a5287999a36158d7ed24cc608e1556bab8772936457ab6591d983b8ce3",
+    "runs/marked-photon-N2-v2/L3-06.json": "1e30f9c5f599143bfda918e9c5616b2247140b9c80b61106ddd268383468f2dd",
+    "runs/marked-photon-N2-v2/L3-07-reduce.frm": "eff48925e3b6944c416c1bd79c48aaa87ccaf3849de799c4ef6c54d9dc580919",
+    "runs/marked-photon-N2-v2/L3-07-reduce.log": "22253a13d13d4161b2dfe294a39a8b846259aebd5cbed4fc389770295821b0ef",
+    "runs/marked-photon-N2-v2/L3-07.json": "431bc04771ce21288aa5695203c64e44796afc2b950b3ee6a14aa850484c4dd4",
+    "runs/marked-photon-N2-v2/L3-08-reduce.frm": "fd38d0e1c605e27aa9815dddc8abdd39b24b31da4a378ae4aaf6ea3c5d068f64",
+    "runs/marked-photon-N2-v2/L3-08-reduce.log": "e2e61ccf95b9b1f732617af3544f60382f41dd24bcfbfb80211405af3d230231",
+    "runs/marked-photon-N2-v2/L3-08.json": "49a6cf6f4b1d976cf5fff4dfd55203d5735afc68c15e7d6c7474b9d05934bce1",
+    "runs/marked-photon-N2-v2/L3-09-reduce.frm": "4e5c46322e6a29d931bfed4ac7af3b84c35f74cb0fa9b52f0aa599380ae54743",
+    "runs/marked-photon-N2-v2/L3-09-reduce.log": "337dad147f7fae534732df5b98a89d48a2a3a8797a64db4143a9b2ebc9590fbb",
+    "runs/marked-photon-N2-v2/L3-09.json": "2970d9ccbd8695cdcafa597dcdf3a7bfe9ec52fb700e8675f42eea73da49b3e9",
+    "runs/marked-photon-N2-v2/L3-10-reduce.frm": "e0c3659aed7b6af88105bf72f3eb6508c09be58d4258127445f58555fe303b59",
+    "runs/marked-photon-N2-v2/L3-10-reduce.log": "4163b50e813e95c9eeec8e882d2d500ca9abfec8c59f4a0bbfd486e45513ad2f",
+    "runs/marked-photon-N2-v2/L3-10.json": "6c93c1a36c9a0a82255d4fe79311d078bfa238d1e6e71afb11340aa735994042",
+    "runs/marked-photon-N2-v2/L3-11-reduce.frm": "51b5e8076e000e2e0377965bf44de11654ca0237c2c734230085568ba0b5aa3f",
+    "runs/marked-photon-N2-v2/L3-11-reduce.log": "5b7b3fbf4c23c1b96f891ec34955d19d79e7df8b409f498210d7f9ea66fc3d81",
+    "runs/marked-photon-N2-v2/L3-11.json": "a9fcfd050e317881ec7e7120f0e40e57e862078bcefc107cd81834498c60cae2",
+    "runs/marked-photon-N2-v2/L3-12-reduce.frm": "025886433d5446046a3c10e6bf6eba53f73cd38965c7c7b6f79a1452d53094a1",
+    "runs/marked-photon-N2-v2/L3-12-reduce.log": "b840f9e54f89fc366951ad9b6fd7779d5c20ce165290f8d22ab4f1c1299d9708",
+    "runs/marked-photon-N2-v2/L3-12.json": "0373074f48e62cd260ba281458bfc9a75ef315ff8ec1dc4aa51ee390784007bb",
+    "runs/marked-photon-N2-v2/L3-13-reduce.frm": "3a0ae39eb618894268c05e9f5f22a8741b2337269c46edae041f650f5485be43",
+    "runs/marked-photon-N2-v2/L3-13-reduce.log": "e212557613c8b264e593f8a01c79d0d12a34a7e9f58b275bf6c8d6e5b80676e4",
+    "runs/marked-photon-N2-v2/L3-13.json": "600c7544479e7c2d6c4109c8e66558902d9efa00e5875f289230b8435c7446d5",
+    "runs/marked-photon-N2-v2/L3-14-reduce.frm": "da164ef49259951fd28297691869403c09650acd3c5d6ee3a218362230bdc7e6",
+    "runs/marked-photon-N2-v2/L3-14-reduce.log": "eee10601466a320cc5cb8cdf62c84797fc0c72c88aa8be196754a191028c53a8",
+    "runs/marked-photon-N2-v2/L3-14.json": "2a33d572ec6a329c38696892df2b5054127e7f73a72ce94f3303691eb2372070",
+    "runs/marked-photon-N2-v2/L3-15-reduce.frm": "b1a377bbd60ae57f08050ecd065f65aa74b82594ba35e1c61ca6dee9c75193fc",
+    "runs/marked-photon-N2-v2/L3-15-reduce.log": "167754f64294c33026eb2a7df255eb8f5db938797c16a2913bc06161a5e189d8",
+    "runs/marked-photon-N2-v2/L3-15.json": "6163070d960451c9028d3e28ca12e6010b43ae91fc9682d4e3ea6c612202d5b8",
+    "runs/marked-photon-N2-v2/L3-16-reduce.frm": "326ffad7f1587d2d8a5b05da56ab3c52a42078ee9c8020b660b9a31d869e6643",
+    "runs/marked-photon-N2-v2/L3-16-reduce.log": "baf4b32166a0ec93e200012e95a34d8d8cc98c4e22c772ba233ca0039150d0ed",
+    "runs/marked-photon-N2-v2/L3-16.json": "e4aff007fbeba43a7381f21ed0df7e39d04f440e3d571ccef7099f16328d9c31",
+    "runs/marked-photon-N2-v2/L3-17-reduce.frm": "aa8f6fe211887b1330b6771a0a152813e20192497facd7c3146350584c9994de",
+    "runs/marked-photon-N2-v2/L3-17-reduce.log": "2cea38fef77d1bd754fe57d09d5376e75c54178692373277e4a8b39e573268c7",
+    "runs/marked-photon-N2-v2/L3-17.json": "5f837fc3ca6de304447ce16dbf5091c26fa1df1cd4c16f35d6ca53e8d37113fd",
+    "runs/marked-photon-N2-v2/L3-18-reduce.frm": "f5be2f435a8e20c412d4c9d6a5c9b60fb60ef8acdaec4dd2242420e6babe1ebd",
+    "runs/marked-photon-N2-v2/L3-18-reduce.log": "5270f204cf19da575336eb39b69cbf3075f43830f658273ef8e2b66bcea0add8",
+    "runs/marked-photon-N2-v2/L3-18.json": "589675b6a4512f97c45bf5ea4bceef77c468b69b9a8cdf0b1d996075c4e2fc26",
+    "runs/marked-photon-N2-v2/L3-19-reduce.frm": "3f5b8e9b61f4fc16b74a968af3fc2273d903282f1afdfc556e5c458fb4abe72c",
+    "runs/marked-photon-N2-v2/L3-19-reduce.log": "92005831f86b63bed731c828a4a63a976e9e866adf11ffad6f6fd9d85186b6b4",
+    "runs/marked-photon-N2-v2/L3-19.json": "cfc85307372f517d120a2889935494103ffe44add7e977507496b2776aa67aba",
+    "runs/marked-photon-N2-v2/L3-20-reduce.frm": "1bae2cc2cbfd5cc6d881731ffeffe8e24a537635a386fecf5c0a6af01e708c72",
+    "runs/marked-photon-N2-v2/L3-20-reduce.log": "5913a83e3483f0ed0353cb0fc0c3bd54d43292244ee1c85957bc0011d9100f60",
+    "runs/marked-photon-N2-v2/L3-20.json": "ad66b7f292b010171cc91ac663725eb7061d4705d221aea5da5c47a98e45fafb",
+    "runs/marked-photon-N2-v2/L3-21-reduce.frm": "9a18509074a405ddf03ca22e111f483a04f660fd6f31f3228aefff11da5d8585",
+    "runs/marked-photon-N2-v2/L3-21-reduce.log": "ab737156241200bdbc8a8a852a681b5e299cd9c706e75915dd83790bdb8383ad",
+    "runs/marked-photon-N2-v2/L3-21.json": "c3b9157976a28128f7515031ed6b2a44350d0f3652255363ab78c8057c489303",
+    "runs/marked-photon-N2-v2/L3-22-reduce.frm": "a041e55fb56e4f7450d0586096feefba00a33c024c13fc3fc0702d32b94b8345",
+    "runs/marked-photon-N2-v2/L3-22-reduce.log": "a4fa2d4f0bd499118386b6f666c1b63a00a33663c0bbaacda3c43121300ff845",
+    "runs/marked-photon-N2-v2/L3-22.json": "1705dc9d32b93f9b7dde7be2defc16326b0dbdecb39c593907893412a2130d2c",
+    "runs/marked-photon-N2-v2/L3-23-reduce.frm": "46a7974d2a60771e37cf990d6d850ca83ae4ae4568f8df2495a8a1b994ed2f83",
+    "runs/marked-photon-N2-v2/L3-23-reduce.log": "f20ed3b57f75f95eca94db0d4224246340980fe640c9c3ff50d605953dbb6ae9",
+    "runs/marked-photon-N2-v2/L3-23.json": "65740f00b7d46f1b8d57423b549351119fa64199403bdacad00ddc1b66cbb4a8",
+    "runs/marked-photon-N2-v2/L3-24-reduce.frm": "952c4eeea082f5bddbe11f6676e0e1f2e23da139ccdbbe4780849de12a253f1e",
+    "runs/marked-photon-N2-v2/L3-24-reduce.log": "892233c0f03374ebbef65f5e7ae4f0892703c214babb554f280ab14a509a64e0",
+    "runs/marked-photon-N2-v2/L3-24.json": "103534d28d84f58fe287b45a5fc941d03e9a6b2b34bfc176fcf7e4c97530b1ea",
+    "runs/marked-photon-N2-v2/L3-25-reduce.frm": "7fa123adf993235fb1ce0d80610a129f5fa27c958d3d3feb8376c55e654b9358",
+    "runs/marked-photon-N2-v2/L3-25-reduce.log": "a4eefc8e232b03ed30de03c03482903b11eb5b5eabedbab2f4f9faabaf219ccc",
+    "runs/marked-photon-N2-v2/L3-25.json": "3dd874e575a384c0422b6dd70979431d882ea1a38c7b65f0163c5f0ace6e5975",
+    "runs/marked-photon-N2-v2/L3-26-reduce.frm": "495109b01789e4c47a51038b14caae7769130ad95da7f56f2ad82b9f1f323213",
+    "runs/marked-photon-N2-v2/L3-26-reduce.log": "2d1fa6281b0e29552dc4ac2f1dc059408b82c0a0c4db8bc3176fd640d3c241b9",
+    "runs/marked-photon-N2-v2/L3-26.json": "a2101d9d940e6be9c87ff2844249a6b566cdb8f860c92e0dc3fddce94980c062",
+    "runs/marked-photon-N2-v2/L3-27-reduce.frm": "e6a64d022499e5c570a5ce84acdec055e6fd908f71c97cab68ca8bb306478f23",
+    "runs/marked-photon-N2-v2/L3-27-reduce.log": "b4a44fe43863802963c6f3e3d8ddf6af4b408018e88165519bbf1dadf0577df7",
+    "runs/marked-photon-N2-v2/L3-27.json": "6d24e20aa7ce8e5540668df3da915d54e35bc61b830c9d8fd3b6ee576545146a",
+    "runs/marked-photon-N2-v2/L3-28-reduce.frm": "1f4276ad4ecd16703814e79788c2c03e7482751e93200df12ba03fc6bbb3c0a8",
+    "runs/marked-photon-N2-v2/L3-28-reduce.log": "82b2ba0bee7d40fb3d57459c6fb56117064bd48a465c7920078f7ab8d9fefb31",
+    "runs/marked-photon-N2-v2/L3-28.json": "bf8d511ee7980f3d36f2cdaf337ca2e4b13ac75a2becf02cf9501f5de67d8cf7",
+    "runs/marked-photon-N2-v2/L3-29-reduce.frm": "ea15a3680bb092c9ec78114e62bb9ff9d4473955c26e49fa696f6aa30788ffc9",
+    "runs/marked-photon-N2-v2/L3-29-reduce.log": "e3a93f8813b9543b6ba327b6040d3d501c8076a8e6012b908bdda6f7a0ea60f9",
+    "runs/marked-photon-N2-v2/L3-29.json": "9ef1a54b265c775aff1d32de45c010152d4ffbcfda8019daaa1b50bdda4cfc72",
+    "runs/photon-matter-N2-v1/external-nf-00-reduce.frm": "cb6f126f4ce1bf894405446114fe837d680dbbb5407701df53942c32c5a20cc9",
+    "runs/photon-matter-N2-v1/external-nf-00-reduce.log": "f61b936ea34368d545c8bf88df8356ba87e7c25688c6d31317cfb52799419740",
+    "runs/photon-matter-N2-v1/external-nf-00.json": "93b8d38cb0297cb610724c8326422171bfe31ea66bac6f9f99da813f20b3c19b",
+    "runs/photon-matter-N2-v1/external-nf-01-reduce.frm": "1f5b1b8738b44953f4342ac8d56362d8e80ed2600808720df12cd8e18b27ddb2",
+    "runs/photon-matter-N2-v1/external-nf-01-reduce.log": "b8ed769163c3b172f37ef388d28f3f67c266718565b53abf44b397665ac687e7",
+    "runs/photon-matter-N2-v1/external-nf-01.json": "1995c9c2ea1813b33d86463089f98fee5b6524410f07529b95081b37e0df3d6c",
+    "runs/photon-matter-N2-v1/external-nf-02-reduce.frm": "daa20d1d6b36f22cf48e26fbf16368fd94dd4cd316421a0acc0e76044ea70cab",
+    "runs/photon-matter-N2-v1/external-nf-02-reduce.log": "49561e9c755dd566c3a45b80ad367ec6c8d66ff57ae2ca494904e211407f1af0",
+    "runs/photon-matter-N2-v1/external-nf-02.json": "0d79287bdff8c751cb4e3073d72898fed3eb3f7a07f5b6c8e8d8916685063a1d",
+    "runs/photon-matter-N2-v1/external-nf-03-reduce.frm": "d9a3e3206e961ea0028dd835db94644f6c8c88b04b0fb3e96251c1e0ff9d2521",
+    "runs/photon-matter-N2-v1/external-nf-03-reduce.log": "5796fc2db56ea27314543724fdf98b7c67cb33ea020e5cc035be4d8df3c4bea9",
+    "runs/photon-matter-N2-v1/external-nf-03.json": "873db2e6952204758baf9e4e17f9c7dd8cd1f9a763bdcafa390a5b30ffad6632",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-00.json": "c98742ce71905a47b8972d99dfac9f1b1d8eb6ce08e3f18167e430e6065aeb37",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-01.json": "90c0d2d1684cf6950593265ddd6e0d5f3bfb0584fd41004c254918408c473f7e",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-02.json": "b2db70a173c6f58cdfe5731706083963ba76216a1bbf8e17b951b2b94046a728",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-03.json": "e5e74127edd35fd37d60f9a46151d534019b04c9d0bfbeec451d996dfeb44d5d",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-04.json": "dd106fe534b948f1fed9fdf994a20cd0ccd7e0af46b6fc13e74b85ed5345e61c",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-05.json": "7c53498c1ddf56daa56090a10b19d4488c8d4dd7c3518d9ec86a782fc389134e",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-06.json": "c6a3552aba9e3954f79272c5857d2ff4a576a425c630ec8c2920f972da3a376a",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-07.json": "70e0ef048cfab25d9b6e7d6b3555ddced6bdbfd828e5d11dd5edbba73a5921f2",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-00.json": "db3ea6186d12ed8cd757fdbbac14442fb51ea1c6a39510f6806df7ff1f1412b7",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-01.json": "4326d39e174959c8b32cad509b9b390e0c020b252302ed78a06d6b3544bbed41",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-02.json": "415cd993c8c827f7a8efcee04339aa7959b4f725e1e1b28bf3d2b1635ec5a8d0",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-03.json": "bb0c8f2f18792885289fd2074f0d5c77806001cc1df95185dd612a60e9c1c457",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-04.json": "ac2237c49cdec0a53bb08ea7e93d4b1483e1d44bb16ab82fa268ec0f0de2fe28",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-05.json": "d0ed589c0fe34fbaa1213da72c659a6a8e9bd740fa781e70f40c45c280e07697",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-00-reduce.frm": "d812a853c279ac715967a5effefb86060d62a95bf96ab64d503da87d5868693d",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-01-reduce.frm": "bb8706cb76ea7f2e7660b27ada48681d1946fb5f2d41c81805e4bed6947a3c7a",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-02-reduce.frm": "55406cd5a58adf0847d394cd2ba3f5668c87f17fec204891ceb7ddad1c4b70b8",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-03-reduce.frm": "e703e557985d70d28d607f487ac4c68b661f2b32c1777b1fc3ff65b652736925",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-04-reduce.frm": "a48a8244542ee24f246abf2317a217daf0b8af0a106e91921515637515a9b2b9",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-05-reduce.frm": "6d0732b80ad7e49ef05e414db42b6ca06853d09f32486cef1df3ea981b3d09f8",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-06-reduce.frm": "f4432985ab8dc539391eeee836403c28cc40df6d27a7bf548191b2789bdc8697",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-07-reduce.frm": "fd26459f5598f133d349e494f2ec4b813a50d4c0855820f88ca5066560888465",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-00-reduce.frm": "799d7d598278d30f033b1634489c932a906afd6e69a281968a35f2463a560f17",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-01-reduce.frm": "a5f3326ac7276e8da9c2e35aa3e0d061644f883302ccad1471a33e9557fe0c8d",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-02-reduce.frm": "0d169d27ffc51ba54a870372d96d9e5adadf012d837979cfe57e974605e11e88",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-03-reduce.frm": "6aa61d03f2126b7603a2b1a3f9c54718df2c626285b5dde652985c583ef710c6",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-04-reduce.frm": "d653c4781f8201671b28904d47e939938548ebd79d954d57266ddfc9344e8d3e",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-05-reduce.frm": "9a7f6a5c12e9e16e42ef2b6e6d267b70541b5fcb8a6b6a90fc3751a608bb0286",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-00-reduce.log": "6a53800f250b53ee4b852af8ab442fc71bf7c88fe73d51808c0924770283800f",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-01-reduce.log": "55cc3ed7b08752e945869a74a494527b8f3973b5e72108def8d0ddcb4a7114ac",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-02-reduce.log": "c6621b351cf1b402c7b98e28612b4a88a6cf9ffad0dc37ad350243c2600b9a66",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-03-reduce.log": "a5057f24c7e8e7b36e8e0569fface0cd38f180b507f56e45f0838ef9b0d454f6",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-04-reduce.log": "22d5df1673fb0cd8e75a4266d657612ee4ef9ea517851b589991d918fb7fb82c",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-05-reduce.log": "4d715ae15abc0983d2b4260b014fdfa48bf222ed24393a39aeeefd0d16f2e71e",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-06-reduce.log": "83249273acdb297d0bd43f347ac2176fd3b96cd34de665524821d665c7082dc9",
+    "runs/nonabelian-photon-N2-v1/cubic-photon-07-reduce.log": "07b2a23a9a8a494647b9b604bbd70b9f7ebfd6d02cf4096033857c212b24e088",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-00-reduce.log": "08c5f58064f68a2185d70666857f00377129619e721f348bdc67717341bc5769",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-01-reduce.log": "914f63d4beeac4f48d67e8e67cdea8deac45d0eddce025ee9db47224dfe2311b",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-02-reduce.log": "23156fe24cf84750955f71b32f763b4a365eb524cb46c7a2eb32cbc400a5fbce",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-03-reduce.log": "93576d1a0772e2f49dfc264d0ef145b1825f41064194f3f0196fd103560f9049",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-04-reduce.log": "983c73a25aa9775a2bc4fa4ca28d3a90a412d5a8ab6b6b7b74c91ca1638e38cd",
+    "runs/nonabelian-photon-N2-v1/cubic-quark-05-reduce.log": "6ba6a804e9bdc7b5657d88624023739aaeb26bb786d1b29dc5bce05fd698884d",
+    "runs/nonabelian-photon-N2-v1/polarization-fermion-longitudinal.frm": "d1c41108c92655dc15ddb745caaaaaeae0a52a9a326335c66c508c4bb426777e",
+    "runs/nonabelian-photon-N2-v1/polarization-fermion-transverse.frm": "6061e196c579a0c795e3d5dc30eb6309a5ec26256d114ec93c2b964dc2c844dd",
+    "runs/nonabelian-photon-N2-v1/polarization-gauge-longitudinal.frm": "1deff46c3d93598b59f06e2f2370471a3caae302ae7e6e293a76402120caa4f4",
+    "runs/nonabelian-photon-N2-v1/polarization-gauge-transverse.frm": "52f09ff54336cbc94ab49421db6f5cb7b8ff2853c2732f3ef506e71a7a439f2c",
+    "runs/nonabelian-photon-N2-v1/polarization-ghost-longitudinal.frm": "44da498381bd4f2379df4c0b9f255f4549e1a6e685de8800d2ab9944bd7d8c93",
+    "runs/nonabelian-photon-N2-v1/polarization-ghost-transverse.frm": "f7b8a48b12cd61e534174406a76e9049d511d84acab8412227a7fc1e43140935",
+    "runs/nonabelian-photon-N2-v1/polarization-fermion-longitudinal.log": "445e0d4974834a4f9ac22e6d32760c5abbd7d878ceeed9a95221da835d28a48f",
+    "runs/nonabelian-photon-N2-v1/polarization-fermion-transverse.log": "887d32f5aa02b3a162e4f1ee00d16181649f1c9dfc4288c1f4f781fbbfb76bb9",
+    "runs/nonabelian-photon-N2-v1/polarization-gauge-longitudinal.log": "32f1a809fdb5a6890b3538af57db175a262c936cb7e224f7d58acaaca9d736a4",
+    "runs/nonabelian-photon-N2-v1/polarization-gauge-transverse.log": "b3273a4e6e1b61e6a8555b262cca1a79c38e244a9f9c6699cbf8ffdcb8bab656",
+    "runs/nonabelian-photon-N2-v1/polarization-ghost-longitudinal.log": "96a698096fbc1a419a473b62f4e572627033bc8156ca469608bc525ec28acee5",
+    "runs/nonabelian-photon-N2-v1/polarization-ghost-transverse.log": "2be9c5cdd76a2748ca4a6b4047b767bf0394180dadd91594e5e281dd10a521dc"
+  }
+}

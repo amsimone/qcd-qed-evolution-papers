@@ -1,0 +1,1903 @@
+{
+  "status": "fresh_nonabelian_photon_from_gluon_N2_computed",
+  "full_all_x_matrix_complete": false,
+  "N": 2,
+  "sector": "CA TF sum_i Qi^2 P_gamma,g^(2,1)",
+  "couplings": "alpha_s/(2*pi), alpha/(2*pi)",
+  "P_moment_2pi": "1267/1944 - 4*zeta(3)/3",
+  "bare_CA": "-224*zeta(5)/3 - 65*pi**2/162 + 47812*zeta(3)/2025 + 909127/24300 + 536*pi**4/675 - 11741/(7290*ep) - 10*pi**2/(81*ep) + 2144*zeta(3)/(45*ep) + 130/(81*ep**2) + 40/(81*ep**3)",
+  "Z21": "-1267/(729*ep) + 32*zeta(3)/(9*ep) + 20/(81*ep**2) - 352/(81*ep**3)",
+  "higher_pole_residuals": [
+    "0",
+    "0"
+  ],
+  "higher_pole_predictions": {
+    "double": "20/81",
+    "triple": "-352/81"
+  },
+  "CF_full_projector_residual": "0",
+  "inner_photon_Ward_residual": "0",
+  "extra_trace": {
+    "Z21_TF2_nf_sumQi2": "80/(81*ep**2) + 64/(27*ep**3)",
+    "P_moment_2pi": "0",
+    "proper_network_checks": [
+      {
+        "words": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 0,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 1,
+        "photon_pair": 2,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 0,
+        "residual": "0"
+      },
+      {
+        "words": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "external_pair": 2,
+        "photon_pair": 1,
+        "residual": "0"
+      }
+    ],
+    "reason": "No proper nonzero bare graph; coupling and external-field one-loop matter terms cancel; the remaining diagonal-field forest contains higher poles only."
+  },
+  "contribution_counts": {
+    "free_exchange": 30,
+    "cubic_star": 12,
+    "adjoint_outer_loop": 3
+  },
+  "exact_symmetry_reuse_count": 21,
+  "GV_scope": "The full transverse projector annihilates all tree two-gluon GV tensors. Z_gammaA^(1,1)=0 because no two-ghost photon OME exists at that order; higher-multiplicity GV counterterms at this degree cannot enter these two-gluon OMEs.",
+  "scope": "Fresh physical spin-two marked-photon moment. Neither three-loop QCD gauge moments nor momentum conservation determine the simple pole. The extra-matter-trace zero relies on the proper-graph and MS-forest argument, not another three-loop integration.",
+  "input_sha256": {
+    "scripts/run_nonabelian_gauge_moment.py": "9d324a3bb7a55ff1216f601d340378e0ca71688c9e986e5864856fd812538097",
+    "src/nonabelian_gauge_ome.py": "7248238523cfa23eba61eb8a8531c215c876daec7534306fd6a02e104bd13156",
+    "src/photon_from_gluon.py": "c0c1ac972aa062fe8dd21a9a6cec9bcb7a920ba58c485d639615c4a8e5bc8797",
+    "src/photon_matter_moments.py": "98273f8b84da094e13dbb6f4e3270b3897dead5ead82b1e26f40b36e8cd06c0d",
+    "src/closed_quark_operator.py": "e2ac5735544625e27e1e5bb6743896fd9da5c3c7563ab45e8e9529cfc9969467",
+    "src/external_photon_moment.py": "6362bdcb91624aacab933bf5b4ee516ffc13b7f315bafaec58b081304daf8328",
+    "src/extended_colour.py": "61f1b282e40d2c4b9f71f43444ef6253fe95e5e546fec8e10f6ec8ba09e13f15",
+    "src/colour_audit.py": "49d0f5e00ce3fc1609af13c84c09c30ba4282b0bf079fa3152a4782772b908ba",
+    "src/mvv_input.py": "7c415c65a59f5faf2d7cf14dcebe50f556a6d45b8b71f17c5f2fa1b1bba41ed4",
+    "external/mvv2004/hepres2.h": "01cc2ae30b2d2194895a28ba8009dcf9b0895ef9bb1c0f305b347224470348fe",
+    "results/closed_quark_seed_check.json": "880f1aa1f9740ce652868eb525079cd8b35159ad8ff7b9faf05f4ed885c5219f",
+    "results/nonabelian_gauge_lower_controls.json": "7e611bfc5b272a2b1390c680f28585dceb6917069b4539ccd0563a9bd3a47d8b",
+    "results/photon_from_gluon_cf_direct_check.json": "858e5150abba61cefc0e5874282789e24e15bbdcd091aee3ac2a28b243fe0972",
+    "results/photon_matter_direct_check.json": "9cbcf14ab77348ce4d045ff8cc770e708f145271cdd41e83a34a065ac88b1dfa",
+    "site-packages/pySecDecContrib/bin/form": "8940df8c4f07a5ae1726216751ba523b6efb2cd8c779074519bbd19f0dc53f53",
+    "../4loop-dglap/external/forcer-68a30bfb2aec3672a2f674ca8666bfc970105e24/forcer.h": "a1f38781167d1815b27c41e2f6719ae8a9df6e34b16296ea278fa864e12d9fed",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-cubic-reduce.frm": "c6265e735cb49699cac92ecc7ef51848537f04ec1a683145052d524e319745cc",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-cubic-reduce.log": "cfcb0a050a542824c4661b9b5a4e8b5c5204692ba3915404650ec1db28224d8e",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-cubic-trace.frm": "05b274d717161aea78a28ea63415ff11ce7e6540ebb55481ec7a9b0d7d75902a",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-cubic-trace.log": "c2dc7cd663a52a04849e3b161c80762c851198d622df3f7cff1a610cf6c6a624",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-cubic.json": "9bd288c458af6e1fea8e2234ce285e7eecf214296eb0c4a6cb64554e99917be8",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-quadratic-reduce.frm": "c4aacbb3f4f42588f6cf38ac3076d5ebe15b242df2c41eebe5f187abb9d41b7c",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-quadratic-reduce.log": "5f1accc8bdb2a9430997ce2465599678bf0bdbb0988edaaa96aae579e77d05c3",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-quadratic-trace.frm": "8389bd04469195b74b404e3a2a858c65acf2310df926a3988e3da334a9bdc435",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-quadratic-trace.log": "ae3d1b24495a8d98bcbf75a86de7435057de0767512c2a4ecf85a76ea6fb58f4",
+    "runs/nonabelian-gauge-N2-v1/gluon-control-quadratic.json": "8fc1b6a9e2701b476a0e7dc0b4ef151ac0f52604a0dbf74db217e82942976400",
+    "runs/nonabelian-gauge-N2-v1/photon-free-00-reduce.frm": "23287e992eea851995412fcf6cb2084bd310d1025f924151474a661503cac552",
+    "runs/nonabelian-gauge-N2-v1/photon-free-00-reduce.log": "8db14104b626e7554c1a71e7a4f7fded2f17e10120f193365ae64f7bab973e3f",
+    "runs/nonabelian-gauge-N2-v1/photon-free-00-trace.frm": "4fa0fe7189eba297c32e7f660fbaf587a4e337729e73ed2627d65bdeb81b55ad",
+    "runs/nonabelian-gauge-N2-v1/photon-free-00-trace.log": "e5d244319d2939dab23a7944884c0178a127819a452f81945b3afb82c330d1c9",
+    "runs/nonabelian-gauge-N2-v1/photon-free-00.json": "7c227050e4fe9045541605cd01aa5d7b3c58f164399d6eaaf1d627e4c1b7e27e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-01-reduce.frm": "1650b83215377abadd8387a10f2a4acf86ce8fef9faa9a93e69f048b8e40109d",
+    "runs/nonabelian-gauge-N2-v1/photon-free-01-reduce.log": "50c2d7a0502bab1ced90ece7ff5949129298c86f2dcbcb188b7b0a894c007ecb",
+    "runs/nonabelian-gauge-N2-v1/photon-free-01-trace.frm": "e7491d8f22d58221f2804131990c2f5d1047a2fa154d88acebdf237ab033a6d5",
+    "runs/nonabelian-gauge-N2-v1/photon-free-01-trace.log": "f7ffc3fc917fa1a9142d28cf8c469e2154f3289506bcf3b3b8f463fed2b873f4",
+    "runs/nonabelian-gauge-N2-v1/photon-free-01.json": "9db6c268df1972d66fb77aa91bc1c7e11d069f4a8b1e907f73eace16cc647941",
+    "runs/nonabelian-gauge-N2-v1/photon-free-02-reduce.frm": "f9c7e450fa7d81680887fc5919f0ed56c6e5a472a92b234c1792babb0b44b347",
+    "runs/nonabelian-gauge-N2-v1/photon-free-02-reduce.log": "cf49a60b8b0a96eaa492152639f0f7a0bbb3c57caed823e79bf3f93d1351f5a5",
+    "runs/nonabelian-gauge-N2-v1/photon-free-02-trace.frm": "97be5e849ffdaec7d063d518af71fac47fe89bc81d8f5bc1bdcf219f234c130e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-02-trace.log": "ba9ddfe9611d4e70e34809d0256e7302c4d3995716cf3d6f533d00215fb585a8",
+    "runs/nonabelian-gauge-N2-v1/photon-free-02.json": "5c920c1d89c5ef0191209fa89fe8546a9a2137ee4d15ac16471be199574b6091",
+    "runs/nonabelian-gauge-N2-v1/photon-free-03-reduce.frm": "74c2726cfb9a8201ef19c624fa4bf4eaf448afe16ff44100b0fafbce8bd0d85b",
+    "runs/nonabelian-gauge-N2-v1/photon-free-03-reduce.log": "8baf9a932e6db3817cf099a018853444a96292ddbb709024ce531fee77212596",
+    "runs/nonabelian-gauge-N2-v1/photon-free-03-trace.frm": "06157020b3224246c3c0cbea2197b2a34592e756c777bc11bb1bf8bfad169548",
+    "runs/nonabelian-gauge-N2-v1/photon-free-03-trace.log": "16b8751919eff6e87d1084c0a630bcd08ddf767f8c355bb4e48aaf63ae909589",
+    "runs/nonabelian-gauge-N2-v1/photon-free-03.json": "f07b4a0988efbd9c192eaea83b4a5160f2cb73e08c0403ada1749299571877a8",
+    "runs/nonabelian-gauge-N2-v1/photon-free-04-reduce.frm": "33b186647dbb86d792f8efa1373b9ab30880b81e6661e8420e801161c817486b",
+    "runs/nonabelian-gauge-N2-v1/photon-free-04-reduce.log": "a80a4f62715f1039868767273bcdcc6cabe7c339868d5d1be7732f6a737297e3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-04-trace.frm": "1f1b8f264f44c25ee37421cf76b3b45922dee49f1b87ecad789f7387bdf96c23",
+    "runs/nonabelian-gauge-N2-v1/photon-free-04-trace.log": "5128ab1fb3426a5593b20a40697476bd51e3e632d1427b345732c269f98efd5c",
+    "runs/nonabelian-gauge-N2-v1/photon-free-04.json": "0a3540b2f3364c221c05270acb3dd162d05e6cbacb943d4a86bbae02fd43caec",
+    "runs/nonabelian-gauge-N2-v1/photon-free-05-reduce.frm": "3fcd1838b8e654272d0336a1d27d005c452135b1a25c1216b7fcd2653d20bdb3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-05-reduce.log": "7d6cf9b1308245ea3353f78a63cf59a59f6b0ea6597cbe00854b109e0663c655",
+    "runs/nonabelian-gauge-N2-v1/photon-free-05-trace.frm": "e74f1ab987ebbc9f48da2297c07d73b16ed22f6c5e0341192591716ac8450463",
+    "runs/nonabelian-gauge-N2-v1/photon-free-05-trace.log": "50833c6edc34c2a5b60c07f05f7f86f4c0cfdf20ba2c429d8dcaf64b5966ebd3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-05.json": "702f34ba708c840e93e11604409f9cc78a47b6e94f045985c387749e0aa576c3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-06-reduce.frm": "240d1001bbd0027ca1e4a3718aeb89944ac4188bc765347f49f9ff1b6c4084ca",
+    "runs/nonabelian-gauge-N2-v1/photon-free-06-reduce.log": "ee4bd9fa6b37866b0d8f6a9bafb637573cfc7bf144e9967e65a1fb5d822d072f",
+    "runs/nonabelian-gauge-N2-v1/photon-free-06-trace.frm": "892b9531bcce965609a8d8d27a6b13408a9d56a7eefd86509d0c332e4e787704",
+    "runs/nonabelian-gauge-N2-v1/photon-free-06-trace.log": "00a5379f3b910c39de453685d228d7ec093b6c692664d0f95524c1acb5fd129c",
+    "runs/nonabelian-gauge-N2-v1/photon-free-06.json": "0b641ae67fc50b5e5c7e6df7a399f874074c892ece72bdf69a7580d6250cbbfd",
+    "runs/nonabelian-gauge-N2-v1/photon-free-07-reduce.frm": "38f2f22b92aaadea0037edc1a8483384ecdd09dab23332476112dbabf7e90afe",
+    "runs/nonabelian-gauge-N2-v1/photon-free-07-reduce.log": "cae95f2cd43c923b670f96d9cbd43eb77a10bac502b82863adfa427cca42b807",
+    "runs/nonabelian-gauge-N2-v1/photon-free-07-trace.frm": "9b71f0f1ce2a8264c47d3d625992e8b029f7ae3cd809eecd3109056e51ade1f3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-07-trace.log": "cd66b3a1571f89ca38cb5ba4681b331fde132c8a6aab6c767b97b1d15c9a66c4",
+    "runs/nonabelian-gauge-N2-v1/photon-free-07.json": "4d078cda445a5058a2ea576f303fee5ccb48c9b0ecdf7539e7c377c4c3d5a868",
+    "runs/nonabelian-gauge-N2-v1/photon-free-08-reduce.frm": "ca2e790a8ff60f15f0058ae55c3755adc1220f5a39791acf260fbb91650f057e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-08-reduce.log": "afa330eaaf8dd221a356cf73d47414e1ae390918f699df5de4ff15e8c3c70891",
+    "runs/nonabelian-gauge-N2-v1/photon-free-08-trace.frm": "22c14bf5e55665a6ea781153fc3c5189a9327dca12f40eb01cc3372455699b38",
+    "runs/nonabelian-gauge-N2-v1/photon-free-08-trace.log": "94ac246540554f2a9bfc05032c2b4364befc2ceadb5ec30422c58d048a17d35f",
+    "runs/nonabelian-gauge-N2-v1/photon-free-08.json": "3f415bdc9105ed94582fdc27a1edcecf64d2323b862471d7d341b8a5222ac13a",
+    "runs/nonabelian-gauge-N2-v1/photon-free-09-reduce.frm": "46ade5e81888870b054a128a38497cc30ffe1283f7986456f7facef08109e93e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-09-reduce.log": "a660e17b001ccd815043ec4f82e51313cab4a5b2ebd3dde2756e46e0386082e1",
+    "runs/nonabelian-gauge-N2-v1/photon-free-09-trace.frm": "bb85a1b3226d77f8ad1ea06b379894f997c95bee126f434b39472190e2f29552",
+    "runs/nonabelian-gauge-N2-v1/photon-free-09-trace.log": "b472fe323297b73dc4e77ce99ed9252bdc2e5130fbdfe32894ba68c660945313",
+    "runs/nonabelian-gauge-N2-v1/photon-free-09.json": "9b1ebf3f8cf26552a533f5b0a294fe570f86de6fcf982340d029fb7fd9d3513e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-10-reduce.frm": "d6afcef3e7942c7567fb30a99c91725aaf7c5bbd634934f7b42dca9ec25c07b1",
+    "runs/nonabelian-gauge-N2-v1/photon-free-10-reduce.log": "05a60cd44c680bce29d9c0c73370336c740796207dc995a199bf4e40538e7406",
+    "runs/nonabelian-gauge-N2-v1/photon-free-10-trace.frm": "e94376143eae9d20809e4080823a04ce6a300e2e430fedee082617a9f02ccddc",
+    "runs/nonabelian-gauge-N2-v1/photon-free-10-trace.log": "c94b3f292ccd7d120f3904ffb44aac9e0f6355eedbe2aa00dfefc970bb5d5d25",
+    "runs/nonabelian-gauge-N2-v1/photon-free-10.json": "60662aa18a6231460de58b6cd04a6fe46b9cbb82a99e85b393a1b022eb1859b5",
+    "runs/nonabelian-gauge-N2-v1/photon-free-11-reduce.frm": "47f2d01e393a8392232dfc2cceacc60412508d4762cbd576d0d12ef11d6a8081",
+    "runs/nonabelian-gauge-N2-v1/photon-free-11-reduce.log": "dec5307f887a371aa13ab504b8e49e5ecd6349a8f123407ed50e0f56e2ca02de",
+    "runs/nonabelian-gauge-N2-v1/photon-free-11-trace.frm": "9cf1098af81a87599f29436271c01dd9d42caedf55326f1c281af6e05185fe4e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-11-trace.log": "da9513ecb8dc69411328a28696f690c76a5d0f2af7f9e69e2444a2e6f8bf134a",
+    "runs/nonabelian-gauge-N2-v1/photon-free-11.json": "3b7dbc9baaeb646367eee47662a1ba0b5822d060340fc503a56f9da9373c465b",
+    "runs/nonabelian-gauge-N2-v1/photon-free-12-reduce.frm": "85502ed19d19fbcb96e53a6713b9407abb25172915d525f85199f4f56e8928c4",
+    "runs/nonabelian-gauge-N2-v1/photon-free-12-reduce.log": "40afbf2aac9092423abd85022ba898aaba2b00bc41d2ba6a782688dd56c677cf",
+    "runs/nonabelian-gauge-N2-v1/photon-free-12-trace.frm": "1396eb17497d92b60a72544745545392eeb2aa2e3de89e19805a1587d8bd51da",
+    "runs/nonabelian-gauge-N2-v1/photon-free-12-trace.log": "9f5fcc8bbc30a7d4178bce4b2930f397fb2718101d394c86f5801acd7ec60320",
+    "runs/nonabelian-gauge-N2-v1/photon-free-12.json": "fbe4adbcfcf58e3b88dbab6fa2f5f478d11f0adb023d8d8e0f81a5f669d1c2a6",
+    "runs/nonabelian-gauge-N2-v1/photon-free-13-reduce.frm": "55eed1fb3370e9155f18cb1e1eedf43f6c8713945d200bc6a8fbaf581c867521",
+    "runs/nonabelian-gauge-N2-v1/photon-free-13-reduce.log": "578554cd7d3117e4709950f0ff8db4a752f11ad2ec45442ece4ccf1daaf0711b",
+    "runs/nonabelian-gauge-N2-v1/photon-free-13-trace.frm": "e68b9798b7123302bab87ad55abc9501cf09ea550365388da501986edebfb4f7",
+    "runs/nonabelian-gauge-N2-v1/photon-free-13-trace.log": "72ddfd223e36f830272c48f616995b955eb4370319b358717fcf758dcfe56711",
+    "runs/nonabelian-gauge-N2-v1/photon-free-13.json": "3fbc3a904b6c0815a826fb0b36cc3abc2c86c6ace56bc0459dfad2ea2ee4604e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-14-reduce.frm": "9a02e003b020ab6031ae5d97a0f73f6803f45ec724634183071ff4d93b1a7a3d",
+    "runs/nonabelian-gauge-N2-v1/photon-free-14-reduce.log": "ed13499770e205eb35ea5821d14bedaa3afa475b29e2230db7c3f44eb434c7b2",
+    "runs/nonabelian-gauge-N2-v1/photon-free-14-trace.frm": "96b8e23a834e8d8d6ffbb1f7613a1c332b90049b286bca89b4482d4f97539bf9",
+    "runs/nonabelian-gauge-N2-v1/photon-free-14-trace.log": "23c3fb969f2d8403862b9d1c10d6558ee8ea27ad15145da790e4a7d3a87c9590",
+    "runs/nonabelian-gauge-N2-v1/photon-free-14.json": "f2c3d97dc2ddb4b8e351894397cfe233e29622b3c86293ddfa092dbc3711f53f",
+    "runs/nonabelian-gauge-N2-v1/photon-free-15-reduce.frm": "79e337bbd1ee9ad1871b1fe5cc4f715136470f2e171a7fb6dfd7b31ebf959375",
+    "runs/nonabelian-gauge-N2-v1/photon-free-15-reduce.log": "83df3cdf28b5622c363e5d40b67f400595ed7d878429bc9446721ec48999e0b8",
+    "runs/nonabelian-gauge-N2-v1/photon-free-15-trace.frm": "25d4221132e010f05f305527f65caabbb02cdb7acb84116bfc0e70a3b47cf1cc",
+    "runs/nonabelian-gauge-N2-v1/photon-free-15-trace.log": "38b943a765657cb55f15d1e64aedbc4af624b9d315f045320cfb23ad5e664144",
+    "runs/nonabelian-gauge-N2-v1/photon-free-15.json": "638032878d9db994041d6a978bdf4a8710ba3a8c637b6b7b084825119e889a34",
+    "runs/nonabelian-gauge-N2-v1/photon-free-16-trace.frm": "732393b4e6c4ff5f8558ade9d2b771465c2492778a0b323442aa93b5394e9620",
+    "runs/nonabelian-gauge-N2-v1/photon-free-16-trace.log": "55d07c22df6e9880929cad5034d436d99836ae3a18c367332b7d75e949af8bbd",
+    "runs/nonabelian-gauge-N2-v1/photon-free-16.json": "ea5078273f1e4cff7fba7892d911ee56a66aa34e46b23425edd8adbca61aeb5c",
+    "runs/nonabelian-gauge-N2-v1/photon-free-17-trace.frm": "138ab19777275a94ad3d34fcc9220d14196d30fbe4cf3f00690661f686442081",
+    "runs/nonabelian-gauge-N2-v1/photon-free-17-trace.log": "f30a41bd2af1782472dc450ad2c1796ee98448e493add0d8c60518ee4a454f70",
+    "runs/nonabelian-gauge-N2-v1/photon-free-17.json": "e13045e68611c1eca4be5a6e55222ca18df07cbaaae9d69edb8192ea438a41b2",
+    "runs/nonabelian-gauge-N2-v1/photon-free-18-trace.frm": "88d12bc09ba0d1e3f0547355df480cca416e122be901ed4c9063f7f747820a73",
+    "runs/nonabelian-gauge-N2-v1/photon-free-18-trace.log": "32e976a5fb5b4e7e222518f1540bc1460486ee5a141a8d69b7e705e065ac2154",
+    "runs/nonabelian-gauge-N2-v1/photon-free-18.json": "d02c1453b4f14c42558b4a49b52ef29baf7dc9eeaccf756c0135dc02d7cfadca",
+    "runs/nonabelian-gauge-N2-v1/photon-free-19-trace.frm": "1a4e69a327ccf394b2daa4e5395ed48cfc79ba287221f302ecea46e453bf5a7d",
+    "runs/nonabelian-gauge-N2-v1/photon-free-19-trace.log": "ab5b8986501e9860fe7338ef2d6852cff26130a7d7e8993ca27df6b4891cb051",
+    "runs/nonabelian-gauge-N2-v1/photon-free-19.json": "467d6d9b5d62e3f9ead3cea5eaa2c1fb1c5b8385ae29eed2a6303e5c82e50473",
+    "runs/nonabelian-gauge-N2-v1/photon-free-20-trace.frm": "346fa3237dda9e99a79651dfc07c14469d0547be8dd31cfae00f5d6bc0826dfe",
+    "runs/nonabelian-gauge-N2-v1/photon-free-20-trace.log": "c7d81353ebc583085e60375964b3ff5850a51f643ca0b6edccb670155cc36f1a",
+    "runs/nonabelian-gauge-N2-v1/photon-free-20.json": "d104489d5a60df89768fe52fbfcbfa8c85165b3fa183fff5c21aa6aede0ae839",
+    "runs/nonabelian-gauge-N2-v1/photon-free-21-trace.frm": "44badb41380b9e6ffac22c79be625d35c81577b3d20dfa4a2c905a19e1a3a97d",
+    "runs/nonabelian-gauge-N2-v1/photon-free-21-trace.log": "7553d2528ce96a3836d5c573db54beedc598a54df85e344b09b19028fd2cee7a",
+    "runs/nonabelian-gauge-N2-v1/photon-free-21.json": "a8fb02eac6dceada96eeb1c5858970c502c4f8d64e817da4fba812fd93fe9de6",
+    "runs/nonabelian-gauge-N2-v1/photon-free-22-trace.frm": "654cf1038e54563272a62ec0f78bc2a7265443041bc377b04ba8825777d67f98",
+    "runs/nonabelian-gauge-N2-v1/photon-free-22-trace.log": "42d35f9e0045c2543fccb352aa88547bdf03220eaec50c456efb019d66ff3b1b",
+    "runs/nonabelian-gauge-N2-v1/photon-free-22.json": "383a3061aea20ca3127af9fb493121f7a18629ac5133e2b3224bc75ec40c0f77",
+    "runs/nonabelian-gauge-N2-v1/photon-free-23-trace.frm": "7b04650656bc5a18016e5b9d55f0c44d7c943d5a107a624f5c20e2bfd6ff47aa",
+    "runs/nonabelian-gauge-N2-v1/photon-free-23-trace.log": "e02642b8412a6d047457058b2e9817fc0c5abfa1894466e9cf7018809659a0bf",
+    "runs/nonabelian-gauge-N2-v1/photon-free-23.json": "cc3cd10657b29ccd0ab4753517089d78ffd6a04561fe9d3aa0fcb02db160cca8",
+    "runs/nonabelian-gauge-N2-v1/photon-free-24-trace.frm": "541364d4e135bdf3f95b946ddaf5be7c31a5010a80cc0389ddd57351eb17dbd0",
+    "runs/nonabelian-gauge-N2-v1/photon-free-24-trace.log": "c90dde8844a6403ee0c5c1ba996164009aad4261afb56624cdd2f3b2a6228c92",
+    "runs/nonabelian-gauge-N2-v1/photon-free-24.json": "12821d7fcc16e053e590d347406ef44a70423396aaf64956202cbc24ccdb5127",
+    "runs/nonabelian-gauge-N2-v1/photon-free-25-trace.frm": "7ba559d9a21fbfd43f2d424c3f28020c45d6a5a41cb46692faca082ab15d2988",
+    "runs/nonabelian-gauge-N2-v1/photon-free-25-trace.log": "3167068452151f63ee693291054b4a994c3d6a9132f1e568cc4deec2064ad8d2",
+    "runs/nonabelian-gauge-N2-v1/photon-free-25.json": "bf52905da6ef374d7512344f4608c651071dbc226dba08db9ae62fa3ca048e5e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-26-trace.frm": "41f143b28ec766278ddc972ebf2d039a5154fe3226d43db65752ff8eca83dde2",
+    "runs/nonabelian-gauge-N2-v1/photon-free-26-trace.log": "2723adeac82ba4e57eba779900c81650b7d035fe86f6f0b8b3ca10f3934670bf",
+    "runs/nonabelian-gauge-N2-v1/photon-free-26.json": "92301d63f1391111a47e06a0acf0682eb9b9978b7b06a2c6cd147a6d76b49d21",
+    "runs/nonabelian-gauge-N2-v1/photon-free-27-trace.frm": "bf9817c0d5963a329978afbfe7905ccfac24a1b5fc2e93dc37a80e8385df126c",
+    "runs/nonabelian-gauge-N2-v1/photon-free-27-trace.log": "9fd5ce089066c5263370994f0417c8535f6f3fd54090ee1e69815c45714f0e31",
+    "runs/nonabelian-gauge-N2-v1/photon-free-27.json": "f6da2b51207a74ce5e8bcaeab20f22e5aa18009fa5f28386476a2bc0b881ad05",
+    "runs/nonabelian-gauge-N2-v1/photon-free-28-trace.frm": "9ead74c40fd029d7479f4b306c5a73ae19a21b3ebbc455afc97e1ae36c264f3e",
+    "runs/nonabelian-gauge-N2-v1/photon-free-28-trace.log": "fc361402fe39de031c0faa41e411cb1e6908ae02b8eaa842bb08f4d1394439b3",
+    "runs/nonabelian-gauge-N2-v1/photon-free-28.json": "40238913924a6e42b4cf79458b10eaa65353e5c12df340b94d4f539968752c09",
+    "runs/nonabelian-gauge-N2-v1/photon-free-29-trace.frm": "92348ec8cb62e969b93b76fbb679c44fe4efcc8d4e0600f4359a1b2d3f718e02",
+    "runs/nonabelian-gauge-N2-v1/photon-free-29-trace.log": "197aafb717a19ef0c4ac880ded1a639a39e219f9496dd4feee10bd8faffca162",
+    "runs/nonabelian-gauge-N2-v1/photon-free-29.json": "d7bf5c6f79a958e41a4f63119ad39114af8ae476908da266ef104716a8b9811e",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-00-reduce.frm": "8b9a75dfb2495936748cbb96ba3dfa16f45ebb39ba5a071bfa2f339b4fa46b4d",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-00-reduce.log": "c7824040f3035dc9db1e7fc0fed6add1277b3c753dc31255bb62167f3872520e",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-00-trace.frm": "6d32b7b113447868feb825b38e4e5a360173f21e092e2ef2000bb2c0bf293bb6",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-00-trace.log": "e02d996f91ddb591c45daf4934791125066ff8ca59c30b22c53708dde9b1f3dc",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-00.json": "ad6cc3603108d3fac5062f0b388cadd30c64bb267648af0bfcde37f236ee34cc",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-01-reduce.frm": "c92f1db07c3ca16066dacc7bb20c2c3cc28e6a987a626a23e426f2597285edff",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-01-reduce.log": "f4715f10a5dca4f780717f45c5c76e19e713043cb50197f421ee29d271811cb7",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-01-trace.frm": "28957a5ab3feac04e988053e0fc2142b80eabdb40452716b5bd5ac02c95ef5c0",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-01-trace.log": "21c79ae46ce0195f7dbf84599a3c2fee66a28ad30ad57fcaefd66c67383cfa8d",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-01.json": "fb7e1f26919b8625548fadbd3c6d870e8af073b2aab542b003c12a2f54b944aa",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-02-reduce.frm": "e5b4f60b8a815d92292e4e3d50fa874f1cc4c7e2606e1ebb5b1fde5f0457b12a",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-02-reduce.log": "2a5e679a95da4bf0fe0626b20d718b746e5fd3c62bcc70a2be1d72d797cfda79",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-02-trace.frm": "83f8ad14d1abb88aa76233b25194cf530231fadbd7d565f9775a6aba137de7a6",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-02-trace.log": "4e827e8a630bdc421a67376d4ba435ee58217e614ec57485e09e6effc48a61d2",
+    "runs/nonabelian-gauge-N2-v1/photon-inner-ward-02.json": "b1e5d7b5d2b86f88161ab45a14287dfdf7a0aebd37443ca562b5cb373994193a",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-00-reduce.frm": "eb8e9d527bd9c0be85be38b064797d533aff2adf8f11ea00c714f7b20d387692",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-00-reduce.log": "6b659ec01c15fdfdf29e9437947700e7aa4dc6776a8202bcd69346ad54fd426e",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-00-trace.frm": "e0d9f3eca1576c4ac9703ee4e35c6b568484c2002d26adc72685f0423db366f5",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-00-trace.log": "ea81771dfb00da531925e2271185681acd4fbd5f11e32d5142f512a4c16e27a1",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-00.json": "aa30d321ab8bb840c816c75e288e49f6a1579528208dafbec8af1843c7529de5",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-01-reduce.frm": "e92abd16b9c4131e64ac6a62d191b78f0c406cdad657cdeaf29cfd919e9b2c41",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-01-reduce.log": "fa4870d03b09ebc069e436cff2c3998bb91f68ea7c3e90f332dcb1049ed95489",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-01-trace.frm": "ee2d13489087f86f510db66124fc98c7275b6d6897e12b69e6d196678fcf6900",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-01-trace.log": "7a56ef5885567e6e74f81d1d60b71d994be32292eaac9d642bb45ea7d37ea352",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-01.json": "4140ce9054ac766a760fea44993120b75ff3a70235790ff779bf1fefc3b6cf15",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-02-trace.frm": "f9b68c2cb3d7a926d298a3aea8a514fc3a115a649ba1c851ff54d35d11841cac",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-02-trace.log": "fe4028ea18000937df5ec83d7e8892ee0bdea43ca0bae7c2cdc86efdb89fd3fb",
+    "runs/nonabelian-gauge-N2-v1/photon-outer-02.json": "2d8002b34e9c8a3a1bef427e6c0be7c53dc2638102d3f090e79d02eb6289ac5d",
+    "runs/nonabelian-gauge-N2-v1/photon-star-00-reduce.frm": "9e636c96cc7426a8d89484a9678cd5ceb9b88017086ed090af55890e37f3fd37",
+    "runs/nonabelian-gauge-N2-v1/photon-star-00-reduce.log": "7b878ccae11adadab570887d2966b29b24590a7de8f9332fc00af4aad39055b6",
+    "runs/nonabelian-gauge-N2-v1/photon-star-00-trace.frm": "d274fba934d2e8bf3e4e63e203e4b295d62f1e75491023a6118bb5aae96f7d33",
+    "runs/nonabelian-gauge-N2-v1/photon-star-00-trace.log": "489073e96983a69076faf45f56c7ac0e67b55ef126e2c6d0ab6885cb9e4458ea",
+    "runs/nonabelian-gauge-N2-v1/photon-star-00.json": "6a98893a5b3d903aa9c9af9b41334f42c9dd8b4834a97c760e5aafbff98310f3",
+    "runs/nonabelian-gauge-N2-v1/photon-star-01-reduce.frm": "9e8ed39e7926a0f781ae750afb3b2884a93ce27bb5dc8b2abc24a8406e3eb074",
+    "runs/nonabelian-gauge-N2-v1/photon-star-01-reduce.log": "de741ebef293bd102135e72239c2fd7d25327b2bc7e8a0cb1d932b1b3a2e4e3c",
+    "runs/nonabelian-gauge-N2-v1/photon-star-01-trace.frm": "6260a3ab841b9b613fef119c4aefedcb0cbd93750abd20d83edaec343f7af940",
+    "runs/nonabelian-gauge-N2-v1/photon-star-01-trace.log": "fe9c1a93f4c37f284becfb63cbce8d94fc42d4904a2c9f5c5c50a82dd774850a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-01.json": "3d2b816012f2c172b3be0e84a544a8fc8759dd2e4261e51ae678f46c5ffbc20d",
+    "runs/nonabelian-gauge-N2-v1/photon-star-02-reduce.frm": "d4e1a0b4729fe364b47ae950dd8e8bb1eeb830727dfa643996acdad26dbf8771",
+    "runs/nonabelian-gauge-N2-v1/photon-star-02-reduce.log": "2ae9190af543abe70d6b222cf2655678690966864eb44a8c4c2c349a887faace",
+    "runs/nonabelian-gauge-N2-v1/photon-star-02-trace.frm": "47245393a67e76719eb11f1de9024d990116255dd8336348cf5900e55fd3b023",
+    "runs/nonabelian-gauge-N2-v1/photon-star-02-trace.log": "d951407f35b6aafeb8272c15aee23c19b8a6499044303f63aea99b8a5a050626",
+    "runs/nonabelian-gauge-N2-v1/photon-star-02.json": "3cd30ab342d9c10bb452cd1c7c62a89396ab1081b9a4a943463db15a8771ab97",
+    "runs/nonabelian-gauge-N2-v1/photon-star-03-reduce.frm": "ad1509d6333da73d319d049b836604b8594d90748aa8c9257514007e26ed3040",
+    "runs/nonabelian-gauge-N2-v1/photon-star-03-reduce.log": "75e0183593a448485dee2379d86f49712a19e95541fe684e3fe414987be629b6",
+    "runs/nonabelian-gauge-N2-v1/photon-star-03-trace.frm": "e335e067a79e2a9b4665e57a71a79273acdbc80555e99f10df50319f79f78c1d",
+    "runs/nonabelian-gauge-N2-v1/photon-star-03-trace.log": "d0e0bcb0160b7a8f37fb995c104b4d20207a297bb39abe0af53e5c6761fa6657",
+    "runs/nonabelian-gauge-N2-v1/photon-star-03.json": "076b81ab74f14ce5329d83d41085c4340045fb9a52b0f8af17795a532bb8d3c1",
+    "runs/nonabelian-gauge-N2-v1/photon-star-04-reduce.frm": "dd94ffa989e02855d0adaa50fd47c0a5978fdc11aea0a96bc678ce841408ac7f",
+    "runs/nonabelian-gauge-N2-v1/photon-star-04-reduce.log": "7a458568529b4302ff3568a381509ca464d2e59d3f907715a2628303d32210dd",
+    "runs/nonabelian-gauge-N2-v1/photon-star-04-trace.frm": "989e2dfba007ed8cb1811a72e43ae3efbfc0eecbab92b55ed443f03211cfce0a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-04-trace.log": "cbc4390fa35b99efb71a024c0f3497b349d73c15694f9cff77a1ba1ee65cd1fb",
+    "runs/nonabelian-gauge-N2-v1/photon-star-04.json": "67273b56342f0c97984d8bacacd2d932620731958156d1398ba8d08401b1720d",
+    "runs/nonabelian-gauge-N2-v1/photon-star-05-reduce.frm": "fc6a7095ac54eac2a049e954caa2e13394b5e5e2507140866a1dbde256ffc811",
+    "runs/nonabelian-gauge-N2-v1/photon-star-05-reduce.log": "3629a7f689eef30b96e3032270da7ac41e71560fe075a88a4b3802789b9cdc18",
+    "runs/nonabelian-gauge-N2-v1/photon-star-05-trace.frm": "d3caf550b1b43475cd48a099a484488eece0213dc72760a7f06f7c5d77e933d7",
+    "runs/nonabelian-gauge-N2-v1/photon-star-05-trace.log": "748a200352dbfa576e100e3635177d824f44bbd9d36c3337a36ffbcc614ec236",
+    "runs/nonabelian-gauge-N2-v1/photon-star-05.json": "299668f2bc0c11384e69fe49712302e5931d36a8c73d40eb924ec11a8ee3697a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-06-trace.frm": "47c6c6c875fbb04dd60edca611936b15715cbdb1a0b87f945a205bd61fa0354a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-06-trace.log": "20dcb47aa0d4258e74136ce259a1907459496252983aab80bee160185b9450e4",
+    "runs/nonabelian-gauge-N2-v1/photon-star-06.json": "67140c919453df6996a96960e4fc7d4957c9cfd42b864df9ceb8e3634138c024",
+    "runs/nonabelian-gauge-N2-v1/photon-star-07-trace.frm": "2996f8998c44327f88384c1b469b4a488e40706a8c4dde9db634e333bfb03d7a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-07-trace.log": "d9e517d4842cd3ee08ec7bc4a39e2ce3367a768a6f0784f6598cae9c76d466cd",
+    "runs/nonabelian-gauge-N2-v1/photon-star-07.json": "008238cbb7cf7b2ff7e20e0b48a9edbf8388737172174b8a312189e4eaad0886",
+    "runs/nonabelian-gauge-N2-v1/photon-star-08-trace.frm": "f8443dad92fdf1462de151cfa3d9effd6dd2b4baeae2221a982a23e40d9cff02",
+    "runs/nonabelian-gauge-N2-v1/photon-star-08-trace.log": "bbe905ac4685b3f9b5114e16b7b40ff3a876bd49c8fbd5f8472e54457aa1a149",
+    "runs/nonabelian-gauge-N2-v1/photon-star-08.json": "47d6137f74dafc848d414ba4051b26cbf341434597596a81d9165a59dc4788a1",
+    "runs/nonabelian-gauge-N2-v1/photon-star-09-trace.frm": "7e5ff10e93ea6f652de1157f256741de72624df0f94cfdad67fe02c98527d1a0",
+    "runs/nonabelian-gauge-N2-v1/photon-star-09-trace.log": "6a8c8a414b925a4bf10de043c315ed4ab3f87c9493683eed9957c21b8aa05512",
+    "runs/nonabelian-gauge-N2-v1/photon-star-09.json": "7d04aece7dbd245ce7ab7af0e953943e2fca4f97b3ec804a764ea89a714a6cd7",
+    "runs/nonabelian-gauge-N2-v1/photon-star-10-trace.frm": "0f26099b883e3d86b9e18326e0fd6b64400b534472c7d91159d8d512bef61b6a",
+    "runs/nonabelian-gauge-N2-v1/photon-star-10-trace.log": "12dec5edc4e7e76a71d0222c2a529d4eceb44f35caeb20f3f872459841a2da0b",
+    "runs/nonabelian-gauge-N2-v1/photon-star-10.json": "bee62999f3d13c92b90b3c577dcb82be29d45f9dbd80c7dafebb56b0c4f1f17f",
+    "runs/nonabelian-gauge-N2-v1/photon-star-11-trace.frm": "767fa2e3c324553dfd2c31dd1fa3fc5899ee7a7fd5bdd92df94c48121affff2e",
+    "runs/nonabelian-gauge-N2-v1/photon-star-11-trace.log": "e7512e4dd12f0b8c6e895448bd47b48a5b332261bb211cbfeb54d57fe11bedbf",
+    "runs/nonabelian-gauge-N2-v1/photon-star-11.json": "6b2d3bda8125685fdb53ff79b43d9636ce1f81ed8db85b7b57526bc3a3ea3979",
+    "runs/nonabelian-gauge-N2-v1/projector-T1.frm": "639692d93ca9f6cc7d120d444978465a48ee87885bdc0d68e469ac65b076ea7e",
+    "runs/nonabelian-gauge-N2-v1/projector-T1.log": "c5564ec83ac09157d24e1bc35db32ef2720b5101f3368da418184c8b4a2e264a",
+    "runs/nonabelian-gauge-N2-v1/projector-T2.frm": "1f4ec7260ca467d9e90f32e4adb76fc7d93ee3f9108135fa37d0730e48ad2b06",
+    "runs/nonabelian-gauge-N2-v1/projector-T2.log": "2572b41f79daaea2a8d1ace48ec819e43023ed6f88aa4b2c504998cfc713138e",
+    "runs/nonabelian-gauge-N2-v1/projector-T3.frm": "7ee1317ecb1c82d053456fe856f64bf6e84e9f1f522d00b15e6f3904424ad698",
+    "runs/nonabelian-gauge-N2-v1/projector-T3.log": "2572b41f79daaea2a8d1ace48ec819e43023ed6f88aa4b2c504998cfc713138e",
+    "runs/nonabelian-gauge-N2-v1/projector-T4.frm": "3a86d023ed2b2a0d690836a06e0287593d903a3ffb5b1ea36ab664e9bc7d75c9",
+    "runs/nonabelian-gauge-N2-v1/projector-T4.log": "2572b41f79daaea2a8d1ace48ec819e43023ed6f88aa4b2c504998cfc713138e",
+    "runs/nonabelian-gauge-N2-v1/quark-free-00-reduce.frm": "670e07e735b88f13af58656fcb3a764875ba21a4f967233592a0f891bf9b41c6",
+    "runs/nonabelian-gauge-N2-v1/quark-free-00-reduce.log": "1f6018c12053adc631f2976c3b8419f062ddbd9397e43508db46836d8742e9eb",
+    "runs/nonabelian-gauge-N2-v1/quark-free-00-trace.frm": "ade5ecea2c4b4316196de290c29fe8833191be8e414a173c866cf2aade7e9ab1",
+    "runs/nonabelian-gauge-N2-v1/quark-free-00-trace.log": "abbef439638605acc210afeea32187292fc469dafe920da9e739bbc94c7d7b82",
+    "runs/nonabelian-gauge-N2-v1/quark-free-00.json": "154aa492b6a3f37e7237a1cbb478111b03dac9c8fe0ac7da2f7ba67d6aa8f4c2",
+    "runs/nonabelian-gauge-N2-v1/quark-free-01-reduce.frm": "9724149cd427f30e129081806b597f5bcd3d11dfdb3522175709d0a25824df53",
+    "runs/nonabelian-gauge-N2-v1/quark-free-01-reduce.log": "ae213220482d86ce421860a30735e3b8284a7b042aeec7bd37c07d4fff096251",
+    "runs/nonabelian-gauge-N2-v1/quark-free-01-trace.frm": "54672a2574a8472c83b5335bb55c41a8c02e29850b01a667f863191ee71cd198",
+    "runs/nonabelian-gauge-N2-v1/quark-free-01-trace.log": "e0456bb62c7a3017f25a2cca2a21c388bef09c124560d15394e055e332948929",
+    "runs/nonabelian-gauge-N2-v1/quark-free-01.json": "d0c0c7b66fe4994fc90337e898bc152b74eb78343c84378e8f9b5fedecc72ab4",
+    "runs/nonabelian-gauge-N2-v1/quark-free-02-reduce.frm": "3c28f8d89c7e18b237e14fb086d1c3fe71a910db7a7b66277dff8ff77583564a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-02-reduce.log": "87c360153685a2788f897517f50beb985f7151929e7494cfde5b859bf6349253",
+    "runs/nonabelian-gauge-N2-v1/quark-free-02-trace.frm": "166e41030339b3d9018d8de7ae0b104a01209823f1de43309b66527edbe50b99",
+    "runs/nonabelian-gauge-N2-v1/quark-free-02-trace.log": "fa5b8e976fa5d92fa1410b0f915805090c88fa7eca7ed48d06add27df7658e51",
+    "runs/nonabelian-gauge-N2-v1/quark-free-02.json": "62f4e5542ef7262385929c1de11c1b86c763c43a71e199378d74f6df912e24d4",
+    "runs/nonabelian-gauge-N2-v1/quark-free-03-reduce.frm": "647951ba65929f4fc6e711c81d626a5dba6e85b6fe688bdc03c3f2e3d64bcb81",
+    "runs/nonabelian-gauge-N2-v1/quark-free-03-reduce.log": "3b22ebe4b58bfe1a5864d5550925b1d2aaa23ce10ca38df23acaad83f4e68cf9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-03-trace.frm": "61f6baabff724c0b7e2c0f6ba764eaaf0a11b324f434eaa859ebda6b3fcc4e88",
+    "runs/nonabelian-gauge-N2-v1/quark-free-03-trace.log": "0ea9e073570ca77f0f45347fc3433ebe92ccc94da64bb84dc19cf0c0ca3e6ff2",
+    "runs/nonabelian-gauge-N2-v1/quark-free-03.json": "364261c9b0cc92ea705dbcc286a31b7c736c9b3f0b83dcec7f582202a2157015",
+    "runs/nonabelian-gauge-N2-v1/quark-free-04-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-04-reduce.log": "d469a87f35b4c92864808f45d66ee9e8ea8aecc775c7cf4650e5ee0a3d4a53e5",
+    "runs/nonabelian-gauge-N2-v1/quark-free-04-trace.frm": "fd1053096f359c4c659495ba3c27f91ae8a61a1ded07226a42cc18a7389607ea",
+    "runs/nonabelian-gauge-N2-v1/quark-free-04-trace.log": "19b3c27600d6877633dcbe761531bf8a20932d058af45f6ab13bf826be201fa7",
+    "runs/nonabelian-gauge-N2-v1/quark-free-04.json": "b21885778868e858ce8731af78e27fe64af3ebb6d939eaec977580d41bd845fa",
+    "runs/nonabelian-gauge-N2-v1/quark-free-05-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-05-reduce.log": "d469a87f35b4c92864808f45d66ee9e8ea8aecc775c7cf4650e5ee0a3d4a53e5",
+    "runs/nonabelian-gauge-N2-v1/quark-free-05-trace.frm": "9ddd446bf38be2dde178dbb6c9daceef0d35e5af3c8d5f05c8fc6edbb1304f78",
+    "runs/nonabelian-gauge-N2-v1/quark-free-05-trace.log": "19b3c27600d6877633dcbe761531bf8a20932d058af45f6ab13bf826be201fa7",
+    "runs/nonabelian-gauge-N2-v1/quark-free-05.json": "960c078ed4342bce198f976b6d8acb23d119bb0d3aa39de508238718b22ab13d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-06-reduce.frm": "5d88c750b5a9eab9e992fefefc3a2b8c757a59f3dd9811b1334c491a626dfa2f",
+    "runs/nonabelian-gauge-N2-v1/quark-free-06-reduce.log": "bba86d120d57fa54626f85dae5676adce190d00076cb493e26b25fb4d5414be2",
+    "runs/nonabelian-gauge-N2-v1/quark-free-06-trace.frm": "e3dfef5bb60c3e36a29f9c625aadefa3a5e2310d8cf53a3b90d0e7b62dc0a066",
+    "runs/nonabelian-gauge-N2-v1/quark-free-06-trace.log": "a3f5e39da4b4222d1bc1ce4a816fd81249259f3fc1f0efab9b129050488a0cb5",
+    "runs/nonabelian-gauge-N2-v1/quark-free-06.json": "e0db6f37a8f6bbeb4226dfba4e085b73feda429a3080dc350c42771c7fa3fba7",
+    "runs/nonabelian-gauge-N2-v1/quark-free-07-reduce.frm": "e319b1413855c14e71f51364018edc21176ad8dceba7839e91e07a15281de8bd",
+    "runs/nonabelian-gauge-N2-v1/quark-free-07-reduce.log": "a9e3f9d8fc813f6fb2bd132e0dbd2fb7d367404242a7a3f22963f72b4abfbdbe",
+    "runs/nonabelian-gauge-N2-v1/quark-free-07-trace.frm": "d791ec7b1f3ecbe8cd37ea9da670c6690da9ff7191c9ac75d7ec9f91e3959d6d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-07-trace.log": "33a0e6ec27cfc4d46c083445842aaa472403091a8d7f68f39a63ae6f57695758",
+    "runs/nonabelian-gauge-N2-v1/quark-free-07.json": "bebcee6c45ef1066cd6f235c2e3c140d352d1a7ddf998ef025fb5a2d0c688bcd",
+    "runs/nonabelian-gauge-N2-v1/quark-free-08-reduce.frm": "872e2b0c8cf21e1462741128a6b4397cdea3fd4da98b9f5b3ed53a9cadfd8ea5",
+    "runs/nonabelian-gauge-N2-v1/quark-free-08-reduce.log": "63b2af25eca17b645ce35b47f7e64a92335bd5d6868ddc0a57120a95428e40fd",
+    "runs/nonabelian-gauge-N2-v1/quark-free-08-trace.frm": "e250c79f85ad752392a898dc32459ae4bdd24d282acea06985177c58055ba0e1",
+    "runs/nonabelian-gauge-N2-v1/quark-free-08-trace.log": "a39d2cdbe401667bf1fc6406cb217bffa7ea06f45c10fb80ea3055f574c2efd9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-08.json": "ad007050e8ab1942c62d8bfe05d8843c1858e31e7d732275f4488f32d6f60a35",
+    "runs/nonabelian-gauge-N2-v1/quark-free-09-reduce.frm": "7ed4d5229ebb2ee0c5f0a60b950a84dd780ef6340b2e233a794132a389902f62",
+    "runs/nonabelian-gauge-N2-v1/quark-free-09-reduce.log": "e6c8f855eb7d2557e895302b8e565d7f288dc16618770ce6970fbc1090d1318a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-09-trace.frm": "c0a5314c8ba5cfebf1a2a02c20206b9abaa68cdf98cb91f1d5695ab50864e30b",
+    "runs/nonabelian-gauge-N2-v1/quark-free-09-trace.log": "c1cf85ec8089ec05bffe719519a2227344d27b69ae23914be716b15b9eb393d5",
+    "runs/nonabelian-gauge-N2-v1/quark-free-09.json": "1df5b769f76467f76b1722b62c13897d2b7fd750b6c3d15a424905f5b0a85e31",
+    "runs/nonabelian-gauge-N2-v1/quark-free-10-reduce.frm": "bdbd0052c4d641d3848b0f96f71a3841bfa42379ab7f73e13101d811f469d84e",
+    "runs/nonabelian-gauge-N2-v1/quark-free-10-reduce.log": "bac18f183f1a4cec757be0c4f80c772ec35e8166fd415ba0913f1b9a1ad3ba35",
+    "runs/nonabelian-gauge-N2-v1/quark-free-10-trace.frm": "450b4920056ffcc909c61a0b96c8f2abbb6e2a0269021984cda0757a9615f95a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-10-trace.log": "2f73dd2f70de189cff3acd594512f13e67b2285c308e660aa69b9c9c5c0c7f34",
+    "runs/nonabelian-gauge-N2-v1/quark-free-10.json": "2c6d4cf465b275017689844adcd93d73df2814e8178f967f0763bdf156942943",
+    "runs/nonabelian-gauge-N2-v1/quark-free-11-reduce.frm": "4d8cf34a79425c3aaa20646009588a73ec6f107f29b4f0d9034f3bd1c7e84c25",
+    "runs/nonabelian-gauge-N2-v1/quark-free-11-reduce.log": "6d3d75162d1b2c42a8479720794aaa040f80b85045d45617926f669aca00c49d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-11-trace.frm": "15d93419d9860cd75a5d4d3190001633ac2a6e2e8293f8187a06b01450287aa3",
+    "runs/nonabelian-gauge-N2-v1/quark-free-11-trace.log": "ef663aac619f9351dfadcf9c0f97a459a1c34cfe15418863d45ec13f2cd7ed4a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-11.json": "398cb9fef047ed03c9009166580c2f681b87c4ca4caefeedde2fa3313773f34a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-12-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-12-reduce.log": "8bc5a9311f41e1d4d1a26695a11b931638d7c8df98b7cfb2553274598a2dcbc1",
+    "runs/nonabelian-gauge-N2-v1/quark-free-12-trace.frm": "f314f4f82937cb1546509a03ede7dbe115ad66cf48233f7782a59e0b98dffb79",
+    "runs/nonabelian-gauge-N2-v1/quark-free-12-trace.log": "8b5b4de22ccfb4a7ebcc0735e247b4b0f60a211df987067067a68d479d3559a8",
+    "runs/nonabelian-gauge-N2-v1/quark-free-12.json": "84c24c2120fa4ace2e140d8b357673b5c08a9c8541b9a8a44928d68524071692",
+    "runs/nonabelian-gauge-N2-v1/quark-free-13-reduce.frm": "e348ceac2cee4390f7952b730d1abfc0e45ae770f3e2e6933e329ebde34506a2",
+    "runs/nonabelian-gauge-N2-v1/quark-free-13-reduce.log": "b15aba426f224e2a39c1377b86abec3ae33480f5acef6fda0070e726694e502b",
+    "runs/nonabelian-gauge-N2-v1/quark-free-13-trace.frm": "67574d46f48240cff9206432f32dcc365ac51bf04fe3b26b29b7e277fc2ed8b7",
+    "runs/nonabelian-gauge-N2-v1/quark-free-13-trace.log": "ea87c22ef4076b9d8a494bae051f53d15c742882418c3c3cb16c5a3376784ef9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-13.json": "784ebaeb08175b1cc8670f16da6437815aa06050e8fd20efb43c0450c40e3024",
+    "runs/nonabelian-gauge-N2-v1/quark-free-14-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-14-reduce.log": "b7928887349616c3ce2c7b8489c5616f8815f7567e6ed3d79fa876b8814e9b21",
+    "runs/nonabelian-gauge-N2-v1/quark-free-14-trace.frm": "a90c484a44cee7ad1a88509539a51ae2fa01fba9d7eedcd488c40e7a491660db",
+    "runs/nonabelian-gauge-N2-v1/quark-free-14-trace.log": "a1566fd5cc06695ff047d0f0c569cdd1081a581057e3e0cfe36c24f2bb1e5158",
+    "runs/nonabelian-gauge-N2-v1/quark-free-14.json": "262af918c67a9886b0a74db3415cb2e0f8ff6ccc2767517e852723be96efe72d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-15-reduce.frm": "a06a510126f4570fb723a0fff5406177402804c0886256b0b7510a45d99f7b55",
+    "runs/nonabelian-gauge-N2-v1/quark-free-15-reduce.log": "7bc1303c23d69e102e255ef0b5e2c2e8a8a063486a0cb1855907d91d960b3458",
+    "runs/nonabelian-gauge-N2-v1/quark-free-15-trace.frm": "420a596e0290c70b12db6773a6a208928edd9f79511114ce8751e413c1dbb230",
+    "runs/nonabelian-gauge-N2-v1/quark-free-15-trace.log": "c0ce8f93394ccd1ee35dbb101693b6cff433e036e45913c998f5c195ece05710",
+    "runs/nonabelian-gauge-N2-v1/quark-free-15.json": "9b436fed3a7459443eb09454fd7ba18553f50907ce2f5ece10c0f88c41edd4ad",
+    "runs/nonabelian-gauge-N2-v1/quark-free-16-reduce.frm": "5eba3967e9aebe10d5c8f7d739cc4e7bd1b9073fc1eafc2f2d8250af19ca2b2f",
+    "runs/nonabelian-gauge-N2-v1/quark-free-16-reduce.log": "5dc8d6f019816272a893d1ee94dae7812ea405f2d45c826623258314bef0271e",
+    "runs/nonabelian-gauge-N2-v1/quark-free-16-trace.frm": "b2f57e0d48827089411251652d3057c8c965bd3b4273c4e6f1fbd0f1fce1679e",
+    "runs/nonabelian-gauge-N2-v1/quark-free-16-trace.log": "5c162c9d431ffca3437501b203699f106f5349e128463fbdca061581eec5662b",
+    "runs/nonabelian-gauge-N2-v1/quark-free-16.json": "d08d8177f448fc68d1c5b1114614d7c54fd005c2f0154690815af0ebca482361",
+    "runs/nonabelian-gauge-N2-v1/quark-free-17-reduce.frm": "7d7882b32d2df3a8cdd6bd163ad2e784023bfeee1d52b352459b4580ed5ec8e8",
+    "runs/nonabelian-gauge-N2-v1/quark-free-17-reduce.log": "fef8fd67f94affc9920877107adf701ae81fb2be9563ca4bf03e72c4fd9510c9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-17-trace.frm": "8bd00a9126989ac2481f4d2138c542e5e05367b75f0492ff87fe02c1134df9d2",
+    "runs/nonabelian-gauge-N2-v1/quark-free-17-trace.log": "7a9c03b96fb6e5ae5ffb6612a507faf2e5dbbf8cb699dd8b859a60ed24d90ff3",
+    "runs/nonabelian-gauge-N2-v1/quark-free-17.json": "6a6bf4f5a7f659635e5571a72713c13d9d89b6d83dc125b48b1c1c6b1761f97f",
+    "runs/nonabelian-gauge-N2-v1/quark-free-18-reduce.frm": "4a4c6e5e16f1efe140592510e11eee1d8b5f764b523b95ed79aa716d8418234e",
+    "runs/nonabelian-gauge-N2-v1/quark-free-18-reduce.log": "559aacbbc6abb7f5e5d7c0fc383c49bfe8bf66672fb9dc63d2937d0ac2f60771",
+    "runs/nonabelian-gauge-N2-v1/quark-free-18-trace.frm": "30158a8fe2201295e63607b840cd837dfcaae5bc67a7726884622dadb7c2f974",
+    "runs/nonabelian-gauge-N2-v1/quark-free-18-trace.log": "d32bd1f1f9f3998f4c680f1413e56aa107ffbe77a1e7dd45dfc08ed11f36a5c8",
+    "runs/nonabelian-gauge-N2-v1/quark-free-18.json": "d0d99ace608cf31e7c5da0791589154599c01801ecd2743ca9d07b0a761fa49f",
+    "runs/nonabelian-gauge-N2-v1/quark-free-19-reduce.frm": "293f3839d43d9b41d568b345587345aa3393f2f1e06c7c9ee90356b8f7b1752d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-19-reduce.log": "4090e3a239d80e08ee7da79f5cd91d4f1c886faf66d30f5c1b7bd0b3eeeace88",
+    "runs/nonabelian-gauge-N2-v1/quark-free-19-trace.frm": "f16f4c47b65246746722566549eec5d157c78e69353014575cbe38598ce69bee",
+    "runs/nonabelian-gauge-N2-v1/quark-free-19-trace.log": "bb3c8dbee2670ecdfabc02cb0ccb896fef4659fb10d53cefe606da495214e8a3",
+    "runs/nonabelian-gauge-N2-v1/quark-free-19.json": "24587b0f16f6e968551a2701b4e714230b5c70f17bfc18884d80b70b8e747f43",
+    "runs/nonabelian-gauge-N2-v1/quark-free-20-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-20-reduce.log": "9f044209ee6656c0f5785f058b24bfe4682ee1f6a2af220e5f1ea4c699e3d63d",
+    "runs/nonabelian-gauge-N2-v1/quark-free-20-trace.frm": "9b75de1547d863e69686c13ee0c0dee43288c537aed2c24d64a05b45574e9f30",
+    "runs/nonabelian-gauge-N2-v1/quark-free-20-trace.log": "3d36352bfa13d63e949b3cba5390a08cccb6586603775f24e836e9aeb4ced065",
+    "runs/nonabelian-gauge-N2-v1/quark-free-20.json": "2eb1321960d7bea1bf04217dff8695f8cd7269d43d1149c19661e84d23d12c0a",
+    "runs/nonabelian-gauge-N2-v1/quark-free-21-reduce.frm": "e5288238e828ff4810a12a1cfd78dda1b2bbf92e97610fd288322874a432a4c1",
+    "runs/nonabelian-gauge-N2-v1/quark-free-21-reduce.log": "3de11c3daa6d1b3bab0a3ae8eec31612fd2bb064179a98eb41cb0f7275df6333",
+    "runs/nonabelian-gauge-N2-v1/quark-free-21-trace.frm": "767dc346fb79d9d47999553233a666a684aa382dbd76cd05df1abac9e51a4593",
+    "runs/nonabelian-gauge-N2-v1/quark-free-21-trace.log": "64b7c0ec8d2ec2d1a5a2d9a0cc8225937d15c3195d5ddf270d4d66c8eb6e3d7c",
+    "runs/nonabelian-gauge-N2-v1/quark-free-21.json": "71b79db17518a2995046e900f08ed8f947c6beb34770ebf4984f33dd116c7b6c",
+    "runs/nonabelian-gauge-N2-v1/quark-free-22-reduce.frm": "61ae6bed2c3f9589a12b4e17321ba2737db75ae0728ab71d4ec915b42437b831",
+    "runs/nonabelian-gauge-N2-v1/quark-free-22-reduce.log": "db934dd8f8a558b4c790842394e8a25d46bcca2718939e00a2198e4a56aba127",
+    "runs/nonabelian-gauge-N2-v1/quark-free-22-trace.frm": "d76fe2a3793aa83c63ac6bb971dbbc65324495a2d94e13f68ba6ccd400a8c1a9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-22-trace.log": "a7bd56bcf15904f2f759add91fc9735e6d931007dd51b48a492522d3b03aedd0",
+    "runs/nonabelian-gauge-N2-v1/quark-free-22.json": "c73878fe5563ae729e34fc749b1f72349f70cc83cdecf2df92d72645c7c8f730",
+    "runs/nonabelian-gauge-N2-v1/quark-free-23-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-free-23-reduce.log": "41e6c6456b916f05cb0ca56bba335fb33b760540c65d396a1add8a652f81c57f",
+    "runs/nonabelian-gauge-N2-v1/quark-free-23-trace.frm": "6e1423f84708cc5c66db21e5efbfdbf080e276e6abb2c6f034415460442b4d09",
+    "runs/nonabelian-gauge-N2-v1/quark-free-23-trace.log": "7c3932e7e39fe2262cd3a9a95f31e1a13eb76c1309fdc6ab993fcd8f9b3af6f9",
+    "runs/nonabelian-gauge-N2-v1/quark-free-23.json": "dd173e7fc24ed06e473c0f2aaea16c087a800e883abdd856ae832e83575b2b31",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-00-reduce.frm": "dd921f3a7f7ca598037ec141868d6fb6fcaa45f4974b3aeac58937860c924b1e",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-00-reduce.log": "bdbbf4697da4c3c476899337be2e3e83cce70a5e20debb4dc8578f8b821de17f",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-00-trace.frm": "e6de9667a11959c682a222683ea1a72826ec97761c2f45abe760623bb2c57b5c",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-00-trace.log": "1112a5767e61624a338c7f4423027158f827fe1d27f670cceea39303f569ad2c",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-00.json": "e87c4d33c03565089a4d781937639ef2c57b6a2ea6f1bbd185041abd8b4c71e8",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-01-reduce.frm": "824ecafdd53d71112ef426b13a8ade865d70453fe585f863e1379c4247c7c15c",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-01-reduce.log": "418166db00aacf5286ff912a594e90853707029831f8fedef68246f643140420",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-01-trace.frm": "3801b51a6b5114271b7e1174d770667e8e8337ceeb322207f99100275605b725",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-01-trace.log": "7616228dcf4e8a11f7697fc73e151af9f1c70d2b5941fe640d8c319dd26ba19a",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-01.json": "02fb65f755ced3a40b5f4ac15f17aadaf7bc7f65ca5ad3331d437627382c17a2",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-02-reduce.frm": "6ad8b149bd2ccfd3c8e51a4cc6f5e0d2efe966510babc68bb99cd8ebe82d5cee",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-02-reduce.log": "902f21c9b9705d524ab51637850f07f92addb80ed2c8c34c7871102f85be1a0a",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-02-trace.frm": "c5fe396ffd57f8e1812eb1a15b844a93d43932c8e77e326dc99a10f3790b6480",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-02-trace.log": "d1f074408f76fedbbcafe1b0651afa619b15492711c2ae58a8963dba9de6fdaa",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-02.json": "5884c3b43a73d923a714f2decb8839963a34e2651241e961782d68d4e3dad236",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-03-reduce.frm": "86273295432ea2a6bf1e92094a27d1050ae0474bb655d3a3aa79e4a2aba824d6",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-03-reduce.log": "a5e387cc0bfd77714c8bda192e037a5fe0d2d10226b6e288ec2a0d227a87bb16",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-03-trace.frm": "8a46082754c1d3dd06b7ad70464fb4456eb47a28f0d81040d1a8f23ba927409e",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-03-trace.log": "9418471028f582e626029d4d0cbf175d22fe0c0b8c5faa472195cb070f37ea1f",
+    "runs/nonabelian-gauge-N2-v1/quark-outer-03.json": "377d6ffd10a02504541b6ca53fe14d3ac42e1994c001569abe8a7185121e943d",
+    "runs/nonabelian-gauge-N2-v1/quark-star-00-reduce.frm": "f35c2810cb34791ccb266161f2eae4e43850e48f16837b72ada1544bd15d77f9",
+    "runs/nonabelian-gauge-N2-v1/quark-star-00-reduce.log": "7bd88c8e7d61341452b90781c3e66af2da68f9b7131574bba76b0aa3d04064ab",
+    "runs/nonabelian-gauge-N2-v1/quark-star-00-trace.frm": "1b4ba9906a9d2e5c0ff372ed62c1bea9276143c74e805c1e25ec373d52000844",
+    "runs/nonabelian-gauge-N2-v1/quark-star-00-trace.log": "cb84e277e3fb670674a1cf3b294c49f3cd37ee6ad19d42f937c5af3a17430ff1",
+    "runs/nonabelian-gauge-N2-v1/quark-star-00.json": "8af341d25eb4729c3091fff58e1e2b26aa446e7d369d854fc952028fb176e8ab",
+    "runs/nonabelian-gauge-N2-v1/quark-star-01-reduce.frm": "994aa34cd4fba95df435f7473ab61ad1c424a9dbf727952f8fc635a6a5a24902",
+    "runs/nonabelian-gauge-N2-v1/quark-star-01-reduce.log": "3cc24310ab0247b08e6003ae35cacf2ace8df6645b5e174d3e5e1ce3983cdbe4",
+    "runs/nonabelian-gauge-N2-v1/quark-star-01-trace.frm": "c046a7a8ab28861d191ccc93b2ef70659ea2e1356d15ce30ed1caa2320d9cff2",
+    "runs/nonabelian-gauge-N2-v1/quark-star-01-trace.log": "ab903e31ba8ad069eea715af5d3a7ad2da69b55b5fd37d77a3929bcf4c66b184",
+    "runs/nonabelian-gauge-N2-v1/quark-star-01.json": "211a851b04506a860d7c00cad598c9f5f6c9a4794909b5e0d9a688de54b0078c",
+    "runs/nonabelian-gauge-N2-v1/quark-star-02-reduce.frm": "a74b2e330d664207e689330a5a8c28a585bb3b5b3e5312609499ad568d2d7787",
+    "runs/nonabelian-gauge-N2-v1/quark-star-02-reduce.log": "886ce79244b167b4e909757e9cc3a359fee1b68094ad63243c53dbec268b4707",
+    "runs/nonabelian-gauge-N2-v1/quark-star-02-trace.frm": "83adbfe9ed2592fd670300ee15ceadea706dd962bafe1f9c695d9f90a65e67b7",
+    "runs/nonabelian-gauge-N2-v1/quark-star-02-trace.log": "bf4799de60be97fb7fe1b1feb83d24987b037ae1bbb823c37ee237073235ff31",
+    "runs/nonabelian-gauge-N2-v1/quark-star-02.json": "4ecd0f4571d3bd64ef25f415ce50d3cbe74f90f1086a1290e655f306b228892f",
+    "runs/nonabelian-gauge-N2-v1/quark-star-03-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-star-03-reduce.log": "142441608a0cd63206a8bd2db3467f43ab61938194f2f6505a5982380c71c6ea",
+    "runs/nonabelian-gauge-N2-v1/quark-star-03-trace.frm": "e9a705176a98c8f7f4b619e7efd096d580f9337440400731b3c759e777ab601b",
+    "runs/nonabelian-gauge-N2-v1/quark-star-03-trace.log": "0f691a0e9b8b5c05cdb2231287778c32d4e250c4a218415d363e857867d0132f",
+    "runs/nonabelian-gauge-N2-v1/quark-star-03.json": "89d807ae1701913723652b103d2932952839ccaf3cc1e6e31f7b4e110674d365",
+    "runs/nonabelian-gauge-N2-v1/quark-star-04-reduce.frm": "8f64c788988406f8876c01cbb4e88b61b34730c1fabb02ba773f33f90c67170d",
+    "runs/nonabelian-gauge-N2-v1/quark-star-04-reduce.log": "693f458ba7af3a5e1e8f670a72af2f3bd06f03c9452ba59ad7be0b4c25accf24",
+    "runs/nonabelian-gauge-N2-v1/quark-star-04-trace.frm": "b27ba0b4d481ef5ec854598004b7d0845e9f94cf38819fb45175bc4d3b1d0914",
+    "runs/nonabelian-gauge-N2-v1/quark-star-04-trace.log": "283dc3ba1c7c69e2447edb83b2643edcc485d3b9d214ce6d8fc2ff77df3b1db9",
+    "runs/nonabelian-gauge-N2-v1/quark-star-04.json": "24024eaffc9ab517b73a38fbda1fa3b2c91b70d3f45ca7b249c2732047c241de",
+    "runs/nonabelian-gauge-N2-v1/quark-star-05-reduce.frm": "6f867d863e3cd53af91b396a524de5bc195d5b1c30f33c7db0143f6e4d6992bf",
+    "runs/nonabelian-gauge-N2-v1/quark-star-05-reduce.log": "ba70c2ed9fadaa89f970eb775957748188383234662006459821fc95a1ed73db",
+    "runs/nonabelian-gauge-N2-v1/quark-star-05-trace.frm": "cc34c514ce45cb2dadfd2f0bd565b3dcb32797b2838e8b3bcb594de8aa61ccd7",
+    "runs/nonabelian-gauge-N2-v1/quark-star-05-trace.log": "e0eb28bb84c2c352c3d979b7c52079df82a7982dfd20280fe4f687a596996660",
+    "runs/nonabelian-gauge-N2-v1/quark-star-05.json": "26a0e74e78e0cdcb0bfe9a75b0971d18ccbd434a51bc80256baa048d28f6ae6b",
+    "runs/nonabelian-gauge-N2-v1/quark-star-06-reduce.frm": "f3850d1d45b0ed32bf3e76e00202a0bf2671e7a459d0574d583cfb87e742a8ea",
+    "runs/nonabelian-gauge-N2-v1/quark-star-06-reduce.log": "f822db9f2332dbdd08bccd4d51fb4318250c2066fd843e9b60de63f684f9dc86",
+    "runs/nonabelian-gauge-N2-v1/quark-star-06-trace.frm": "77fc03faebd1417ddf6bfe6dac21a4488f5ef2022189d95222d6f4cbf5582327",
+    "runs/nonabelian-gauge-N2-v1/quark-star-06-trace.log": "56fce00083d6491c9d0e1d51f730f8815a0f8a33abd0c7762a22e564b485965e",
+    "runs/nonabelian-gauge-N2-v1/quark-star-06.json": "0ce99b6a6b173ee9c11b0e5d130965ea01b6f92885a9e667296ee43fe586da15",
+    "runs/nonabelian-gauge-N2-v1/quark-star-07-reduce.frm": "a192b92d04a9738e2bd03ac99c8da2ddd5cf187228fbf496913d8aee8d951f12",
+    "runs/nonabelian-gauge-N2-v1/quark-star-07-reduce.log": "620f2d354e4837812b9aa1bbee1185163f40be72dff17ef4637acebe112e4451",
+    "runs/nonabelian-gauge-N2-v1/quark-star-07-trace.frm": "433feae06f9154dfc1719aebca147dad3e4b2ff658dad5b29ff0ae074d169135",
+    "runs/nonabelian-gauge-N2-v1/quark-star-07-trace.log": "6c8cd4c7d3dc1b7f1ef9f8b4d42b422f23982477eedd66732e49e50a2c5dd637",
+    "runs/nonabelian-gauge-N2-v1/quark-star-07.json": "3aabdf2492b98b42229b84717fbc30d93cc8d30f14bb21f33f11054695ccd64f",
+    "runs/nonabelian-gauge-N2-v1/quark-star-08-reduce.frm": "2f19f76a0f6f57c71fb29c9a7302453b851ff8a50098880047f8b9088a332c39",
+    "runs/nonabelian-gauge-N2-v1/quark-star-08-reduce.log": "7257c1d7e29a7ea36cf8649940560b6172d81f05d74be8bbd21ef6f65869895b",
+    "runs/nonabelian-gauge-N2-v1/quark-star-08-trace.frm": "8c8ac9d24ec11c8a19da29336b687e958fa3faeaa7fc88f9a39c08a026c0d202",
+    "runs/nonabelian-gauge-N2-v1/quark-star-08-trace.log": "5552ae5cee530337a048c3edf19bcab869d22d7b163f334f521f42725b5a42ef",
+    "runs/nonabelian-gauge-N2-v1/quark-star-08.json": "2ece78e702372ffd8b2e63b70253d2625e1cf0ec06c1010931052a06c81bdfe9",
+    "runs/nonabelian-gauge-N2-v1/quark-star-09-reduce.frm": "57f720deaacaa7dab18e875087fbd5b9b451e133395387119eafb1837b710662",
+    "runs/nonabelian-gauge-N2-v1/quark-star-09-reduce.log": "0e0af2fdf590ed09e247367376b4dee1a9b4288cb3bf0b6c539addeaaeae0875",
+    "runs/nonabelian-gauge-N2-v1/quark-star-09-trace.frm": "616a9816d793c1147a1ea4f7dd5e594dcb3991fe4ede406f1300bb28cce95435",
+    "runs/nonabelian-gauge-N2-v1/quark-star-09-trace.log": "e5828d40f3e19ace215df8dbdfe323bb65ffc979beeb224d8287e3d782bed14a",
+    "runs/nonabelian-gauge-N2-v1/quark-star-09.json": "0a974098a624d7116c66eb545e97abfcda5d72942f9b28f20b524715fb07c259",
+    "runs/nonabelian-gauge-N2-v1/quark-star-10-reduce.frm": "022a580993d34711209c33843df0ebea2afb86a8050055ee3996c63ed67bcb61",
+    "runs/nonabelian-gauge-N2-v1/quark-star-10-reduce.log": "efae0a3a202e9a04f148c129622b85e6c141b5af67fd6d92e1815acb9547aaaa",
+    "runs/nonabelian-gauge-N2-v1/quark-star-10-trace.frm": "b135c82f4dcfa6039bbb832de1120464f7371006a4ace7ab2b5d541f63ee7f48",
+    "runs/nonabelian-gauge-N2-v1/quark-star-10-trace.log": "86253d9bbecd2a164c20207ab77b5723a2ee0609fe50c92083e217b55f243604",
+    "runs/nonabelian-gauge-N2-v1/quark-star-10.json": "ecfe424e66ab406f197a3ac1ec0e5ca41cc4f83063a132e60f931be38a1dff23",
+    "runs/nonabelian-gauge-N2-v1/quark-star-11-reduce.frm": "72d6e5ea75b80d3fc816eeccbea17e4e7e9cab03c7193af9ddcdb5f2d8b22b2f",
+    "runs/nonabelian-gauge-N2-v1/quark-star-11-reduce.log": "b2fdf247a45c9f2cab6c1f238d67ebfe8875a5dc5c4dadc7e94c7301677d4c3e",
+    "runs/nonabelian-gauge-N2-v1/quark-star-11-trace.frm": "289a303e9de141a1d1762bd9e07674b4b361665a5d0276ff6322ed7afa129274",
+    "runs/nonabelian-gauge-N2-v1/quark-star-11-trace.log": "3904269f0e5de389a4ff9a1d7012749a79df393719ce8f7ad36b72bc3e611e78",
+    "runs/nonabelian-gauge-N2-v1/quark-star-11.json": "fbf5c270b3737115d6c71689fe4009e583fa4e3001bcea01dd0379d4736f57c3",
+    "runs/photon-matter-N2-v1/gluon-control-00-reduce.log": "a920a57a88c92abd99e54ae0e37ebd056176ba65dfb7e3746a43e70fa3cfeef5",
+    "runs/photon-matter-N2-v1/gluon-control-00.json": "eefbc74be662c46e0243a2e48990c1c6c5a05fb496257c21695acf61d0bfcb8c",
+    "runs/photon-matter-N2-v1/gluon-control-01-reduce.log": "213094ed8f9f615af54c04b36af4a96a66bcca601cb1cb774c159aa5238a417c",
+    "runs/photon-matter-N2-v1/gluon-control-01.json": "9d9d7211498816c4bc71a64a39bf839c910dfe469cb53c153f66da27d3745bbf",
+    "runs/photon-matter-N2-v1/gluon-control-02-reduce.log": "124735adff856412ea0fc595a4949a3219f398276d499c3f4cfdcdd882cc75e8",
+    "runs/photon-matter-N2-v1/gluon-control-02.json": "11f37c790a1c7ea6cfe312db90c9b619dc6741de1d5d5f99b0991556272702ab"
+  }
+}

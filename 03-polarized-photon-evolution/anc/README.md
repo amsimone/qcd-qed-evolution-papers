@@ -99,6 +99,10 @@ and powers of \(\alpha_s/(4\pi)\). The diagonal includes the virtual term.
 At spin three the [direct quark-state calculation](../../01-four-loop-gluon/anc/spin-three/README.md)
 checks the quark-to-gluon entry and the Larin coefficient `A:CF^3`.
 The gluon diagonal requires a separate external-gluon calculation.
+The sign of the order \(\alpha\alpha_s\) gluon-to-photon kernel is fixed in the paper by
+comparison with the published two-loop polarized QCD kernel. The `polarized` block of
+[input_checks.py](../../01-four-loop-gluon/anc/scripts/input_checks.py) repeats that
+comparison for all odd \(N\); it needs the published inputs described there.
 Run `polarized_predictions.py` and `matching_benchmarks.py` at the collection
 root to regenerate the prediction table and the matching convolutions.
 

@@ -2,7 +2,7 @@
 
 ## Photon row and gluon diagonal
 
-Pgamma21 and Pgamma31 contain the quark and gluon sources in FORM syntax. Couplings are ordered as QCD and then QED, both divided by 2π. See file headers for charge factors. Use n2-result.json for the spin-two limit of Pgamma31. Section 2 specifies the restored plus sign in the ε coefficient of the longitudinal two-loop gluon DIS input.
+Pgamma21 and Pgamma31 contain the quark and gluon sources in FORM syntax. Couplings are ordered as QCD and then QED, both divided by 2π. See file headers for charge factors. Use n2-result.json for the spin-two limit of Pgamma31. Section 2 specifies the restored plus sign in the ε coefficient of the longitudinal two-loop gluon DIS input; `scripts/input_checks.py` repeats the argument (see [Checks of published inputs](#checks-of-published-inputs)).
 
 [pgammagamma.json](pgammagamma.json) gives the quark contribution to the photon diagonal for orders \((0,1)\) through \((3,1)\), including both charge structures at four loops. Each coefficient is the full Mellin moment for any \(N\). Multiply by \(\delta(1-x)\) in momentum-fraction space. The file uses `sum_e2` for \(E_2\), `sum_e_sq` for \(E_1^2\) and `dabc2` for \(16D_{33}\). The `SU3` entries include exact and numerical values for three to six active flavours.
 
@@ -215,6 +215,26 @@ The polarized numerical evaluator is rebuilt with
     python3 scripts/lux_polarized_numeric.py build/new-pol-numeric --dps 85 --order 110 --ratio .12 --lower 1e-12 --upper-gap 1e-14
 
 Compare `moments` with `build/lux-polarized-numeric-b-v1/evaluation.json`.
+
+## Checks of published inputs
+
+These commands need the published inputs, SymPy and mpmath.
+
+    python3 -B scripts/input_checks.py
+    python3 scripts/photon_row.py --ns 2,4,6,8 --out build/photon-row-results.json
+    python3 scripts/photon_row_controls.py --ns 2,4,6 --out build/photon-row-controls.json
+
+The first takes about half a minute, prints one line per check and writes no file. It covers five statements of this paper and its two companions:
+
+- In Eq. (148) of arXiv:2208.14325v1 an operator is missing before the P₅₃S₁ term of the two-loop longitudinal gluon coefficient. A plus sign leaves no pole at N=2. A minus sign, or reading the gap as a product, leaves one.
+- The finite conversion of Eq. (7.14) of arXiv:1708.01256v2 follows from its Eqs. (7.1), (7.8) and (7.10), and B₁ equals twice that expression at N=2, 4, 6 with the same DIS inputs.
+- The gluon-to-photon kernel at order ααₛ equals Eq. (30) of arXiv:1512.00612 at N=2, 4, 6.
+- The polarized gluon-to-photon kernel at order ααₛ agrees for all odd N with the C_F T_F n_f part of the two-loop polarized gluon kernel of arXiv:1409.5131, after adding the virtual term and converting the coupling. At N=3 the two sides are −25/432 and −457/108.
+- The sign in the trace form of the reciprocity relation, and the two- and three-loop calibration stored in `validation/pgg-cf3nf-reciprocity-v1`.
+
+The forward-Compton calculation that confirms the plus sign at N=2 and 4 is not part of this package.
+
+The second command recomputes the photon row through order (2,1) at even N from the DIS inputs by two routes and compares order (1,1) with arXiv:1512.00612. Its output is identical to the file `photon-row-results.json` in the evaluator of the companion paper on the mixed three-loop matrix. The third compares the two highest-C_F terms at order (2,1) with the published three-loop QCD moments. The general-N and order-(3,1) code is not part of this package.
 
 ## Predictions and numerical tables
 

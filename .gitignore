@@ -8,3 +8,5 @@ __pycache__/
 **/paper.log
 **/paper.out
 **/paper.synctex.gz
+# published inputs downloaded by fetch_inputs.py; not redistributed
+/01-four-loop-gluon/anc/external/
